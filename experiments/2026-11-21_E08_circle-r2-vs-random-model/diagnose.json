@@ -1,0 +1,326 @@
+{
+ "weekdays": {
+  "t0_all": {
+   "n": 196,
+   "acc": 0.393,
+   "isomap_trained": [
+    2,
+    0.826
+   ],
+   "r2_trained": 0.277,
+   "r2_random": [
+    0.146,
+    0.108,
+    0.207,
+    0.208,
+    0.142
+   ],
+   "isomap_random0": [
+    4,
+    0.901
+   ]
+  },
+  "t0_small_offsets": {
+   "n": 98,
+   "acc": 0.714,
+   "isomap_trained": [
+    7,
+    0.646
+   ],
+   "r2_trained": 0.353,
+   "r2_random": [
+    0.175,
+    0.115,
+    0.121,
+    0.164,
+    0.105
+   ],
+   "isomap_random0": [
+    1,
+    0.848
+   ]
+  },
+  "t0_large_offsets": {
+   "n": 98,
+   "acc": 0.071,
+   "isomap_trained": [
+    7,
+    0.605
+   ],
+   "r2_trained": 0.245,
+   "r2_random": [
+    0.171,
+    0.102,
+    0.118,
+    0.136,
+    0.119
+   ],
+   "isomap_random0": [
+    3,
+    0.878
+   ]
+  },
+  "t0_correct": {
+   "n": 77,
+   "acc": 1.0,
+   "isomap_trained": [
+    4,
+    0.439
+   ],
+   "r2_trained": 0.284,
+   "r2_random": [
+    0.16,
+    0.14,
+    0.146,
+    0.112,
+    0.165
+   ],
+   "isomap_random0": [
+    3,
+    0.833
+   ]
+  },
+  "t1_all": {
+   "n": 196,
+   "acc": 0.357,
+   "isomap_trained": [
+    4,
+    0.797
+   ],
+   "r2_trained": 0.267,
+   "r2_random": [
+    0.188,
+    0.191,
+    0.249,
+    0.256,
+    0.225
+   ],
+   "isomap_random0": [
+    2,
+    0.856
+   ]
+  },
+  "t1_small_offsets": {
+   "n": 98,
+   "acc": 0.622,
+   "isomap_trained": [
+    5,
+    0.71
+   ],
+   "r2_trained": 0.374,
+   "r2_random": [
+    0.108,
+    0.121,
+    0.141,
+    0.096,
+    0.107
+   ],
+   "isomap_random0": [
+    0,
+    0.893
+   ]
+  },
+  "t1_large_offsets": {
+   "n": 98,
+   "acc": 0.092,
+   "isomap_trained": [
+    7,
+    0.606
+   ],
+   "r2_trained": 0.175,
+   "r2_random": [
+    0.117,
+    0.129,
+    0.224,
+    0.22,
+    0.197
+   ],
+   "isomap_random0": [
+    3,
+    0.863
+   ]
+  },
+  "t1_correct": {
+   "n": 70,
+   "acc": 1.0,
+   "isomap_trained": [
+    3,
+    0.435
+   ],
+   "r2_trained": 0.269,
+   "r2_random": [
+    0.127,
+    0.122,
+    0.1,
+    0.122,
+    0.168
+   ],
+   "isomap_random0": [
+    2,
+    0.727
+   ]
+  }
+ },
+ "months": {
+  "t0_all": {
+   "n": 288,
+   "acc": 0.653,
+   "isomap_trained": [
+    2,
+    0.254
+   ],
+   "r2_trained": 0.12,
+   "r2_random": [
+    0.2,
+    0.166,
+    0.134,
+    0.169,
+    0.177
+   ],
+   "isomap_random0": [
+    3,
+    0.836
+   ]
+  },
+  "t0_small_offsets": {
+   "n": 132,
+   "acc": 0.894,
+   "isomap_trained": [
+    12,
+    0.114
+   ],
+   "r2_trained": 0.285,
+   "r2_random": [
+    0.116,
+    0.175,
+    0.141,
+    0.131,
+    0.137
+   ],
+   "isomap_random0": [
+    2,
+    0.694
+   ]
+  },
+  "t0_large_offsets": {
+   "n": 156,
+   "acc": 0.449,
+   "isomap_trained": [
+    2,
+    0.132
+   ],
+   "r2_trained": 0.237,
+   "r2_random": [
+    0.183,
+    0.099,
+    0.122,
+    0.056,
+    0.137
+   ],
+   "isomap_random0": [
+    2,
+    0.715
+   ]
+  },
+  "t0_correct": {
+   "n": 188,
+   "acc": 1.0,
+   "isomap_trained": [
+    8,
+    0.436
+   ],
+   "r2_trained": 0.158,
+   "r2_random": [
+    0.161,
+    0.097,
+    0.181,
+    0.084,
+    0.147
+   ],
+   "isomap_random0": [
+    2,
+    0.752
+   ]
+  },
+  "t1_all": {
+   "n": 288,
+   "acc": 0.465,
+   "isomap_trained": [
+    10,
+    0.424
+   ],
+   "r2_trained": 0.146,
+   "r2_random": [
+    0.164,
+    0.148,
+    0.169,
+    0.101,
+    0.192
+   ],
+   "isomap_random0": [
+    5,
+    0.894
+   ]
+  },
+  "t1_small_offsets": {
+   "n": 132,
+   "acc": 0.758,
+   "isomap_trained": [
+    12,
+    0.121
+   ],
+   "r2_trained": 0.251,
+   "r2_random": [
+    0.133,
+    0.108,
+    0.168,
+    0.149,
+    0.158
+   ],
+   "isomap_random0": [
+    2,
+    0.719
+   ]
+  },
+  "t1_large_offsets": {
+   "n": 156,
+   "acc": 0.218,
+   "isomap_trained": [
+    1,
+    0.321
+   ],
+   "r2_trained": 0.138,
+   "r2_random": [
+    0.122,
+    0.115,
+    0.147,
+    0.205,
+    0.154
+   ],
+   "isomap_random0": [
+    4,
+    0.762
+   ]
+  },
+  "t1_correct": {
+   "n": 134,
+   "acc": 1.0,
+   "isomap_trained": [
+    12,
+    0.112
+   ],
+   "r2_trained": 0.185,
+   "r2_random": [
+    0.114,
+    0.101,
+    0.113,
+    0.165,
+    0.159
+   ],
+   "isomap_random0": [
+    1,
+    0.682
+   ]
+  }
+ }
+}

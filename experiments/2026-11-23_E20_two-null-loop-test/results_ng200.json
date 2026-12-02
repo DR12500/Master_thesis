@@ -1,0 +1,105 @@
+{
+ "note": "LEARNED = R\u00b2 vs 20 untrained; HOLE = bar vs 200 same-covariance Gaussians; LOOP = both. h29.",
+ "llama": {
+  "weekdays": {
+   "0": {
+    "r2": 0.353,
+    "untrained_r2_max": 0.195,
+    "p_learned": 0.047619047619047616,
+    "bar": 0.193,
+    "gauss_bar_max": 0.261,
+    "p_hole": 0.035,
+    "LEARNED": true,
+    "HOLE": false,
+    "LOOP": false,
+    "untrained_pass_HOLE": "12/20"
+   },
+   "1": {
+    "r2": 0.379,
+    "untrained_r2_max": 0.224,
+    "p_learned": 0.047619047619047616,
+    "bar": 0.266,
+    "gauss_bar_max": 0.216,
+    "p_hole": 0.005,
+    "LEARNED": true,
+    "HOLE": true,
+    "LOOP": true,
+    "untrained_pass_HOLE": "11/20"
+   },
+   "2": {
+    "r2": 0.138,
+    "untrained_r2_max": 0.235,
+    "p_learned": 0.7619047619047619,
+    "bar": 0.154,
+    "gauss_bar_max": 0.197,
+    "p_hole": 0.234,
+    "LEARNED": false,
+    "HOLE": false,
+    "LOOP": false,
+    "untrained_pass_HOLE": "12/20"
+   },
+   "3": {
+    "r2": 0.141,
+    "untrained_r2_max": 0.207,
+    "p_learned": 0.6190476190476191,
+    "bar": 0.107,
+    "gauss_bar_max": 0.207,
+    "p_hole": 0.95,
+    "LEARNED": false,
+    "HOLE": false,
+    "LOOP": false,
+    "untrained_pass_HOLE": "11/20"
+   }
+  },
+  "months": {
+   "0": {
+    "r2": 0.288,
+    "untrained_r2_max": 0.208,
+    "p_learned": 0.047619047619047616,
+    "bar": 0.241,
+    "gauss_bar_max": 0.224,
+    "p_hole": 0.005,
+    "LEARNED": true,
+    "HOLE": true,
+    "LOOP": true,
+    "untrained_pass_HOLE": "5/20"
+   },
+   "1": {
+    "r2": 0.247,
+    "untrained_r2_max": 0.203,
+    "p_learned": 0.047619047619047616,
+    "bar": 0.216,
+    "gauss_bar_max": 0.213,
+    "p_hole": 0.005,
+    "LEARNED": true,
+    "HOLE": true,
+    "LOOP": true,
+    "untrained_pass_HOLE": "5/20"
+   },
+   "2": {
+    "r2": 0.24,
+    "untrained_r2_max": 0.254,
+    "p_learned": 0.09523809523809523,
+    "bar": 0.219,
+    "gauss_bar_max": 0.264,
+    "p_hole": 0.01,
+    "LEARNED": false,
+    "HOLE": false,
+    "LOOP": false,
+    "untrained_pass_HOLE": "7/20"
+   },
+   "3": {
+    "r2": 0.264,
+    "untrained_r2_max": 0.209,
+    "p_learned": 0.047619047619047616,
+    "bar": 0.179,
+    "gauss_bar_max": 0.213,
+    "p_hole": 0.06,
+    "LEARNED": true,
+    "HOLE": false,
+    "LOOP": false,
+    "untrained_pass_HOLE": "10/20"
+   }
+  }
+ }
+}

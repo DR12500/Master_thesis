@@ -1,0 +1,2693 @@
+{
+  "top_k": 10,
+  "examples": [
+    {
+      "raw_output": " C",
+      "top_tokens": [
+        {
+          "token": " C",
+          "token_id": 356,
+          "prob": 0.771963
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.081364
+        },
+        {
+          "token": " D",
+          "token_id": 423,
+          "prob": 0.029932
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.018155
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.018155
+        },
+        {
+          "token": " F",
+          "token_id": 435,
+          "prob": 0.006679
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.006274
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.006274
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.005537
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.00459
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " C",
+      "top_tokens": [
+        {
+          "token": " C",
+          "token_id": 356,
+          "prob": 0.898465
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.023943
+        },
+        {
+          "token": " D",
+          "token_id": 423,
+          "prob": 0.023943
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.014522
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.003672
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.003449
+        },
+        {
+          "token": " F",
+          "token_id": 435,
+          "prob": 0.002227
+        },
+        {
+          "token": " \u201c",
+          "token_id": 1054,
+          "prob": 0.001734
+        },
+        {
+          "token": " c",
+          "token_id": 272,
+          "prob": 0.001531
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.001438
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " D",
+      "top_tokens": [
+        {
+          "token": " D",
+          "token_id": 423,
+          "prob": 0.42912
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.178884
+        },
+        {
+          "token": " C",
+          "token_id": 356,
+          "prob": 0.139315
+        },
+        {
+          "token": " F",
+          "token_id": 435,
+          "prob": 0.09575
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.024209
+        },
+        {
+          "token": " H",
+          "token_id": 473,
+          "prob": 0.021365
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.021365
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.00786
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.006516
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.004767
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " D",
+      "top_tokens": [
+        {
+          "token": " D",
+          "token_id": 423,
+          "prob": 0.888928
+        },
+        {
+          "token": " C",
+          "token_id": 356,
+          "prob": 0.044257
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.018449
+        },
+        {
+          "token": " F",
+          "token_id": 435,
+          "prob": 0.005627
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.005627
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.004665
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.002497
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.001945
+        },
+        {
+          "token": "\u00a0D",
+          "token_id": 113661,
+          "prob": 0.001827
+        },
+        {
+          "token": " \u201c",
+          "token_id": 1054,
+          "prob": 0.001423
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " E",
+      "top_tokens": [
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.454609
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.167241
+        },
+        {
+          "token": " F",
+          "token_id": 435,
+          "prob": 0.14759
+        },
+        {
+          "token": " D",
+          "token_id": 423,
+          "prob": 0.069717
+        },
+        {
+          "token": " H",
+          "token_id": 473,
+          "prob": 0.025647
+        },
+        {
+          "token": " C",
+          "token_id": 356,
+          "prob": 0.017627
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.012896
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.012896
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.010044
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.005376
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " E",
+      "top_tokens": [
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.890828
+        },
+        {
+          "token": " D",
+          "token_id": 423,
+          "prob": 0.03914
+        },
+        {
+          "token": " F",
+          "token_id": 435,
+          "prob": 0.030482
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.007707
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.002835
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.001616
+        },
+        {
+          "token": " C",
+          "token_id": 356,
+          "prob": 0.001616
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.001616
+        },
+        {
+          "token": " \u201c",
+          "token_id": 1054,
+          "prob": 0.001339
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.001182
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " F",
+      "top_tokens": [
+        {
+          "token": " F",
+          "token_id": 435,
+          "prob": 0.500008
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.111567
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.111567
+        },
+        {
+          "token": " H",
+          "token_id": 473,
+          "prob": 0.046508
+        },
+        {
+          "token": " D",
+          "token_id": 423,
+          "prob": 0.031964
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.024894
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.013325
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.011759
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.011047
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.009749
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " F",
+      "top_tokens": [
+        {
+          "token": " F",
+          "token_id": 435,
+          "prob": 0.892285
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.064637
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.004399
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.004132
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.00284
+        },
+        {
+          "token": " H",
+          "token_id": 473,
+          "prob": 0.001723
+        },
+        {
+          "token": " D",
+          "token_id": 423,
+          "prob": 0.001341
+        },
+        {
+          "token": " \u201c",
+          "token_id": 1054,
+          "prob": 0.00126
+        },
+        {
+          "token": " '",
+          "token_id": 364,
+          "prob": 0.001184
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.001184
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " G",
+      "top_tokens": [
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.512388
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.146802
+        },
+        {
+          "token": " H",
+          "token_id": 473,
+          "prob": 0.08904
+        },
+        {
+          "token": " F",
+          "token_id": 435,
+          "prob": 0.037117
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.022513
+        },
+        {
+          "token": " K",
+          "token_id": 735,
+          "prob": 0.018664
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.016471
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.015473
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.009385
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.008816
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " G",
+      "top_tokens": [
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.860298
+        },
+        {
+          "token": " F",
+          "token_id": 435,
+          "prob": 0.06232
+        },
+        {
+          "token": " H",
+          "token_id": 473,
+          "prob": 0.013063
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.00617
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.004514
+        },
+        {
+          "token": "\u00a0G",
+          "token_id": 121890,
+          "prob": 0.003516
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.003103
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.002915
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.002738
+        },
+        {
+          "token": " \u201c",
+          "token_id": 1054,
+          "prob": 0.002132
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " H",
+      "top_tokens": [
+        {
+          "token": " H",
+          "token_id": 473,
+          "prob": 0.287711
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.135905
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.119936
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.082431
+        },
+        {
+          "token": " L",
+          "token_id": 445,
+          "prob": 0.049997
+        },
+        {
+          "token": " F",
+          "token_id": 435,
+          "prob": 0.038937
+        },
+        {
+          "token": " K",
+          "token_id": 735,
+          "prob": 0.038937
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.030325
+        },
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.026761
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.019579
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " H",
+      "top_tokens": [
+        {
+          "token": " H",
+          "token_id": 473,
+          "prob": 0.845466
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.078641
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.017547
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.008823
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.006872
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.003455
+        },
+        {
+          "token": "\u00a0H",
+          "token_id": 119493,
+          "prob": 0.003049
+        },
+        {
+          "token": " \u201c",
+          "token_id": 1054,
+          "prob": 0.001353
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.001271
+        },
+        {
+          "token": " C",
+          "token_id": 356,
+          "prob": 0.001271
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " I",
+      "top_tokens": [
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.457136
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.115582
+        },
+        {
+          "token": " H",
+          "token_id": 473,
+          "prob": 0.079438
+        },
+        {
+          "token": " K",
+          "token_id": 735,
+          "prob": 0.070104
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.048182
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.04252
+        },
+        {
+          "token": " L",
+          "token_id": 445,
+          "prob": 0.021381
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.021381
+        },
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.015642
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.010751
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " I",
+      "top_tokens": [
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.828964
+        },
+        {
+          "token": " H",
+          "token_id": 473,
+          "prob": 0.046767
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.022091
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.010435
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.006329
+        },
+        {
+          "token": " C",
+          "token_id": 356,
+          "prob": 0.005586
+        },
+        {
+          "token": " K",
+          "token_id": 735,
+          "prob": 0.005247
+        },
+        {
+          "token": " L",
+          "token_id": 445,
+          "prob": 0.003839
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.003183
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.00299
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " J",
+      "top_tokens": [
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.120186
+        },
+        {
+          "token": " K",
+          "token_id": 735,
+          "prob": 0.120186
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.120186
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.106064
+        },
+        {
+          "token": " L",
+          "token_id": 445,
+          "prob": 0.082603
+        },
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.056772
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.044214
+        },
+        {
+          "token": " H",
+          "token_id": 473,
+          "prob": 0.039019
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.034434
+        },
+        {
+          "token": " P",
+          "token_id": 393,
+          "prob": 0.032348
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " J",
+      "top_tokens": [
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.915446
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.024396
+        },
+        {
+          "token": " K",
+          "token_id": 735,
+          "prob": 0.013058
+        },
+        {
+          "token": " L",
+          "token_id": 445,
+          "prob": 0.004804
+        },
+        {
+          "token": " j",
+          "token_id": 503,
+          "prob": 0.003102
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.002914
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.002737
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.002737
+        },
+        {
+          "token": ",",
+          "token_id": 11,
+          "prob": 0.001465
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.001376
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " K",
+      "top_tokens": [
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.300073
+        },
+        {
+          "token": " K",
+          "token_id": 735,
+          "prob": 0.206237
+        },
+        {
+          "token": " L",
+          "token_id": 445,
+          "prob": 0.141744
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.07587
+        },
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.059088
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.046018
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.024631
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.021737
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.011635
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.009646
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " K",
+      "top_tokens": [
+        {
+          "token": " K",
+          "token_id": 735,
+          "prob": 0.875709
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.049404
+        },
+        {
+          "token": " L",
+          "token_id": 445,
+          "prob": 0.014155
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.005207
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.00381
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.003579
+        },
+        {
+          "token": " k",
+          "token_id": 597,
+          "prob": 0.002618
+        },
+        {
+          "token": " letter",
+          "token_id": 6661,
+          "prob": 0.002039
+        },
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.002039
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.0018
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " L",
+      "top_tokens": [
+        {
+          "token": " L",
+          "token_id": 445,
+          "prob": 0.249038
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.1333
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.103814
+        },
+        {
+          "token": " K",
+          "token_id": 735,
+          "prob": 0.103814
+        },
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.080851
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.040654
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.038191
+        },
+        {
+          "token": " P",
+          "token_id": 393,
+          "prob": 0.029743
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.026248
+        },
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.021761
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " L",
+      "top_tokens": [
+        {
+          "token": " L",
+          "token_id": 445,
+          "prob": 0.856544
+        },
+        {
+          "token": " K",
+          "token_id": 735,
+          "prob": 0.048323
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.025865
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.010782
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.005093
+        },
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.004222
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.002902
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.001995
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.00176
+        },
+        {
+          "token": " letter",
+          "token_id": 6661,
+          "prob": 0.001654
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " M",
+      "top_tokens": [
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.53343
+        },
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.081804
+        },
+        {
+          "token": " L",
+          "token_id": 445,
+          "prob": 0.049617
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.043787
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.043787
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.023437
+        },
+        {
+          "token": " K",
+          "token_id": 735,
+          "prob": 0.022017
+        },
+        {
+          "token": " P",
+          "token_id": 393,
+          "prob": 0.01943
+        },
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.01943
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.016108
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " M",
+      "top_tokens": [
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.84473
+        },
+        {
+          "token": " L",
+          "token_id": 445,
+          "prob": 0.06934
+        },
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.014534
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.007308
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.007308
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.004433
+        },
+        {
+          "token": " \u201c",
+          "token_id": 1054,
+          "prob": 0.003452
+        },
+        {
+          "token": " K",
+          "token_id": 735,
+          "prob": 0.002689
+        },
+        {
+          "token": "\u00a0M",
+          "token_id": 111658,
+          "prob": 0.002526
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.001736
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " N",
+      "top_tokens": [
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.20692
+        },
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.161149
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.097742
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.076122
+        },
+        {
+          "token": " P",
+          "token_id": 393,
+          "prob": 0.059284
+        },
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.052318
+        },
+        {
+          "token": " L",
+          "token_id": 445,
+          "prob": 0.049148
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.04617
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.040745
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.02981
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " N",
+      "top_tokens": [
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.844063
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.061144
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.022494
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.005343
+        },
+        {
+          "token": "\u00a0N",
+          "token_id": 118420,
+          "prob": 0.003672
+        },
+        {
+          "token": " L",
+          "token_id": 445,
+          "prob": 0.003672
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.003449
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.00324
+        },
+        {
+          "token": " P",
+          "token_id": 393,
+          "prob": 0.003044
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.002371
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " O",
+      "top_tokens": [
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.204465
+        },
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.085234
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.085234
+        },
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.05858
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.05858
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.051697
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.051697
+        },
+        {
+          "token": " P",
+          "token_id": 393,
+          "prob": 0.051697
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.045622
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.045622
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " O",
+      "top_tokens": [
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.886459
+        },
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.044134
+        },
+        {
+          "token": " P",
+          "token_id": 393,
+          "prob": 0.007669
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.006768
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.004105
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.003403
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.003003
+        },
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.003003
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.002821
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.001939
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " P",
+      "top_tokens": [
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.169607
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.13209
+        },
+        {
+          "token": " P",
+          "token_id": 393,
+          "prob": 0.116569
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.102872
+        },
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.090784
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.062395
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.048593
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.037845
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.033398
+        },
+        {
+          "token": " Z",
+          "token_id": 1901,
+          "prob": 0.022954
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " P",
+      "top_tokens": [
+        {
+          "token": " P",
+          "token_id": 393,
+          "prob": 0.83621
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.060575
+        },
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.025251
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.009289
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.005998
+        },
+        {
+          "token": " p",
+          "token_id": 281,
+          "prob": 0.004388
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.004122
+        },
+        {
+          "token": " N",
+          "token_id": 452,
+          "prob": 0.003638
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.002661
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.002206
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Q",
+      "top_tokens": [
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.213818
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.188694
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.078659
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.054062
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.054062
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.047709
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.037156
+        },
+        {
+          "token": " C",
+          "token_id": 356,
+          "prob": 0.037156
+        },
+        {
+          "token": " P",
+          "token_id": 393,
+          "prob": 0.027184
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.025537
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Q",
+      "top_tokens": [
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.909314
+        },
+        {
+          "token": " P",
+          "token_id": 393,
+          "prob": 0.024232
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.014698
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.00739
+        },
+        {
+          "token": " q",
+          "token_id": 2874,
+          "prob": 0.004772
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.002894
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.002894
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.002719
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.002399
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.001649
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " R",
+      "top_tokens": [
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.232831
+        },
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.181329
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.181329
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.097058
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.045847
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.035706
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.023053
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.019112
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.016866
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.015844
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " R",
+      "top_tokens": [
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.924591
+        },
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.02464
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.00623
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.005498
+        },
+        {
+          "token": " P",
+          "token_id": 393,
+          "prob": 0.003133
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.00244
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.002153
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.0019
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.00148
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.00148
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " S",
+      "top_tokens": [
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.426135
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.12209
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.107744
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.074051
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.044914
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.039637
+        },
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.022584
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.015522
+        },
+        {
+          "token": " Z",
+          "token_id": 1901,
+          "prob": 0.014582
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.014582
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " S",
+      "top_tokens": [
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.819285
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.059349
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.052375
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.010313
+        },
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.004872
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.003348
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.00245
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.002301
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.002162
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.002162
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " T",
+      "top_tokens": [
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.251725
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.196044
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.104935
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.07212
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.07212
+        },
+        {
+          "token": " Z",
+          "token_id": 1901,
+          "prob": 0.038603
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.038603
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.034067
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.030064
+        },
+        {
+          "token": " Q",
+          "token_id": 1229,
+          "prob": 0.014201
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " T",
+      "top_tokens": [
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.908538
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.045233
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.004479
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.003952
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.002116
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.001754
+        },
+        {
+          "token": " F",
+          "token_id": 435,
+          "prob": 0.001548
+        },
+        {
+          "token": "\u00a0T",
+          "token_id": 115414,
+          "prob": 0.001548
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.001454
+        },
+        {
+          "token": " $",
+          "token_id": 400,
+          "prob": 0.001205
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " U",
+      "top_tokens": [
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.208073
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.183624
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.183624
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.143006
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.040972
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.036158
+        },
+        {
+          "token": " Z",
+          "token_id": 1901,
+          "prob": 0.02816
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.02816
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.015073
+        },
+        {
+          "token": " O",
+          "token_id": 507,
+          "prob": 0.009142
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " U",
+      "top_tokens": [
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.840327
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.05372
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.036921
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.006027
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.004997
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.004142
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.002847
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.002847
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.002675
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.002513
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " V",
+      "top_tokens": [
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.203446
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.203446
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.17954
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.058288
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.051439
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.045395
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.045395
+        },
+        {
+          "token": " Z",
+          "token_id": 1901,
+          "prob": 0.033212
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.018923
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.012218
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " V",
+      "top_tokens": [
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.909532
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.027465
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.018877
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.004212
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.00328
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.002895
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.002118
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.00199
+        },
+        {
+          "token": "\u00a0V",
+          "token_id": 118525,
+          "prob": 0.001869
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.001549
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " W",
+      "top_tokens": [
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.41781
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.153704
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.082272
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.056544
+        },
+        {
+          "token": " Z",
+          "token_id": 1901,
+          "prob": 0.044037
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.038862
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.019541
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.018357
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.011852
+        },
+        {
+          "token": " C",
+          "token_id": 356,
+          "prob": 0.011852
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " W",
+      "top_tokens": [
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.878768
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.034074
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.016095
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.008093
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.007142
+        },
+        {
+          "token": " Z",
+          "token_id": 1901,
+          "prob": 0.006303
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.004332
+        },
+        {
+          "token": " w",
+          "token_id": 289,
+          "prob": 0.003591
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.002468
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.002178
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " X",
+      "top_tokens": [
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.224715
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.224715
+        },
+        {
+          "token": " Z",
+          "token_id": 1901,
+          "prob": 0.136296
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.120281
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.023685
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.020902
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.018446
+        },
+        {
+          "token": " G",
+          "token_id": 480,
+          "prob": 0.017328
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.017328
+        },
+        {
+          "token": " F",
+          "token_id": 435,
+          "prob": 0.016278
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " X",
+      "top_tokens": [
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.906931
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.027387
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.027387
+        },
+        {
+          "token": " Z",
+          "token_id": 1901,
+          "prob": 0.006505
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.005393
+        },
+        {
+          "token": " x",
+          "token_id": 865,
+          "prob": 0.002393
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.001984
+        },
+        {
+          "token": " w",
+          "token_id": 289,
+          "prob": 0.001645
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.001364
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.001281
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Y",
+      "top_tokens": [
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.310478
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.188314
+        },
+        {
+          "token": " Z",
+          "token_id": 1901,
+          "prob": 0.146659
+        },
+        {
+          "token": " V",
+          "token_id": 650,
+          "prob": 0.069277
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.053953
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.032724
+        },
+        {
+          "token": " S",
+          "token_id": 328,
+          "prob": 0.019848
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.018646
+        },
+        {
+          "token": " R",
+          "token_id": 432,
+          "prob": 0.014521
+        },
+        {
+          "token": " T",
+          "token_id": 350,
+          "prob": 0.013641
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Y",
+      "top_tokens": [
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.890656
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.056938
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.020946
+        },
+        {
+          "token": " Z",
+          "token_id": 1901,
+          "prob": 0.0068
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.002835
+        },
+        {
+          "token": " C",
+          "token_id": 356,
+          "prob": 0.001615
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.001182
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.000812
+        },
+        {
+          "token": " U",
+          "token_id": 549,
+          "prob": 0.000717
+        },
+        {
+          "token": ".",
+          "token_id": 13,
+          "prob": 0.000673
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Z",
+      "top_tokens": [
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.231845
+        },
+        {
+          "token": " Z",
+          "token_id": 1901,
+          "prob": 0.204603
+        },
+        {
+          "token": " C",
+          "token_id": 356,
+          "prob": 0.124098
+        },
+        {
+          "token": " W",
+          "token_id": 468,
+          "prob": 0.066425
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.042887
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.040289
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.02769
+        },
+        {
+          "token": " D",
+          "token_id": 423,
+          "prob": 0.024436
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.021565
+        },
+        {
+          "token": " E",
+          "token_id": 469,
+          "prob": 0.020258
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " Z",
+      "top_tokens": [
+        {
+          "token": " Z",
+          "token_id": 1901,
+          "prob": 0.891029
+        },
+        {
+          "token": " Y",
+          "token_id": 816,
+          "prob": 0.034549
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.026907
+        },
+        {
+          "token": " X",
+          "token_id": 1630,
+          "prob": 0.007242
+        },
+        {
+          "token": " B",
+          "token_id": 426,
+          "prob": 0.006004
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.002664
+        },
+        {
+          "token": " \"",
+          "token_id": 330,
+          "prob": 0.002209
+        },
+        {
+          "token": " z",
+          "token_id": 1167,
+          "prob": 0.001949
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.001426
+        },
+        {
+          "token": " \u201c",
+          "token_id": 1054,
+          "prob": 0.001258
+        }
+      ],
+      "correct": true
+    }
+  ]
+}

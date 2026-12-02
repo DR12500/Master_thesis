@@ -1,0 +1,10 @@
+{
+  "n_arc_steps": 150,
+  "n_centroids": 24,
+  "n_interior_per_pair": 1,
+  "path_mode": "linear",
+  "periodic_dims": [],
+  "periods": [],
+  "belief_periodic_dims": [],
+  "belief_periods": []
+}

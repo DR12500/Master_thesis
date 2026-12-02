@@ -1,0 +1,196 @@
+{
+  "samples": [
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter A, we increment by two. The result is letter",
+      "raw_output": " C"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter B, we increment by one. The result is letter",
+      "raw_output": " C"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter B, we increment by two. The result is letter",
+      "raw_output": " D"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter C, we increment by one. The result is letter",
+      "raw_output": " D"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter C, we increment by two. The result is letter",
+      "raw_output": " E"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter D, we increment by one. The result is letter",
+      "raw_output": " E"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter D, we increment by two. The result is letter",
+      "raw_output": " F"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter E, we increment by one. The result is letter",
+      "raw_output": " F"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter E, we increment by two. The result is letter",
+      "raw_output": " G"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter F, we increment by one. The result is letter",
+      "raw_output": " G"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter F, we increment by two. The result is letter",
+      "raw_output": " H"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter G, we increment by one. The result is letter",
+      "raw_output": " H"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter G, we increment by two. The result is letter",
+      "raw_output": " I"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter H, we increment by one. The result is letter",
+      "raw_output": " I"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter H, we increment by two. The result is letter",
+      "raw_output": " J"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter I, we increment by one. The result is letter",
+      "raw_output": " J"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter I, we increment by two. The result is letter",
+      "raw_output": " K"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter J, we increment by one. The result is letter",
+      "raw_output": " K"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter J, we increment by two. The result is letter",
+      "raw_output": " L"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter K, we increment by one. The result is letter",
+      "raw_output": " L"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter K, we increment by two. The result is letter",
+      "raw_output": " M"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter L, we increment by one. The result is letter",
+      "raw_output": " M"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter L, we increment by two. The result is letter",
+      "raw_output": " N"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter M, we increment by one. The result is letter",
+      "raw_output": " N"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter M, we increment by two. The result is letter",
+      "raw_output": " O"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter N, we increment by one. The result is letter",
+      "raw_output": " O"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter N, we increment by two. The result is letter",
+      "raw_output": " P"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter O, we increment by one. The result is letter",
+      "raw_output": " P"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter O, we increment by two. The result is letter",
+      "raw_output": " Q"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter P, we increment by one. The result is letter",
+      "raw_output": " Q"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter P, we increment by two. The result is letter",
+      "raw_output": " R"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter Q, we increment by one. The result is letter",
+      "raw_output": " R"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter Q, we increment by two. The result is letter",
+      "raw_output": " S"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter R, we increment by one. The result is letter",
+      "raw_output": " S"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter R, we increment by two. The result is letter",
+      "raw_output": " T"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter S, we increment by one. The result is letter",
+      "raw_output": " T"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter S, we increment by two. The result is letter",
+      "raw_output": " U"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter T, we increment by one. The result is letter",
+      "raw_output": " U"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter T, we increment by two. The result is letter",
+      "raw_output": " V"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter U, we increment by one. The result is letter",
+      "raw_output": " V"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter U, we increment by two. The result is letter",
+      "raw_output": " W"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter V, we increment by one. The result is letter",
+      "raw_output": " W"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter V, we increment by two. The result is letter",
+      "raw_output": " X"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter W, we increment by one. The result is letter",
+      "raw_output": " X"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter W, we increment by two. The result is letter",
+      "raw_output": " Y"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter X, we increment by one. The result is letter",
+      "raw_output": " Y"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter X, we increment by two. The result is letter",
+      "raw_output": " Z"
+    },
+    {
+      "raw_input": "Consider letters in the alphabet. Starting at letter Y, we increment by one. The result is letter",
+      "raw_output": " Z"
+    }
+  ]
+}

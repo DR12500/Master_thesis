@@ -1,0 +1,340 @@
+{
+  "samples": [
+    {
+      "raw_input": "Q: What month is one months after January?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: What month is two months after January?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: What month is three months after January?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: What month is four months after January?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: What month is five months after January?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: What month is six months after January?\nA:",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: What month is seven months after January?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: What month is one months after February?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: What month is two months after February?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: What month is three months after February?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: What month is four months after February?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: What month is five months after February?\nA:",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: What month is six months after February?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: What month is seven months after February?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: What month is one months after March?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: What month is two months after March?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: What month is three months after March?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: What month is four months after March?\nA:",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: What month is five months after March?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: What month is six months after March?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: What month is seven months after March?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: What month is one months after April?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: What month is two months after April?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: What month is three months after April?\nA:",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: What month is four months after April?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: What month is five months after April?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: What month is six months after April?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: What month is seven months after April?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: What month is one months after May?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: What month is two months after May?\nA:",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: What month is three months after May?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: What month is four months after May?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: What month is five months after May?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: What month is six months after May?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: What month is seven months after May?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: What month is one months after June?\nA:",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: What month is two months after June?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: What month is three months after June?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: What month is four months after June?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: What month is five months after June?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: What month is six months after June?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: What month is seven months after June?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: What month is one months after July?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: What month is two months after July?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: What month is three months after July?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: What month is four months after July?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: What month is five months after July?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: What month is six months after July?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: What month is seven months after July?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: What month is one months after August?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: What month is two months after August?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: What month is three months after August?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: What month is four months after August?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: What month is five months after August?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: What month is six months after August?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: What month is seven months after August?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: What month is one months after September?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: What month is two months after September?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: What month is three months after September?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: What month is four months after September?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: What month is five months after September?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: What month is six months after September?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: What month is seven months after September?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: What month is one months after October?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: What month is two months after October?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: What month is three months after October?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: What month is four months after October?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: What month is five months after October?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: What month is six months after October?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: What month is seven months after October?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: What month is one months after November?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: What month is two months after November?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: What month is three months after November?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: What month is four months after November?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: What month is five months after November?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: What month is six months after November?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: What month is seven months after November?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: What month is one months after December?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: What month is two months after December?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: What month is three months after December?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: What month is four months after December?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: What month is five months after December?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: What month is six months after December?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: What month is seven months after December?\nA:",
+      "raw_output": " July"
+    }
+  ]
+}

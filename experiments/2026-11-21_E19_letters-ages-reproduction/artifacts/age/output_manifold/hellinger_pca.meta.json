@@ -1,0 +1,9 @@
+{
+  "_format_version": 1,
+  "_schema": "tensors_with_meta",
+  "n_components_": 3,
+  "n_features_in_": 92,
+  "n_samples_": 909,
+  "whiten": false,
+  "svd_solver": "auto"
+}

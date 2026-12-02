@@ -1,0 +1,106 @@
+{
+  "analysis": "pullback",
+  "subspace": null,
+  "activation_manifold": null,
+  "replot_only": false,
+  "n_prompts": 16,
+  "n_pairs": 25,
+  "belief_path": {
+    "n_steps": 20,
+    "output_manifold_ckpt": null
+  },
+  "embedding_optim": {
+    "n_steps": 20,
+    "k_opt": 32,
+    "init": "linear",
+    "k_init": 20,
+    "fix_start": false,
+    "fix_end": false,
+    "path_length_weight": 0,
+    "norm_reg_weight": 0.0005,
+    "convergence_window": 2,
+    "convergence_tol": 0.001,
+    "fwd_chunk_size": 4,
+    "max_path_snapshots": 1,
+    "log_spaced_snapshots": true,
+    "trajectory_param": "tps",
+    "name": "lbfgs",
+    "spring_k": 0.1,
+    "tps": {
+      "n_control_points": 10,
+      "smoothness": 0.0
+    },
+    "adam": {
+      "steps": 250,
+      "lr": 0.5
+    },
+    "lbfgs": {
+      "steps": 50,
+      "lr": 1.0,
+      "max_iter": 5,
+      "line_search_fn": "strong_wolfe"
+    },
+    "basin_hopping": {
+      "n_hops": 50,
+      "step_size": 0.5,
+      "temperature": 1.0,
+      "n_candidates": 5,
+      "lbfgs_steps": 5,
+      "lbfgs_lr": 1.0,
+      "lbfgs_max_iter": 20,
+      "lbfgs_line_search_fn": "strong_wolfe"
+    }
+  },
+  "model": "llama31_8b",
+  "task": "natural_domains_arithmetic",
+  "task_config": {
+    "name": "natural_domains_arithmetic",
+    "domain_type": "alphabet",
+    "variant": "alphabet",
+    "number_range": 2,
+    "number_groups": null,
+    "max_new_tokens": 1,
+    "colormap": "vanimo",
+    "colormap_range": [
+      0.15,
+      0.85
+    ],
+    "colormap2": null,
+    "intervention_metric": "kl",
+    "reference_source": "empirical",
+    "n_train": 1000,
+    "n_test": 1000,
+    "enumerate_all": true,
+    "balanced": false,
+    "resample_variable": "all",
+    "distance_function": "hellinger",
+    "target_variable": "result",
+    "result_entities": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y",
+      "Z"
+    ]
+  },
+  "seed": 42
+}

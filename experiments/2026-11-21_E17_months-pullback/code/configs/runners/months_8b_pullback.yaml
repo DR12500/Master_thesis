@@ -1,0 +1,17 @@
+# @package _global_
+# E17 (D007_2_1_1): pullback step only, for months, on E11's artifacts (subspace, activation/output manifold are reused from there).
+# Same settings as causalab's months_8b_pipeline; pullback switched on. norm_reg_weight 5e-4 = the paper's months path-norm weight
+# (Wurgaft et al. [21], App. A.8); everything else = causalab's pullback defaults.
+defaults:
+- /base
+- /task: natural_domains_arithmetic_months
+- /model: llama31_8b
+- /analysis/pullback
+- _self_
+
+task:
+  target_variable: result
+
+pullback:
+  embedding_optim:
+    norm_reg_weight: 5.0e-4

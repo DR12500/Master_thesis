@@ -1,0 +1,371 @@
+{
+ "note": "fix1 = k-means on early layer (best silhouette among h4/h8/h12), circle at h29; fix2 = coarse k at h29; loop = trained circle R\u00b2 > max of 5 random",
+ "weekdays": {
+  "early_layers": {
+   "4": {
+    "silhouette": {
+     "2": 0.534,
+     "3": 0.644,
+     "4": 0.528,
+     "5": 0.551,
+     "6": 0.517,
+     "7": 0.436,
+     "8": 0.437
+    },
+    "k": 3,
+    "best_sil": 0.644,
+    "ari_vs_template": 0.713
+   },
+   "8": {
+    "silhouette": {
+     "2": 0.558,
+     "3": 0.641,
+     "4": 0.678,
+     "5": 0.593,
+     "6": 0.516,
+     "7": 0.436,
+     "8": 0.324
+    },
+    "k": 4,
+    "best_sil": 0.678,
+    "ari_vs_template": 1.0
+   },
+   "12": {
+    "silhouette": {
+     "2": 0.496,
+     "3": 0.652,
+     "4": 0.705,
+     "5": 0.63,
+     "6": 0.565,
+     "7": 0.514,
+     "8": 0.478
+    },
+    "k": 4,
+    "best_sil": 0.705,
+    "ari_vs_template": 1.0
+   }
+  },
+  "fix1": {
+   "layer": 12,
+   "k": 4,
+   "ari_vs_template": 1.0,
+   "groups": {
+    "0": {
+     "n": 98,
+     "templates": {
+      "0": 0,
+      "1": 0,
+      "2": 98,
+      "3": 0
+     },
+     "purity": 1.0,
+     "order": 3,
+     "spread": 0.733,
+     "r2_trained": 0.138,
+     "r2_random_max": 0.204,
+     "loop_found": false
+    },
+    "1": {
+     "n": 98,
+     "templates": {
+      "0": 0,
+      "1": 98,
+      "2": 0,
+      "3": 0
+     },
+     "purity": 1.0,
+     "order": 7,
+     "spread": 0.649,
+     "r2_trained": 0.379,
+     "r2_random_max": 0.144,
+     "loop_found": true
+    },
+    "2": {
+     "n": 98,
+     "templates": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 98
+     },
+     "purity": 1.0,
+     "order": 1,
+     "spread": 0.861,
+     "r2_trained": 0.141,
+     "r2_random_max": 0.207,
+     "loop_found": false
+    },
+    "3": {
+     "n": 98,
+     "templates": {
+      "0": 98,
+      "1": 0,
+      "2": 0,
+      "3": 0
+     },
+     "purity": 1.0,
+     "order": 7,
+     "spread": 0.637,
+     "r2_trained": 0.353,
+     "r2_random_max": 0.154,
+     "loop_found": true
+    }
+   },
+   "verdict": {
+    "no_phrasing_split": true,
+    "circle_in_phrasing_0or1_group": true,
+    "works": true
+   }
+  },
+  "fix2": {
+   "layer": 29,
+   "silhouette": {
+    "2": 0.334,
+    "3": 0.383,
+    "4": 0.399,
+    "5": 0.407,
+    "6": 0.42,
+    "7": 0.431,
+    "8": 0.43
+   },
+   "k": 4,
+   "ari_vs_template": 0.664,
+   "groups": {
+    "0": {
+     "n": 98,
+     "templates": {
+      "0": 0,
+      "1": 0,
+      "2": 98,
+      "3": 0
+     },
+     "purity": 1.0,
+     "order": 3,
+     "spread": 0.733,
+     "r2_trained": 0.138,
+     "r2_random_max": 0.204,
+     "loop_found": false
+    },
+    "1": {
+     "n": 95,
+     "templates": {
+      "0": 46,
+      "1": 49,
+      "2": 0,
+      "3": 0
+     },
+     "purity": 0.516,
+     "order": 7,
+     "spread": 0.294,
+     "r2_trained": 0.242,
+     "r2_random_max": 0.274,
+     "loop_found": false
+    },
+    "2": {
+     "n": 101,
+     "templates": {
+      "0": 52,
+      "1": 49,
+      "2": 0,
+      "3": 0
+     },
+     "purity": 0.515,
+     "order": 7,
+     "spread": 0.333,
+     "r2_trained": 0.378,
+     "r2_random_max": 0.26,
+     "loop_found": true
+    },
+    "3": {
+     "n": 98,
+     "templates": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 98
+     },
+     "purity": 1.0,
+     "order": 1,
+     "spread": 0.861,
+     "r2_trained": 0.141,
+     "r2_random_max": 0.207,
+     "loop_found": false
+    }
+   },
+   "verdict": {
+    "no_phrasing_split": false,
+    "circle_in_phrasing_0or1_group": true,
+    "works": false
+   }
+  }
+ },
+ "months": {
+  "early_layers": {
+   "4": {
+    "silhouette": {
+     "2": 0.557,
+     "3": 0.658,
+     "4": 0.552,
+     "5": 0.573,
+     "6": 0.549,
+     "7": 0.554,
+     "8": 0.552
+    },
+    "k": 3,
+    "best_sil": 0.658,
+    "ari_vs_template": 0.713
+   },
+   "8": {
+    "silhouette": {
+     "2": 0.545,
+     "3": 0.661,
+     "4": 0.712,
+     "5": 0.68,
+     "6": 0.593,
+     "7": 0.56,
+     "8": 0.483
+    },
+    "k": 4,
+    "best_sil": 0.712,
+    "ari_vs_template": 1.0
+   },
+   "12": {
+    "silhouette": {
+     "2": 0.507,
+     "3": 0.653,
+     "4": 0.753,
+     "5": 0.747,
+     "6": 0.67,
+     "7": 0.612,
+     "8": 0.532
+    },
+    "k": 4,
+    "best_sil": 0.753,
+    "ari_vs_template": 1.0
+   }
+  },
+  "fix1": {
+   "layer": 12,
+   "k": 4,
+   "ari_vs_template": 1.0,
+   "groups": {
+    "0": {
+     "n": 132,
+     "templates": {
+      "0": 0,
+      "1": 0,
+      "2": 132,
+      "3": 0
+     },
+     "purity": 1.0,
+     "order": 3,
+     "spread": 0.443,
+     "r2_trained": 0.24,
+     "r2_random_max": 0.212,
+     "loop_found": true
+    },
+    "1": {
+     "n": 132,
+     "templates": {
+      "0": 0,
+      "1": 132,
+      "2": 0,
+      "3": 0
+     },
+     "purity": 1.0,
+     "order": 12,
+     "spread": 0.12,
+     "r2_trained": 0.247,
+     "r2_random_max": 0.17,
+     "loop_found": true
+    },
+    "2": {
+     "n": 132,
+     "templates": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 132
+     },
+     "purity": 1.0,
+     "order": 7,
+     "spread": 0.802,
+     "r2_trained": 0.264,
+     "r2_random_max": 0.209,
+     "loop_found": true
+    },
+    "3": {
+     "n": 132,
+     "templates": {
+      "0": 132,
+      "1": 0,
+      "2": 0,
+      "3": 0
+     },
+     "purity": 1.0,
+     "order": 12,
+     "spread": 0.113,
+     "r2_trained": 0.288,
+     "r2_random_max": 0.208,
+     "loop_found": true
+    }
+   },
+   "verdict": {
+    "no_phrasing_split": true,
+    "circle_in_phrasing_0or1_group": true,
+    "works": true
+   }
+  },
+  "fix2": {
+   "layer": 29,
+   "silhouette": {
+    "2": 0.336,
+    "3": 0.35,
+    "4": 0.326,
+    "5": 0.333,
+    "6": 0.341,
+    "7": 0.338,
+    "8": 0.303
+   },
+   "k": 2,
+   "ari_vs_template": 0.499,
+   "groups": {
+    "0": {
+     "n": 264,
+     "templates": {
+      "0": 0,
+      "1": 0,
+      "2": 132,
+      "3": 132
+     },
+     "purity": 0.5,
+     "order": 5,
+     "spread": 0.926,
+     "r2_trained": 0.346,
+     "r2_random_max": 0.431,
+     "loop_found": false
+    },
+    "1": {
+     "n": 264,
+     "templates": {
+      "0": 132,
+      "1": 132,
+      "2": 0,
+      "3": 0
+     },
+     "purity": 0.5,
+     "order": 12,
+     "spread": 0.113,
+     "r2_trained": 0.288,
+     "r2_random_max": 0.388,
+     "loop_found": false
+    }
+   },
+   "verdict": {
+    "no_phrasing_split": true,
+    "circle_in_phrasing_0or1_group": false,
+    "works": false
+   }
+  }
+ }
+}

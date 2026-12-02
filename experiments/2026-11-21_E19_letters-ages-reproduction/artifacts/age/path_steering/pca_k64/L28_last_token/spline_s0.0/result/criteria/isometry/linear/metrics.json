@@ -1,0 +1,8 @@
+{
+  "pearson_r": 0.356962413362214,
+  "n_pairs": 4095,
+  "n_centroids": 91,
+  "n_interior_per_pair": 0,
+  "n_vertices": 91,
+  "n_excluded_same_geodesic": 0
+}

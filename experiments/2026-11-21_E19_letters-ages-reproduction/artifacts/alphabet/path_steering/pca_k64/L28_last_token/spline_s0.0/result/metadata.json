@@ -1,0 +1,105 @@
+{
+  "analysis": "path_steering",
+  "subspace": "pca_k64",
+  "activation_manifold": "L28_last_token/spline_s0.0",
+  "model": "meta-llama/Llama-3.1-8B",
+  "task": "natural_domains_arithmetic",
+  "task_config": {
+    "name": "natural_domains_arithmetic",
+    "domain_type": "alphabet",
+    "variant": "alphabet",
+    "number_range": 2,
+    "number_groups": null,
+    "max_new_tokens": 1,
+    "colormap": "vanimo",
+    "colormap_range": [
+      0.15,
+      0.85
+    ],
+    "colormap2": null,
+    "intervention_metric": "kl",
+    "reference_source": "empirical",
+    "n_train": 1000,
+    "n_test": 1000,
+    "enumerate_all": true,
+    "balanced": false,
+    "resample_variable": "all",
+    "distance_function": "hellinger",
+    "target_variable": "result",
+    "result_entities": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y",
+      "Z"
+    ]
+  },
+  "criteria": {
+    "coherence/geometric": {
+      "mean": 0.9522672295570374,
+      "se": 0.0004851924895774573,
+      "worst_mean": 0.9384994506835938,
+      "worst_se": 0.0016048488905653358
+    },
+    "distance_from_behavior_manifold/geometric": {
+      "mean": 2.3462069034576416,
+      "se": 0.0676761120557785,
+      "geodesic_mean": 2.874220848083496,
+      "geodesic_se": 0.08113426715135574
+    },
+    "isometry/geometric": {
+      "pearson_r": 0.9995742441392123,
+      "n_pairs": 44298,
+      "n_centroids": 24,
+      "n_interior_per_pair": 1,
+      "n_vertices": 300,
+      "n_excluded_same_geodesic": 552
+    },
+    "coherence/linear": {
+      "mean": 0.941236138343811,
+      "se": 0.0013637130614370108,
+      "worst_mean": 0.9293828010559082,
+      "worst_se": 0.0022972221486270428
+    },
+    "distance_from_behavior_manifold/linear": {
+      "mean": 6.938328742980957,
+      "se": 0.2700284719467163,
+      "geodesic_mean": 53.889408111572266,
+      "geodesic_se": 4.653045654296875
+    },
+    "isometry/linear": {
+      "pearson_r": 0.7118085438202199,
+      "n_pairs": 44298,
+      "n_centroids": 24,
+      "n_interior_per_pair": 1,
+      "n_vertices": 300,
+      "n_excluded_same_geodesic": 552
+    }
+  },
+  "visualizations": [],
+  "path_modes": [
+    "geometric",
+    "linear"
+  ],
+  "n_eval_samples": 100,
+  "seed": 42
+}

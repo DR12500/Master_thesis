@@ -1,0 +1,29 @@
+{
+  "manifold_method": "spline",
+  "ambient_dim": 64,
+  "intrinsic_dim": 1,
+  "n_samples": 909,
+  "n_centroids": 91,
+  "n_filtered": 0,
+  "min_samples_per_centroid": 9,
+  "max_samples_per_centroid": 10,
+  "mean_samples_per_centroid": 9.989010989010989,
+  "parameter_names": [
+    "result"
+  ],
+  "recon_mse": 0.3501666644290991,
+  "residual": 4.686815856706978,
+  "max_control_points": "all",
+  "chord_length": false,
+  "config": {
+    "smoothness": 0.0,
+    "min_samples_per_centroid": 1,
+    "max_control_points": "all",
+    "chord_length": false,
+    "device": "cuda",
+    "batch_size": 32,
+    "intrinsic_mode": "parameter",
+    "spline_method": "auto"
+  },
+  "unit_id": "ResidualStream(Layer-28,block_output,Token-last_token)"
+}

@@ -31,13 +31,18 @@ __pycache__/
 Thumbs.db
 .DS_Store
 
-# Experiments (D006, 2026-11-21): not pushed by default. To publish a promising one,
-# add a line `!experiments/<folder>/` below. Large files stay ignored even then.
-experiments/*
+# Experiments (D008, 2026-12-02): pushed in a "light" form that is enough to reproduce them
+# (scripts, README, results, figures + small .json/.yaml configs/results inside artifacts/);
+# see experiments/REPRODUCE.md. Large, regenerable files stay on pascal.
 experiments/**/data/
 experiments/**/pylib/
 experiments/**/logs/
+experiments/**/artifacts/**
+!experiments/**/artifacts/**/
+!experiments/**/artifacts/**/*.json
+!experiments/**/artifacts/**/*.yaml
 *.safetensors
+*.html
 
 # Reference PDFs (D006, 2026-11-21): third-party papers, 254 MB. The index with arXiv links is expose/README.md.
 expose/sources/*.pdf

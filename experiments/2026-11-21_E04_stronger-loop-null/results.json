@@ -1,0 +1,627 @@
+{
+ "note": "real_top = top H1 bar / median pairwise distance; p = (1+#null>=real)/(1+N); loop_found at p<0.05",
+ "weekdays": {
+  "template_0": {
+   "n": 98,
+   "real_top": 0.193,
+   "k_silhouette": 15,
+   "silhouette": 0.318,
+   "colshuffle": {
+    "null_max": 0.191,
+    "p": 0.02
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.181,
+     "gauss_p": 0.059,
+     "perm_q95": 0.187,
+     "perm_p": 0.059
+    },
+    "10": {
+     "gauss_q95": 0.19,
+     "gauss_p": 0.02,
+     "perm_q95": 0.187,
+     "perm_p": 0.059
+    },
+    "15": {
+     "gauss_q95": 0.182,
+     "gauss_p": 0.059,
+     "perm_q95": 0.185,
+     "perm_p": 0.059
+    }
+   },
+   "loop_found": {
+    "colshuffle": true,
+    "cluster_gauss": false,
+    "cluster_perm": false,
+    "cluster_all_k": false
+   }
+  },
+  "template_1": {
+   "n": 98,
+   "real_top": 0.266,
+   "k_silhouette": 11,
+   "silhouette": 0.292,
+   "colshuffle": {
+    "null_max": 0.196,
+    "p": 0.02
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.19,
+     "gauss_p": 0.02,
+     "perm_q95": 0.195,
+     "perm_p": 0.02
+    },
+    "10": {
+     "gauss_q95": 0.189,
+     "gauss_p": 0.02,
+     "perm_q95": 0.212,
+     "perm_p": 0.02
+    },
+    "11": {
+     "gauss_q95": 0.181,
+     "gauss_p": 0.02,
+     "perm_q95": 0.223,
+     "perm_p": 0.02
+    },
+    "15": {
+     "gauss_q95": 0.195,
+     "gauss_p": 0.02,
+     "perm_q95": 0.213,
+     "perm_p": 0.02
+    }
+   },
+   "loop_found": {
+    "colshuffle": true,
+    "cluster_gauss": true,
+    "cluster_perm": true,
+    "cluster_all_k": true
+   }
+  },
+  "template_2": {
+   "n": 98,
+   "real_top": 0.253,
+   "k_silhouette": 3,
+   "silhouette": 0.245,
+   "colshuffle": {
+    "null_max": 0.194,
+    "p": 0.02
+   },
+   "cluster": {
+    "3": {
+     "gauss_q95": 0.254,
+     "gauss_p": 0.078,
+     "perm_q95": 0.224,
+     "perm_p": 0.039
+    },
+    "5": {
+     "gauss_q95": 0.232,
+     "gauss_p": 0.02,
+     "perm_q95": 0.233,
+     "perm_p": 0.059
+    },
+    "10": {
+     "gauss_q95": 0.192,
+     "gauss_p": 0.02,
+     "perm_q95": 0.203,
+     "perm_p": 0.02
+    },
+    "15": {
+     "gauss_q95": 0.197,
+     "gauss_p": 0.039,
+     "perm_q95": 0.213,
+     "perm_p": 0.039
+    }
+   },
+   "loop_found": {
+    "colshuffle": true,
+    "cluster_gauss": false,
+    "cluster_perm": true,
+    "cluster_all_k": false
+   }
+  },
+  "template_3": {
+   "n": 98,
+   "real_top": 0.238,
+   "k_silhouette": 9,
+   "silhouette": 0.323,
+   "colshuffle": {
+    "null_max": 0.206,
+    "p": 0.02
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.249,
+     "gauss_p": 0.098,
+     "perm_q95": 0.265,
+     "perm_p": 0.157
+    },
+    "9": {
+     "gauss_q95": 0.232,
+     "gauss_p": 0.039,
+     "perm_q95": 0.246,
+     "perm_p": 0.118
+    },
+    "10": {
+     "gauss_q95": 0.226,
+     "gauss_p": 0.039,
+     "perm_q95": 0.247,
+     "perm_p": 0.137
+    },
+    "15": {
+     "gauss_q95": 0.184,
+     "gauss_p": 0.02,
+     "perm_q95": 0.166,
+     "perm_p": 0.02
+    }
+   },
+   "loop_found": {
+    "colshuffle": true,
+    "cluster_gauss": true,
+    "cluster_perm": false,
+    "cluster_all_k": false
+   }
+  },
+  "centered": {
+   "n": 392,
+   "real_top": 0.193,
+   "k_silhouette": 16,
+   "silhouette": 0.291,
+   "colshuffle": {
+    "null_max": 0.205,
+    "p": 0.095
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.199,
+     "gauss_p": 0.238,
+     "perm_q95": 0.226,
+     "perm_p": 0.333
+    },
+    "10": {
+     "gauss_q95": 0.2,
+     "gauss_p": 0.143,
+     "perm_q95": 0.184,
+     "perm_p": 0.048
+    },
+    "15": {
+     "gauss_q95": 0.195,
+     "gauss_p": 0.095,
+     "perm_q95": 0.23,
+     "perm_p": 0.143
+    },
+    "16": {
+     "gauss_q95": 0.216,
+     "gauss_p": 0.286,
+     "perm_q95": 0.182,
+     "perm_p": 0.048
+    }
+   },
+   "loop_found": {
+    "colshuffle": false,
+    "cluster_gauss": false,
+    "cluster_perm": true,
+    "cluster_all_k": false
+   }
+  }
+ },
+ "weekdays_random": {
+  "template_0": {
+   "n": 98,
+   "real_top": 0.238,
+   "k_silhouette": 10,
+   "silhouette": 0.452,
+   "colshuffle": {
+    "null_max": 0.173,
+    "p": 0.02
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.271,
+     "gauss_p": 0.333,
+     "perm_q95": 0.249,
+     "perm_p": 0.176
+    },
+    "10": {
+     "gauss_q95": 0.187,
+     "gauss_p": 0.02,
+     "perm_q95": 0.178,
+     "perm_p": 0.02
+    },
+    "15": {
+     "gauss_q95": 0.174,
+     "gauss_p": 0.02,
+     "perm_q95": 0.166,
+     "perm_p": 0.02
+    }
+   },
+   "loop_found": {
+    "colshuffle": true,
+    "cluster_gauss": true,
+    "cluster_perm": true,
+    "cluster_all_k": false
+   }
+  },
+  "template_1": {
+   "n": 98,
+   "real_top": 0.302,
+   "k_silhouette": 9,
+   "silhouette": 0.456,
+   "colshuffle": {
+    "null_max": 0.174,
+    "p": 0.02
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.263,
+     "gauss_p": 0.02,
+     "perm_q95": 0.273,
+     "perm_p": 0.02
+    },
+    "9": {
+     "gauss_q95": 0.207,
+     "gauss_p": 0.02,
+     "perm_q95": 0.191,
+     "perm_p": 0.02
+    },
+    "10": {
+     "gauss_q95": 0.2,
+     "gauss_p": 0.02,
+     "perm_q95": 0.18,
+     "perm_p": 0.02
+    },
+    "15": {
+     "gauss_q95": 0.2,
+     "gauss_p": 0.02,
+     "perm_q95": 0.193,
+     "perm_p": 0.02
+    }
+   },
+   "loop_found": {
+    "colshuffle": true,
+    "cluster_gauss": true,
+    "cluster_perm": true,
+    "cluster_all_k": true
+   }
+  },
+  "template_2": {
+   "n": 98,
+   "real_top": 0.25,
+   "k_silhouette": 7,
+   "silhouette": 0.562,
+   "colshuffle": {
+    "null_max": 0.221,
+    "p": 0.02
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.257,
+     "gauss_p": 0.137,
+     "perm_q95": 0.254,
+     "perm_p": 0.235
+    },
+    "7": {
+     "gauss_q95": 0.249,
+     "gauss_p": 0.078,
+     "perm_q95": 0.24,
+     "perm_p": 0.039
+    },
+    "10": {
+     "gauss_q95": 0.196,
+     "gauss_p": 0.02,
+     "perm_q95": 0.193,
+     "perm_p": 0.02
+    },
+    "15": {
+     "gauss_q95": 0.188,
+     "gauss_p": 0.02,
+     "perm_q95": 0.188,
+     "perm_p": 0.02
+    }
+   },
+   "loop_found": {
+    "colshuffle": true,
+    "cluster_gauss": false,
+    "cluster_perm": true,
+    "cluster_all_k": false
+   }
+  },
+  "template_3": {
+   "n": 98,
+   "real_top": 0.277,
+   "k_silhouette": 11,
+   "silhouette": 0.505,
+   "colshuffle": {
+    "null_max": 0.207,
+    "p": 0.02
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.277,
+     "gauss_p": 0.078,
+     "perm_q95": 0.284,
+     "perm_p": 0.098
+    },
+    "10": {
+     "gauss_q95": 0.195,
+     "gauss_p": 0.02,
+     "perm_q95": 0.197,
+     "perm_p": 0.02
+    },
+    "11": {
+     "gauss_q95": 0.185,
+     "gauss_p": 0.02,
+     "perm_q95": 0.175,
+     "perm_p": 0.02
+    },
+    "15": {
+     "gauss_q95": 0.18,
+     "gauss_p": 0.02,
+     "perm_q95": 0.177,
+     "perm_p": 0.02
+    }
+   },
+   "loop_found": {
+    "colshuffle": true,
+    "cluster_gauss": true,
+    "cluster_perm": true,
+    "cluster_all_k": false
+   }
+  },
+  "centered": {
+   "n": 392,
+   "real_top": 0.091,
+   "k_silhouette": 14,
+   "silhouette": 0.514,
+   "colshuffle": {
+    "null_max": 0.176,
+    "p": 1.0
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.099,
+     "gauss_p": 0.19,
+     "perm_q95": 0.089,
+     "perm_p": 0.095
+    },
+    "10": {
+     "gauss_q95": 0.158,
+     "gauss_p": 0.476,
+     "perm_q95": 0.121,
+     "perm_p": 0.238
+    },
+    "14": {
+     "gauss_q95": 0.142,
+     "gauss_p": 0.524,
+     "perm_q95": 0.147,
+     "perm_p": 0.429
+    },
+    "15": {
+     "gauss_q95": 0.145,
+     "gauss_p": 0.619,
+     "perm_q95": 0.11,
+     "perm_p": 0.286
+    }
+   },
+   "loop_found": {
+    "colshuffle": false,
+    "cluster_gauss": false,
+    "cluster_perm": false,
+    "cluster_all_k": false
+   }
+  }
+ },
+ "months": {
+  "template_0": {
+   "n": 132,
+   "real_top": 0.241,
+   "k_silhouette": 18,
+   "silhouette": 0.428,
+   "colshuffle": {
+    "null_max": 0.188,
+    "p": 0.02
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.217,
+     "gauss_p": 0.02,
+     "perm_q95": 0.206,
+     "perm_p": 0.039
+    },
+    "10": {
+     "gauss_q95": 0.177,
+     "gauss_p": 0.039,
+     "perm_q95": 0.197,
+     "perm_p": 0.02
+    },
+    "15": {
+     "gauss_q95": 0.18,
+     "gauss_p": 0.02,
+     "perm_q95": 0.207,
+     "perm_p": 0.039
+    },
+    "18": {
+     "gauss_q95": 0.195,
+     "gauss_p": 0.02,
+     "perm_q95": 0.209,
+     "perm_p": 0.02
+    }
+   },
+   "loop_found": {
+    "colshuffle": true,
+    "cluster_gauss": true,
+    "cluster_perm": true,
+    "cluster_all_k": true
+   }
+  },
+  "template_1": {
+   "n": 132,
+   "real_top": 0.216,
+   "k_silhouette": 18,
+   "silhouette": 0.324,
+   "colshuffle": {
+    "null_max": 0.192,
+    "p": 0.02
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.205,
+     "gauss_p": 0.059,
+     "perm_q95": 0.2,
+     "perm_p": 0.02
+    },
+    "10": {
+     "gauss_q95": 0.206,
+     "gauss_p": 0.059,
+     "perm_q95": 0.216,
+     "perm_p": 0.078
+    },
+    "15": {
+     "gauss_q95": 0.178,
+     "gauss_p": 0.039,
+     "perm_q95": 0.2,
+     "perm_p": 0.02
+    },
+    "18": {
+     "gauss_q95": 0.171,
+     "gauss_p": 0.02,
+     "perm_q95": 0.194,
+     "perm_p": 0.039
+    }
+   },
+   "loop_found": {
+    "colshuffle": true,
+    "cluster_gauss": true,
+    "cluster_perm": true,
+    "cluster_all_k": false
+   }
+  },
+  "template_2": {
+   "n": 132,
+   "real_top": 0.225,
+   "k_silhouette": 18,
+   "silhouette": 0.194,
+   "colshuffle": {
+    "null_max": 0.219,
+    "p": 0.02
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.198,
+     "gauss_p": 0.02,
+     "perm_q95": 0.192,
+     "perm_p": 0.02
+    },
+    "10": {
+     "gauss_q95": 0.207,
+     "gauss_p": 0.02,
+     "perm_q95": 0.196,
+     "perm_p": 0.02
+    },
+    "15": {
+     "gauss_q95": 0.193,
+     "gauss_p": 0.039,
+     "perm_q95": 0.198,
+     "perm_p": 0.02
+    },
+    "18": {
+     "gauss_q95": 0.194,
+     "gauss_p": 0.02,
+     "perm_q95": 0.204,
+     "perm_p": 0.039
+    }
+   },
+   "loop_found": {
+    "colshuffle": true,
+    "cluster_gauss": true,
+    "cluster_perm": true,
+    "cluster_all_k": true
+   }
+  },
+  "template_3": {
+   "n": 132,
+   "real_top": 0.182,
+   "k_silhouette": 8,
+   "silhouette": 0.288,
+   "colshuffle": {
+    "null_max": 0.202,
+    "p": 0.118
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.205,
+     "gauss_p": 0.333,
+     "perm_q95": 0.201,
+     "perm_p": 0.529
+    },
+    "8": {
+     "gauss_q95": 0.183,
+     "gauss_p": 0.098,
+     "perm_q95": 0.207,
+     "perm_p": 0.176
+    },
+    "10": {
+     "gauss_q95": 0.191,
+     "gauss_p": 0.176,
+     "perm_q95": 0.216,
+     "perm_p": 0.137
+    },
+    "15": {
+     "gauss_q95": 0.204,
+     "gauss_p": 0.196,
+     "perm_q95": 0.201,
+     "perm_p": 0.098
+    }
+   },
+   "loop_found": {
+    "colshuffle": false,
+    "cluster_gauss": false,
+    "cluster_perm": false,
+    "cluster_all_k": false
+   }
+  },
+  "centered": {
+   "n": 528,
+   "real_top": 0.175,
+   "k_silhouette": 18,
+   "silhouette": 0.271,
+   "colshuffle": {
+    "null_max": 0.187,
+    "p": 0.19
+   },
+   "cluster": {
+    "5": {
+     "gauss_q95": 0.224,
+     "gauss_p": 0.381,
+     "perm_q95": 0.209,
+     "perm_p": 0.238
+    },
+    "10": {
+     "gauss_q95": 0.19,
+     "gauss_p": 0.286,
+     "perm_q95": 0.205,
+     "perm_p": 0.286
+    },
+    "15": {
+     "gauss_q95": 0.201,
+     "gauss_p": 0.333,
+     "perm_q95": 0.193,
+     "perm_p": 0.571
+    },
+    "18": {
+     "gauss_q95": 0.214,
+     "gauss_p": 0.333,
+     "perm_q95": 0.218,
+     "perm_p": 0.429
+    }
+   },
+   "loop_found": {
+    "colshuffle": false,
+    "cluster_gauss": false,
+    "cluster_perm": false,
+    "cluster_all_k": false
+   }
+  }
+ }
+}

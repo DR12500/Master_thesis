@@ -1,0 +1,274 @@
+{
+ "real": {
+  "h1_top3": [
+   4.115,
+   2.728,
+   1.893
+  ],
+  "h1_ratio_1st_to_2nd": 1.51,
+  "pca_var_explained_10": 0.775,
+  "isomap": {
+   "5": {
+    "result": {
+     "adjacent_ok_of_7": 7,
+     "order": [
+      "Wed",
+      "Tue",
+      "Mon",
+      "Sun",
+      "Sat",
+      "Fri",
+      "Thu"
+     ],
+     "within_class_spread": 0.374
+    },
+    "entity": {
+     "adjacent_ok_of_7": 7,
+     "order": [
+      "Sat",
+      "Fri",
+      "Thu",
+      "Wed",
+      "Tue",
+      "Mon",
+      "Sun"
+     ],
+     "within_class_spread": 0.596
+    }
+   },
+   "7": {
+    "result": {
+     "adjacent_ok_of_7": 7,
+     "order": [
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun",
+      "Mon"
+     ],
+     "within_class_spread": 0.434
+    },
+    "entity": {
+     "adjacent_ok_of_7": 7,
+     "order": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "within_class_spread": 0.571
+    }
+   },
+   "10": {
+    "result": {
+     "adjacent_ok_of_7": 7,
+     "order": [
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun",
+      "Mon",
+      "Tue"
+     ],
+     "within_class_spread": 0.316
+    },
+    "entity": {
+     "adjacent_ok_of_7": 7,
+     "order": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "within_class_spread": 0.646
+    }
+   },
+   "14": {
+    "result": {
+     "adjacent_ok_of_7": 7,
+     "order": [
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun",
+      "Mon",
+      "Tue"
+     ],
+     "within_class_spread": 0.238
+    },
+    "entity": {
+     "adjacent_ok_of_7": 7,
+     "order": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+     ],
+     "within_class_spread": 0.651
+    }
+   }
+  }
+ },
+ "null_shuffled": {
+  "h1_top3": [
+   1.098,
+   0.998,
+   0.834
+  ],
+  "h1_ratio_1st_to_2nd": 1.1,
+  "pca_var_explained_10": 0.242,
+  "isomap": {
+   "5": {
+    "result": {
+     "adjacent_ok_of_7": 3,
+     "order": [
+      "Sun",
+      "Mon",
+      "Sat",
+      "Thu",
+      "Fri",
+      "Tue",
+      "Wed"
+     ],
+     "within_class_spread": 0.808
+    },
+    "entity": {
+     "adjacent_ok_of_7": 1,
+     "order": [
+      "Sun",
+      "Tue",
+      "Fri",
+      "Wed",
+      "Sat",
+      "Thu",
+      "Mon"
+     ],
+     "within_class_spread": 0.565
+    }
+   },
+   "7": {
+    "result": {
+     "adjacent_ok_of_7": 1,
+     "order": [
+      "Sat",
+      "Mon",
+      "Sun",
+      "Wed",
+      "Fri",
+      "Tue",
+      "Thu"
+     ],
+     "within_class_spread": 0.759
+    },
+    "entity": {
+     "adjacent_ok_of_7": 0,
+     "order": [
+      "Tue",
+      "Sun",
+      "Thu",
+      "Mon",
+      "Fri",
+      "Wed",
+      "Sat"
+     ],
+     "within_class_spread": 0.514
+    }
+   },
+   "10": {
+    "result": {
+     "adjacent_ok_of_7": 4,
+     "order": [
+      "Mon",
+      "Tue",
+      "Sun",
+      "Sat",
+      "Fri",
+      "Wed",
+      "Thu"
+     ],
+     "within_class_spread": 0.76
+    },
+    "entity": {
+     "adjacent_ok_of_7": 4,
+     "order": [
+      "Wed",
+      "Tue",
+      "Thu",
+      "Mon",
+      "Sun",
+      "Sat",
+      "Fri"
+     ],
+     "within_class_spread": 0.526
+    }
+   },
+   "14": {
+    "result": {
+     "adjacent_ok_of_7": 2,
+     "order": [
+      "Mon",
+      "Sun",
+      "Wed",
+      "Fri",
+      "Sat",
+      "Tue",
+      "Thu"
+     ],
+     "within_class_spread": 0.808
+    },
+    "entity": {
+     "adjacent_ok_of_7": 4,
+     "order": [
+      "Sat",
+      "Sun",
+      "Thu",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Fri"
+     ],
+     "within_class_spread": 0.506
+    }
+   }
+  }
+ },
+ "real_pca2_baseline": {
+  "result": [
+   7,
+   [
+    "Sun",
+    "Sat",
+    "Fri",
+    "Thu",
+    "Wed",
+    "Tue",
+    "Mon"
+   ]
+  ],
+  "entity": [
+   7,
+   [
+    "Wed",
+    "Tue",
+    "Mon",
+    "Sun",
+    "Sat",
+    "Fri",
+    "Thu"
+   ]
+  ]
+ }
+}

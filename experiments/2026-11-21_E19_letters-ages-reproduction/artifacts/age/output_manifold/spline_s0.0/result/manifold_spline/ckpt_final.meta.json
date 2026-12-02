@@ -1,0 +1,24 @@
+{
+  "_format_version": 1,
+  "_schema": "tensors_with_meta",
+  "manifold_type": "spline",
+  "manifold_state": {
+    "intrinsic_dim": 1,
+    "ambient_dim": 92,
+    "smoothness": 0.0,
+    "periodic_dims": [],
+    "periods": [],
+    "spline_method": "auto",
+    "sphere_project": true
+  },
+  "config": {
+    "smoothness": 0.0,
+    "intrinsic_dim": 1,
+    "ambient_dim": 92,
+    "n_centroids": 91,
+    "intrinsic_mode": "parameter"
+  },
+  "preprocess": {
+    "eps": 1e-08
+  }
+}
