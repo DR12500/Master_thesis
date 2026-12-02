@@ -1,0 +1,200 @@
+{
+  "samples": [
+    {
+      "raw_input": "Q: If today is Monday, what day will it be in one days?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Monday, what day will it be in two days?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Monday, what day will it be in three days?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Monday, what day will it be in four days?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Monday, what day will it be in five days?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Monday, what day will it be in six days?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: If today is Monday, what day will it be in seven days?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day will it be in one days?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day will it be in two days?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day will it be in three days?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day will it be in four days?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day will it be in five days?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day will it be in six days?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day will it be in seven days?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day will it be in one days?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day will it be in two days?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day will it be in three days?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day will it be in four days?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day will it be in five days?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day will it be in six days?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day will it be in seven days?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day will it be in one days?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day will it be in two days?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day will it be in three days?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day will it be in four days?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day will it be in five days?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day will it be in six days?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day will it be in seven days?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day will it be in one days?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day will it be in two days?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day will it be in three days?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day will it be in four days?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day will it be in five days?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day will it be in six days?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day will it be in seven days?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day will it be in one days?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day will it be in two days?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day will it be in three days?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day will it be in four days?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day will it be in five days?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day will it be in six days?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day will it be in seven days?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day will it be in one days?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day will it be in two days?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day will it be in three days?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day will it be in four days?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day will it be in five days?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day will it be in six days?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day will it be in seven days?\nA:",
+      "raw_output": " Sunday"
+    }
+  ]
+}

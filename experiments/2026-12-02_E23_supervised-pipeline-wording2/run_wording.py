@@ -16,11 +16,17 @@ WORDING2 = {  # E02's phrasing 2 (collect.py T_DAYS[2] / T_MONTHS[2]), with caus
 }
 
 domain, runner, root, *extra = sys.argv[1:]
+# Import causalab from the repo (like `python -m` from the repo root does), not from the installed package:
+# (first try, jobs 135665/135666, failed with "causalab.configs not found"; the real cause is fixed below).
+sys.path.insert(0, "/home/dominik.rittner/Master_thesis/causalab")
 from causalab.tasks.natural_domains_arithmetic import config as C  # noqa: E402
 old = C.DOMAIN_PRESETS[domain]["template"]
 C.DOMAIN_PRESETS[domain]["template"] = WORDING2[domain]
 print(f"[E23] {domain}: template {old!r} -> {WORDING2[domain]!r}", flush=True)
 
-from causalab.runner import run_exp  # noqa: E402
+# Start causalab's runner exactly like `python -m causalab.runner.run_exp`: as __main__, so Hydra finds its
+# config folder via the file path (configs/ has no __init__.py, so importing run_exp and calling main() fails:
+# second try, jobs 135680/135681). The patched preset stays in effect (same process, same sys.modules).
+import runpy  # noqa: E402
 sys.argv = ["run_exp", "--config-name", runner, f"experiment_root={root}", *extra]
-run_exp.main()
+runpy.run_module("causalab.runner.run_exp", run_name="__main__", alter_sys=True)

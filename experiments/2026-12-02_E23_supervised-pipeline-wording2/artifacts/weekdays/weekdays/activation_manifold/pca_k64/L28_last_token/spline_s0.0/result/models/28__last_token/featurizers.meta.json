@@ -1,0 +1,423 @@
+{
+  "_format_version": 1,
+  "_schema": "tensors_with_meta",
+  "skeleton": {
+    "__kind__": "dict",
+    "items": {
+      "ResidualStream(Layer-28,block_output,Token-last_token)": {
+        "__kind__": "dict",
+        "items": {
+          "model_info": {
+            "__kind__": "dict",
+            "items": {
+              "featurizer_class": {
+                "__kind__": "scalar",
+                "value": "ComposedFeaturizer"
+              },
+              "n_features": {
+                "__kind__": "scalar",
+                "value": 64
+              },
+              "featurizer_id": {
+                "__kind__": "scalar",
+                "value": "PCA >> standardize >> manifold"
+              }
+            },
+            "key_kinds": {
+              "featurizer_class": "scalar",
+              "n_features": "scalar",
+              "featurizer_id": "scalar"
+            }
+          },
+          "stages": {
+            "__kind__": "list",
+            "items": [
+              {
+                "__kind__": "dict",
+                "items": {
+                  "model_info": {
+                    "__kind__": "dict",
+                    "items": {
+                      "featurizer_class": {
+                        "__kind__": "scalar",
+                        "value": "SubspaceFeaturizerModule"
+                      },
+                      "inverse_featurizer_class": {
+                        "__kind__": "scalar",
+                        "value": "SubspaceInverseFeaturizerModule"
+                      },
+                      "n_features": {
+                        "__kind__": "scalar",
+                        "value": 48
+                      },
+                      "featurizer_id": {
+                        "__kind__": "scalar",
+                        "value": "PCA"
+                      },
+                      "additional_config": {
+                        "__kind__": "dict",
+                        "items": {
+                          "rotation_matrix": {
+                            "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/0/model_info/additional_config/rotation_matrix"
+                          },
+                          "requires_grad": {
+                            "__kind__": "scalar",
+                            "value": false
+                          }
+                        },
+                        "key_kinds": {
+                          "rotation_matrix": "scalar",
+                          "requires_grad": "scalar"
+                        }
+                      }
+                    },
+                    "key_kinds": {
+                      "featurizer_class": "scalar",
+                      "inverse_featurizer_class": "scalar",
+                      "n_features": "scalar",
+                      "featurizer_id": "scalar",
+                      "additional_config": "scalar"
+                    }
+                  },
+                  "featurizer_state_dict": {
+                    "__kind__": "dict",
+                    "items": {
+                      "rotate.parametrizations.weight.original": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/0/featurizer_state_dict/rotate.parametrizations.weight.original"
+                      },
+                      "rotate.parametrizations.weight.0.base": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/0/featurizer_state_dict/rotate.parametrizations.weight.0.base"
+                      }
+                    },
+                    "key_kinds": {
+                      "rotate.parametrizations.weight.original": "scalar",
+                      "rotate.parametrizations.weight.0.base": "scalar"
+                    }
+                  },
+                  "inverse_state_dict": {
+                    "__kind__": "dict",
+                    "items": {
+                      "rotate.parametrizations.weight.original": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/0/inverse_state_dict/rotate.parametrizations.weight.original"
+                      },
+                      "rotate.parametrizations.weight.0.base": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/0/inverse_state_dict/rotate.parametrizations.weight.0.base"
+                      }
+                    },
+                    "key_kinds": {
+                      "rotate.parametrizations.weight.original": "scalar",
+                      "rotate.parametrizations.weight.0.base": "scalar"
+                    }
+                  }
+                },
+                "key_kinds": {
+                  "model_info": "scalar",
+                  "featurizer_state_dict": "scalar",
+                  "inverse_state_dict": "scalar"
+                }
+              },
+              {
+                "__kind__": "dict",
+                "items": {
+                  "model_info": {
+                    "__kind__": "dict",
+                    "items": {
+                      "featurizer_class": {
+                        "__kind__": "scalar",
+                        "value": "StandardizeFeaturizerModule"
+                      },
+                      "inverse_featurizer_class": {
+                        "__kind__": "scalar",
+                        "value": "StandardizeInverseFeaturizerModule"
+                      },
+                      "n_features": {
+                        "__kind__": "scalar",
+                        "value": 48
+                      },
+                      "featurizer_id": {
+                        "__kind__": "scalar",
+                        "value": "standardize"
+                      },
+                      "additional_config": {
+                        "__kind__": "dict",
+                        "items": {
+                          "mean": {
+                            "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/1/model_info/additional_config/mean"
+                          },
+                          "std": {
+                            "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/1/model_info/additional_config/std"
+                          },
+                          "eps": {
+                            "__kind__": "scalar",
+                            "value": 1e-06
+                          }
+                        },
+                        "key_kinds": {
+                          "mean": "scalar",
+                          "std": "scalar",
+                          "eps": "scalar"
+                        }
+                      }
+                    },
+                    "key_kinds": {
+                      "featurizer_class": "scalar",
+                      "inverse_featurizer_class": "scalar",
+                      "n_features": "scalar",
+                      "featurizer_id": "scalar",
+                      "additional_config": "scalar"
+                    }
+                  },
+                  "featurizer_state_dict": {
+                    "__kind__": "dict",
+                    "items": {
+                      "_mean": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/1/featurizer_state_dict/_mean"
+                      },
+                      "_std": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/1/featurizer_state_dict/_std"
+                      }
+                    },
+                    "key_kinds": {
+                      "_mean": "scalar",
+                      "_std": "scalar"
+                    }
+                  },
+                  "inverse_state_dict": {
+                    "__kind__": "dict",
+                    "items": {
+                      "_mean": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/1/inverse_state_dict/_mean"
+                      },
+                      "_std": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/1/inverse_state_dict/_std"
+                      }
+                    },
+                    "key_kinds": {
+                      "_mean": "scalar",
+                      "_std": "scalar"
+                    }
+                  }
+                },
+                "key_kinds": {
+                  "model_info": "scalar",
+                  "featurizer_state_dict": "scalar",
+                  "inverse_state_dict": "scalar"
+                }
+              },
+              {
+                "__kind__": "dict",
+                "items": {
+                  "model_info": {
+                    "__kind__": "dict",
+                    "items": {
+                      "featurizer_class": {
+                        "__kind__": "scalar",
+                        "value": "ManifoldFeaturizerModule"
+                      },
+                      "inverse_featurizer_class": {
+                        "__kind__": "scalar",
+                        "value": "ManifoldInverseFeaturizerModule"
+                      },
+                      "n_features": {
+                        "__kind__": "scalar",
+                        "value": 64
+                      },
+                      "featurizer_id": {
+                        "__kind__": "scalar",
+                        "value": "manifold"
+                      },
+                      "additional_config": {
+                        "__kind__": "dict",
+                        "items": {
+                          "requires_grad": {
+                            "__kind__": "scalar",
+                            "value": false
+                          },
+                          "manifold_config": {
+                            "__kind__": "dict",
+                            "items": {
+                              "type": {
+                                "__kind__": "scalar",
+                                "value": "spline"
+                              },
+                              "intrinsic_dim": {
+                                "__kind__": "scalar",
+                                "value": 1
+                              },
+                              "ambient_dim": {
+                                "__kind__": "scalar",
+                                "value": 48
+                              },
+                              "smoothness": {
+                                "__kind__": "scalar",
+                                "value": 0.0
+                              },
+                              "periodic_dims": {
+                                "__kind__": "list",
+                                "items": []
+                              },
+                              "periods": {
+                                "__kind__": "list",
+                                "items": []
+                              },
+                              "spline_method": {
+                                "__kind__": "scalar",
+                                "value": "auto"
+                              }
+                            },
+                            "key_kinds": {
+                              "type": "scalar",
+                              "intrinsic_dim": "scalar",
+                              "ambient_dim": "scalar",
+                              "smoothness": "scalar",
+                              "periodic_dims": "scalar",
+                              "periods": "scalar",
+                              "spline_method": "scalar"
+                            }
+                          }
+                        },
+                        "key_kinds": {
+                          "requires_grad": "scalar",
+                          "manifold_config": "scalar"
+                        }
+                      }
+                    },
+                    "key_kinds": {
+                      "featurizer_class": "scalar",
+                      "inverse_featurizer_class": "scalar",
+                      "n_features": "scalar",
+                      "featurizer_id": "scalar",
+                      "additional_config": "scalar"
+                    }
+                  },
+                  "featurizer_state_dict": {
+                    "__kind__": "dict",
+                    "items": {
+                      "manifold.control_points": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/featurizer_state_dict/manifold.control_points"
+                      },
+                      "manifold.target_points": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/featurizer_state_dict/manifold.target_points"
+                      },
+                      "manifold._cp_min": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/featurizer_state_dict/manifold._cp_min"
+                      },
+                      "manifold._cp_range": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/featurizer_state_dict/manifold._cp_range"
+                      },
+                      "manifold._sphere_base": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/featurizer_state_dict/manifold._sphere_base"
+                      },
+                      "manifold.centroids": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/featurizer_state_dict/manifold.centroids"
+                      },
+                      "manifold.spline.control_points": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/featurizer_state_dict/manifold.spline.control_points"
+                      },
+                      "manifold.spline.values": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/featurizer_state_dict/manifold.spline.values"
+                      },
+                      "manifold.spline.x_sorted": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/featurizer_state_dict/manifold.spline.x_sorted"
+                      },
+                      "manifold.spline.h": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/featurizer_state_dict/manifold.spline.h"
+                      },
+                      "manifold.spline.gamma": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/featurizer_state_dict/manifold.spline.gamma"
+                      },
+                      "manifold.spline.y_hat": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/featurizer_state_dict/manifold.spline.y_hat"
+                      }
+                    },
+                    "key_kinds": {
+                      "manifold.control_points": "scalar",
+                      "manifold.target_points": "scalar",
+                      "manifold._cp_min": "scalar",
+                      "manifold._cp_range": "scalar",
+                      "manifold._sphere_base": "scalar",
+                      "manifold.centroids": "scalar",
+                      "manifold.spline.control_points": "scalar",
+                      "manifold.spline.values": "scalar",
+                      "manifold.spline.x_sorted": "scalar",
+                      "manifold.spline.h": "scalar",
+                      "manifold.spline.gamma": "scalar",
+                      "manifold.spline.y_hat": "scalar"
+                    }
+                  },
+                  "inverse_state_dict": {
+                    "__kind__": "dict",
+                    "items": {
+                      "manifold.control_points": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/inverse_state_dict/manifold.control_points"
+                      },
+                      "manifold.target_points": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/inverse_state_dict/manifold.target_points"
+                      },
+                      "manifold._cp_min": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/inverse_state_dict/manifold._cp_min"
+                      },
+                      "manifold._cp_range": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/inverse_state_dict/manifold._cp_range"
+                      },
+                      "manifold._sphere_base": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/inverse_state_dict/manifold._sphere_base"
+                      },
+                      "manifold.centroids": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/inverse_state_dict/manifold.centroids"
+                      },
+                      "manifold.spline.control_points": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/inverse_state_dict/manifold.spline.control_points"
+                      },
+                      "manifold.spline.values": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/inverse_state_dict/manifold.spline.values"
+                      },
+                      "manifold.spline.x_sorted": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/inverse_state_dict/manifold.spline.x_sorted"
+                      },
+                      "manifold.spline.h": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/inverse_state_dict/manifold.spline.h"
+                      },
+                      "manifold.spline.gamma": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/inverse_state_dict/manifold.spline.gamma"
+                      },
+                      "manifold.spline.y_hat": {
+                        "__tref__": "ResidualStream(Layer-28,block_output,Token-last_token)/stages/2/inverse_state_dict/manifold.spline.y_hat"
+                      }
+                    },
+                    "key_kinds": {
+                      "manifold.control_points": "scalar",
+                      "manifold.target_points": "scalar",
+                      "manifold._cp_min": "scalar",
+                      "manifold._cp_range": "scalar",
+                      "manifold._sphere_base": "scalar",
+                      "manifold.centroids": "scalar",
+                      "manifold.spline.control_points": "scalar",
+                      "manifold.spline.values": "scalar",
+                      "manifold.spline.x_sorted": "scalar",
+                      "manifold.spline.h": "scalar",
+                      "manifold.spline.gamma": "scalar",
+                      "manifold.spline.y_hat": "scalar"
+                    }
+                  }
+                },
+                "key_kinds": {
+                  "model_info": "scalar",
+                  "featurizer_state_dict": "scalar",
+                  "inverse_state_dict": "scalar"
+                }
+              }
+            ]
+          }
+        },
+        "key_kinds": {
+          "model_info": "scalar",
+          "stages": "scalar"
+        }
+      }
+    },
+    "key_kinds": {
+      "ResidualStream(Layer-28,block_output,Token-last_token)": "scalar"
+    }
+  }
+}
