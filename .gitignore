@@ -30,3 +30,20 @@ __pycache__/
 # OS
 Thumbs.db
 .DS_Store
+
+# Experiments (D006, 2026-11-21): not pushed by default. To publish a promising one,
+# add a line `!experiments/<folder>/` below. Large files stay ignored even then.
+experiments/*
+experiments/**/data/
+experiments/**/pylib/
+experiments/**/logs/
+*.safetensors
+
+# Reference PDFs (D006, 2026-11-21): third-party papers, 254 MB. The index with arXiv links is expose/README.md.
+expose/sources/*.pdf
+
+# Discussions (D008, 2026-12-02): kept on pascal only, not pushed to the public repo.
+discussions/
+
+# Presentation build logs (Slurm)
+presentations/logs/
