@@ -50,8 +50,15 @@ All arXiv titles were checked against the arXiv API on 2026-11-20. "web/journal"
 | 26 | Tiblias et al. 2026, Supervised MDS (TMLR) | `sources/26_tiblias2026_supervised-mds_2510.01025.pdf` · [arXiv:2510.01025](https://arxiv.org/abs/2510.01025) | §6 |
 | 27 | Oozeer et al. 2026, Riemannian-Manifold Steering | `sources/27_oozeer2026_riemannian-manifold-steering_2605.24942.pdf` · [arXiv:2605.24942](https://arxiv.org/abs/2605.24942) | §6 |
 | 28 | Tenenbaum, de Silva, Langford 2000, Isomap (Science) | journal, not downloaded | §6 |
-| 29 | Coifman & Lafon 2006, Diffusion Maps (ACHA) | journal, not downloaded | §6 |
+| 29 | Coifman & Lafon 2006, Diffusion Maps (ACHA) | journal, not downloaded · [DOI 10.1016/j.acha.2006.04.006](https://doi.org/10.1016/j.acha.2006.04.006) (free copies exist on course pages, unofficial) | §6; slide 10 (D017) |
 | 30 | Fay et al. 2026, Shape of Adversarial Influence (ICLR) | `sources/30_fay2026_shape-adversarial-influence_2505.20435.pdf` · [arXiv:2505.20435](https://arxiv.org/abs/2505.20435) | §8 |
 | 31 | Google DeepMind Safety Research 2025, Negative Results for SAEs | web: deepmindsafetyresearch.medium.com (see exposé for full URL) | §8 |
 | 32 | Arad, Mueller, Belinkov 2025, SAEs Are Good for Steering (EMNLP) | `sources/32_arad2025_saes-steering-feature-selection_2505.20063.pdf` · [arXiv:2505.20063](https://arxiv.org/abs/2505.20063) | §8 |
 | 33 | Sun et al. 2026, Valence-Arousal Subspace in LLMs | `sources/33_sun2026_valence-arousal_2604.03147.pdf` · [arXiv:2604.03147](https://arxiv.org/abs/2604.03147) | §8 |
+| 34 | Jones 2024, Diffusion Geometry | `sources/34_jones2024_diffusion-geometry_2405.10858.pdf` · [arXiv:2405.10858](https://arxiv.org/abs/2405.10858) | slide 10 (D017); cited in Wurgaft et al. Sec. 8 |
+| 35 | Jones & Lanners 2026, Computing Diffusion Geometry | `sources/35_jones2026_computing-diffusion-geometry_2602.06006.pdf` · [arXiv:2602.06006](https://arxiv.org/abs/2602.06006) | slide 10 (D017); Wurgaft Sec. 8 |
+| 36 | Meilă & Zhang 2023, Manifold Learning: What, How, and Why (Annu. Rev. Stat. Appl. 2024) | `sources/36_meila2023_manifold-learning-survey_2311.03757.pdf` · [arXiv:2311.03757](https://arxiv.org/abs/2311.03757) | slide 10 (D017); Wurgaft Sec. 8 |
+| 37 | Brand 2002, Charting a Manifold (NeurIPS 15) | `sources/37_brand2002_charting-a-manifold_nips.pdf` · [NeurIPS](https://papers.nips.cc/paper/2165-charting-a-manifold) | slide 10 (D017); Wurgaft Sec. 8 |
+| 38 | Schölkopf, Smola, Müller 1997, Kernel PCA (ICANN '97, LNCS 1327) | not downloaded (paywalled) · [DOI 10.1007/BFb0020217](https://doi.org/10.1007/BFb0020217); journal version Neural Computation 1998, [DOI 10.1162/089976698300017467](https://doi.org/10.1162/089976698300017467) | slide 10 (D017); Wurgaft Sec. 8 |
+| 39 | Roweis & Saul 2000, LLE (Science 290) | not downloaded · PDF on the [author page](https://cs.nyu.edu/~roweis/lle/publications.html); [DOI 10.1126/science.290.5500.2323](https://doi.org/10.1126/science.290.5500.2323) | slide 10 (D017); Wurgaft Sec. 8 |
+| 40 | Bookstein 1989, Principal Warps: Thin-Plate Splines (IEEE TPAMI 11) | not downloaded (paywalled) · [DOI 10.1109/34.24792](https://doi.org/10.1109/34.24792) | the fitting protocol Wurgaft et al. actually use (Sec. 2.2, 4, 8) |
