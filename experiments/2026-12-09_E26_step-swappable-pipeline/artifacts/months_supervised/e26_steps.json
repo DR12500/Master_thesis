@@ -1,0 +1,11 @@
+{
+  "domain": "months",
+  "runner": "runners/months/months_8b_pipeline",
+  "steps": {
+    "grouping": "supervised",
+    "order": "supervised",
+    "pairs": "supervised",
+    "readout": "supervised"
+  },
+  "hydra_extra": []
+}
