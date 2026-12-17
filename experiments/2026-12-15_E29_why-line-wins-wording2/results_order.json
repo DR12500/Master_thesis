@@ -1,0 +1,178 @@
+{
+ "weekdays_w0": {
+  "order": [
+   "Wednesday",
+   "Tuesday",
+   "Monday",
+   "Sunday",
+   "Saturday",
+   "Friday",
+   "Thursday"
+  ],
+  "neighbours_right": "7/7",
+  "raw_range": [
+   -4.698454856872559,
+   3.006499767303467
+  ],
+  "pairs_visiting_a_wrong_name": 0.0,
+  "share_of_right_names_visited": 1.0,
+  "energy_curve_mean_median": [
+   0.32350269123911857,
+   0.27517300844192505
+  ],
+  "energy_line_mean_median": [
+   1.3988576970994473,
+   1.3555238246917725
+  ],
+  "share_pairs_line_lower": 0.2,
+  "curve_energy_wrong_vs_clean_paths": [
+   null,
+   0.3215153621775763
+  ],
+  "line_energy_same_clean_paths": 0.9230469376558349
+ },
+ "weekdays_w2": {
+  "order": [
+   "Friday",
+   "Thursday",
+   "Saturday",
+   "Wednesday",
+   "Sunday",
+   "Tuesday",
+   "Monday"
+  ],
+  "neighbours_right": "2/6",
+  "raw_range": [
+   -5.7845964431762695,
+   4.37009334564209
+  ],
+  "pairs_visiting_a_wrong_name": 0.7142857142857143,
+  "share_of_right_names_visited": 0.6428571428571429,
+  "energy_curve_mean_median": [
+   0.9156933359056711,
+   0.8963675796985626
+  ],
+  "energy_line_mean_median": [
+   0.32075024999678137,
+   0.30453555285930634
+  ],
+  "share_pairs_line_lower": 0.88,
+  "curve_energy_wrong_vs_clean_paths": [
+   0.86188223361969,
+   0.4838637455056111
+  ],
+  "line_energy_same_clean_paths": 0.19251784992714724,
+  "note": "open line, not a circle (log: 'No periodic pairs detected'); corrected by hand from pos.py output, the circular order computed by order.py does not apply here"
+ },
+ "months_w0": {
+  "order": [
+   "January",
+   "February",
+   "March",
+   "April",
+   "May",
+   "June",
+   "July",
+   "August",
+   "September",
+   "October",
+   "November",
+   "December"
+  ],
+  "neighbours_right": "12/12",
+  "raw_range": [
+   -5.412988662719727,
+   2.7865240573883057
+  ],
+  "pairs_visiting_a_wrong_name": 0.0,
+  "share_of_right_names_visited": 1.0,
+  "energy_curve_mean_median": [
+   0.33425450682640073,
+   0.32840967178344727
+  ],
+  "energy_line_mean_median": [
+   1.081048738360405,
+   1.2031402587890625
+  ],
+  "share_pairs_line_lower": 0.0,
+  "curve_energy_wrong_vs_clean_paths": [
+   null,
+   0.33425450682640073
+  ],
+  "line_energy_same_clean_paths": 1.081048738360405
+ },
+ "months_w2": {
+  "order": [
+   "December",
+   "February",
+   "October",
+   "April",
+   "June",
+   "August",
+   "July",
+   "May",
+   "September",
+   "March",
+   "January",
+   "November"
+  ],
+  "neighbours_right": "2/12",
+  "raw_range": [
+   -5.4860382080078125,
+   4.875557899475098
+  ],
+  "pairs_visiting_a_wrong_name": 0.72,
+  "share_of_right_names_visited": 0.4558823529411765,
+  "energy_curve_mean_median": [
+   6.400760632157326,
+   1.285251796245575
+  ],
+  "energy_line_mean_median": [
+   0.3376863086223602,
+   0.3281528800725937
+  ],
+  "share_pairs_line_lower": 0.96,
+  "curve_energy_wrong_vs_clean_paths": [
+   6.6939138397574425,
+   5.646938098328454
+  ],
+  "line_energy_same_clean_paths": 0.32816845178604126
+ },
+ "months_w2_prefix": {
+  "order": [
+   "January",
+   "February",
+   "March",
+   "April",
+   "May",
+   "June",
+   "July",
+   "August",
+   "September",
+   "October",
+   "November",
+   "December"
+  ],
+  "neighbours_right": "12/12",
+  "raw_range": [
+   -5.84922981262207,
+   3.0518667697906494
+  ],
+  "pairs_visiting_a_wrong_name": 0.0,
+  "share_of_right_names_visited": 1.0,
+  "energy_curve_mean_median": [
+   0.3910962164402008,
+   0.38453446328639984
+  ],
+  "energy_line_mean_median": [
+   1.391565010547638,
+   1.6269873976707458
+  ],
+  "share_pairs_line_lower": 0.06,
+  "curve_energy_wrong_vs_clean_paths": [
+   null,
+   0.3910962164402008
+  ],
+  "line_energy_same_clean_paths": 1.391565010547638
+ }
+}

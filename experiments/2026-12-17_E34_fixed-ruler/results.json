@@ -1,0 +1,373 @@
+{
+ "sanity": {
+  "correct/geometric/per_pair_scores": 1.4662742614746094e-05,
+  "correct/geometric/per_pair_scores_geodesic": 3.2782554626464844e-07,
+  "correct/linear/per_pair_scores": 0.0001125335693359375,
+  "correct/linear/per_pair_scores_geodesic": 1.9073486328125e-06,
+  "wrong/geometric/per_pair_scores": 6.0439109802246094e-05,
+  "wrong/geometric/per_pair_scores_geodesic": 5.364418029785156e-07,
+  "wrong/linear/per_pair_scores": 0.0002703666687011719,
+  "wrong/linear/per_pair_scores_geodesic": 3.814697265625e-06
+ },
+ "table": {
+  "normal | steering=correct | geometric | ruler=correct": {
+   "mean": 0.34754040837287903,
+   "sd": 0.15623390674591064,
+   "se": 0.03409303352236748
+  },
+  "stricter | steering=correct | geometric | ruler=correct": {
+   "mean": 0.4686063230037689,
+   "sd": 0.15868309140205383,
+   "se": 0.03462748974561691
+  },
+  "normal | steering=correct | geometric | ruler=wrong": {
+   "mean": 1.090302586555481,
+   "sd": 0.3345112204551697,
+   "se": 0.07299633324146271
+  },
+  "stricter | steering=correct | geometric | ruler=wrong": {
+   "mean": 12.074230194091797,
+   "sd": 6.356203556060791,
+   "se": 1.3870372772216797
+  },
+  "normal | steering=correct | linear | ruler=correct": {
+   "mean": 0.9212749004364014,
+   "sd": 0.5194717049598694,
+   "se": 0.1133580133318901
+  },
+  "stricter | steering=correct | linear | ruler=correct": {
+   "mean": 4.472240924835205,
+   "sd": 3.9224328994750977,
+   "se": 0.8559449911117554
+  },
+  "normal | steering=correct | linear | ruler=wrong": {
+   "mean": 0.9071792364120483,
+   "sd": 0.3847006857395172,
+   "se": 0.08394856750965118
+  },
+  "stricter | steering=correct | linear | ruler=wrong": {
+   "mean": 7.999587059020996,
+   "sd": 6.044652938842773,
+   "se": 1.3190513849258423
+  },
+  "normal | steering=wrong | geometric | ruler=correct": {
+   "mean": 0.9726881980895996,
+   "sd": 0.26258838176727295,
+   "se": 0.05730148032307625
+  },
+  "stricter | steering=wrong | geometric | ruler=correct": {
+   "mean": 11.723716735839844,
+   "sd": 6.566927909851074,
+   "se": 1.433021068572998
+  },
+  "normal | steering=wrong | geometric | ruler=wrong": {
+   "mean": 0.39186590909957886,
+   "sd": 0.09775955975055695,
+   "se": 0.021332884207367897
+  },
+  "stricter | steering=wrong | geometric | ruler=wrong": {
+   "mean": 0.7125990390777588,
+   "sd": 0.11925149708986282,
+   "se": 0.026022808626294136
+  },
+  "normal | steering=wrong | linear | ruler=correct": {
+   "mean": 0.9212749004364014,
+   "sd": 0.5194717049598694,
+   "se": 0.1133580133318901
+  },
+  "stricter | steering=wrong | linear | ruler=correct": {
+   "mean": 4.472240924835205,
+   "sd": 3.9224328994750977,
+   "se": 0.8559449911117554
+  },
+  "normal | steering=wrong | linear | ruler=wrong": {
+   "mean": 0.9071792364120483,
+   "sd": 0.3847006857395172,
+   "se": 0.08394856750965118
+  },
+  "stricter | steering=wrong | linear | ruler=wrong": {
+   "mean": 7.999587059020996,
+   "sd": 6.044652938842773,
+   "se": 1.3190513849258423
+  }
+ },
+ "tests": {
+  "normal | ruler=correct | wrong curve vs correct curve": {
+   "mean_diff": 0.6251477003097534,
+   "t": 9.635902623537016,
+   "p": 5.881074337725265e-09
+  },
+  "normal | ruler=correct | wrong curve vs line": {
+   "mean_diff": 0.05141321197152138,
+   "t": 0.5245304916773268,
+   "p": 0.6056752763766502
+  },
+  "normal | ruler=correct | correct curve vs line": {
+   "mean_diff": -0.5737345814704895,
+   "t": -4.927879022433835,
+   "p": 8.113917555715102e-05
+  },
+  "normal | ruler=wrong | wrong curve vs correct curve": {
+   "mean_diff": -0.6984366774559021,
+   "t": -9.121014105170522,
+   "p": 1.451938655130729e-08
+  },
+  "normal | ruler=wrong | wrong curve vs line": {
+   "mean_diff": -0.5153133869171143,
+   "t": -5.997743711188378,
+   "p": 7.279662596686387e-06
+  },
+  "normal | ruler=wrong | correct curve vs line": {
+   "mean_diff": 0.18312323093414307,
+   "t": 3.377550668758381,
+   "p": 0.0029922485300762215
+  },
+  "stricter | ruler=correct | wrong curve vs correct curve": {
+   "mean_diff": 11.255110740661621,
+   "t": 7.859566738801219,
+   "p": 1.530822087918406e-07
+  },
+  "stricter | ruler=correct | wrong curve vs line": {
+   "mean_diff": 7.251476287841797,
+   "t": 4.639536141435754,
+   "p": 0.00015812771144396856
+  },
+  "stricter | ruler=correct | correct curve vs line": {
+   "mean_diff": -4.003634929656982,
+   "t": -4.661182545283936,
+   "p": 0.0001503750762303338
+  },
+  "stricter | ruler=wrong | wrong curve vs correct curve": {
+   "mean_diff": -11.361631393432617,
+   "t": -8.200949960401182,
+   "p": 7.928625707684575e-08
+  },
+  "stricter | ruler=wrong | wrong curve vs line": {
+   "mean_diff": -7.286988735198975,
+   "t": -5.534792634677177,
+   "p": 2.0364978546177448e-05
+  },
+  "stricter | ruler=wrong | correct curve vs line": {
+   "mean_diff": 4.074643611907959,
+   "t": 4.054971711960964,
+   "p": 0.0006186593697493487
+  }
+ },
+ "days_on_the_way": {
+  "correct": {
+   "Mon->Tue": [
+    "Mon",
+    "Tue"
+   ],
+   "Mon->Wed": [
+    "Mon",
+    "Tue",
+    "Wed"
+   ],
+   "Mon->Thu": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu"
+   ],
+   "Mon->Fri": [
+    "Mon",
+    "Sun",
+    "Sat",
+    "Fri"
+   ],
+   "Mon->Sat": [
+    "Mon",
+    "Sun",
+    "Sat"
+   ],
+   "Mon->Sun": [
+    "Mon",
+    "Sun"
+   ],
+   "Tue->Wed": [
+    "Tue",
+    "Wed"
+   ],
+   "Tue->Thu": [
+    "Tue",
+    "Wed",
+    "Thu"
+   ],
+   "Tue->Fri": [
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+   ],
+   "Tue->Sat": [
+    "Tue",
+    "Mon",
+    "Sun",
+    "Sat"
+   ],
+   "Tue->Sun": [
+    "Tue",
+    "Mon",
+    "Sun"
+   ],
+   "Wed->Thu": [
+    "Wed",
+    "Thu"
+   ],
+   "Wed->Fri": [
+    "Wed",
+    "Thu",
+    "Fri"
+   ],
+   "Wed->Sat": [
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+   ],
+   "Wed->Sun": [
+    "Wed",
+    "Tue",
+    "Mon",
+    "Sun"
+   ],
+   "Thu->Fri": [
+    "Thu",
+    "Fri"
+   ],
+   "Thu->Sat": [
+    "Thu",
+    "Fri",
+    "Sat"
+   ],
+   "Thu->Sun": [
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+   ],
+   "Fri->Sat": [
+    "Fri",
+    "Sat"
+   ],
+   "Fri->Sun": [
+    "Fri",
+    "Sat",
+    "Sun"
+   ],
+   "Sat->Sun": [
+    "Sat",
+    "Sun"
+   ]
+  },
+  "wrong": {
+   "Mon->Tue": [
+    "Mon",
+    "Fri",
+    "Wed",
+    "Tue"
+   ],
+   "Mon->Wed": [
+    "Mon",
+    "Fri",
+    "Wed"
+   ],
+   "Mon->Thu": [
+    "Mon",
+    "Sat",
+    "Sun",
+    "Thu"
+   ],
+   "Mon->Fri": [
+    "Mon",
+    "Fri"
+   ],
+   "Mon->Sat": [
+    "Mon",
+    "Sat"
+   ],
+   "Mon->Sun": [
+    "Mon",
+    "Sat",
+    "Sun"
+   ],
+   "Tue->Wed": [
+    "Tue",
+    "Wed"
+   ],
+   "Tue->Thu": [
+    "Tue",
+    "Thu"
+   ],
+   "Tue->Fri": [
+    "Tue",
+    "Wed",
+    "Fri"
+   ],
+   "Tue->Sat": [
+    "Tue",
+    "Thu",
+    "Sun",
+    "Sat"
+   ],
+   "Tue->Sun": [
+    "Tue",
+    "Thu",
+    "Sun"
+   ],
+   "Wed->Thu": [
+    "Wed",
+    "Tue",
+    "Thu"
+   ],
+   "Wed->Fri": [
+    "Wed",
+    "Fri"
+   ],
+   "Wed->Sat": [
+    "Wed",
+    "Fri",
+    "Mon",
+    "Sat"
+   ],
+   "Wed->Sun": [
+    "Wed",
+    "Tue",
+    "Thu",
+    "Sun"
+   ],
+   "Thu->Fri": [
+    "Thu",
+    "Tue",
+    "Wed",
+    "Fri"
+   ],
+   "Thu->Sat": [
+    "Thu",
+    "Sun",
+    "Sat"
+   ],
+   "Thu->Sun": [
+    "Thu",
+    "Sun"
+   ],
+   "Fri->Sat": [
+    "Fri",
+    "Mon",
+    "Sat"
+   ],
+   "Fri->Sun": [
+    "Fri",
+    "Mon",
+    "Sat",
+    "Sun"
+   ],
+   "Sat->Sun": [
+    "Sat",
+    "Sun"
+   ]
+  }
+ },
+ "sanity_ok": true
+}

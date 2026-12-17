@@ -1,0 +1,302 @@
+{
+ "weekdays_w0_all": {
+  "n": 98,
+  "accuracy": 0.6938775510204082,
+  "isomap": {
+   "true": 0.3243435421732991,
+   "model_answer": 0.5043691443618716,
+   "order_of_means": 7,
+   "correct_prompts_only_scored": 0.48521565016087836,
+   "untrained_max_true": 0.10013975128546898
+  },
+  "diffmap": {
+   "true": 0.4098700232919991,
+   "model_answer": 0.49670637477598967,
+   "order_of_means": 7,
+   "correct_prompts_only_scored": 0.5370358191620901,
+   "untrained_max_true": 0.08090078805576774
+  },
+  "pca": {
+   "true": 0.3511144126970579,
+   "model_answer": 0.39456736149833604,
+   "order_of_means": 4,
+   "correct_prompts_only_scored": 0.4322436552515417,
+   "untrained_max_true": 0.06950073782343005
+  }
+ },
+ "weekdays_w0_1-7": {
+  "n": 49,
+  "accuracy": 0.9183673469387755,
+  "isomap": {
+   "true": 0.6743122203927873,
+   "model_answer": 0.6444125595662273,
+   "order_of_means": 7,
+   "correct_prompts_only_scored": 0.6474571964557586,
+   "untrained_max_true": 0.11682958091273253
+  },
+  "diffmap": {
+   "true": 0.7583603627130717,
+   "model_answer": 0.7411676533835234,
+   "order_of_means": 7,
+   "correct_prompts_only_scored": 0.7389864829740649,
+   "untrained_max_true": 0.08472494506070112
+  },
+  "pca": {
+   "true": 0.7432779844468685,
+   "model_answer": 0.7242595513517158,
+   "order_of_means": 7,
+   "correct_prompts_only_scored": 0.7235632971454999,
+   "untrained_max_true": 0.13401791997293858
+  }
+ },
+ "weekdays_w1_all": {
+  "n": 98,
+  "accuracy": 0.6326530612244898,
+  "isomap": {
+   "true": 0.3487203996868178,
+   "model_answer": 0.46588346640375944,
+   "order_of_means": 7,
+   "correct_prompts_only_scored": 0.49498337906644785,
+   "untrained_max_true": 0.11561701118444978
+  },
+  "diffmap": {
+   "true": 0.3673646097583657,
+   "model_answer": 0.5043308691078547,
+   "order_of_means": 3,
+   "correct_prompts_only_scored": 0.5405579490967962,
+   "untrained_max_true": 0.05753265619637629
+  },
+  "pca": {
+   "true": 0.3175067688659148,
+   "model_answer": 0.4572409182115629,
+   "order_of_means": 4,
+   "correct_prompts_only_scored": 0.4503064835066317,
+   "untrained_max_true": 0.06145844213060342
+  }
+ },
+ "weekdays_w1_1-7": {
+  "n": 49,
+  "accuracy": 0.8979591836734694,
+  "isomap": {
+   "true": 0.7466625007409131,
+   "model_answer": 0.7278751424394799,
+   "order_of_means": 7,
+   "correct_prompts_only_scored": 0.7293217816434711,
+   "untrained_max_true": 0.08233164056037212
+  },
+  "diffmap": {
+   "true": 0.7674986092975368,
+   "model_answer": 0.7413602523702334,
+   "order_of_means": 7,
+   "correct_prompts_only_scored": 0.7457020307277308,
+   "untrained_max_true": 0.11334252694474954
+  },
+  "pca": {
+   "true": 0.7726382009559033,
+   "model_answer": 0.7594839883423413,
+   "order_of_means": 7,
+   "correct_prompts_only_scored": 0.7591808143650753,
+   "untrained_max_true": 0.11257071890629874
+  }
+ },
+ "weekdays_w2_all": {
+  "n": 98,
+  "accuracy": 0.3979591836734694,
+  "isomap": {
+   "true": 0.23922138318123964,
+   "model_answer": 0.229264155510208,
+   "order_of_means": 3,
+   "correct_prompts_only_scored": 0.29851265597444526,
+   "untrained_max_true": 0.09665496228620707
+  },
+  "diffmap": {
+   "true": 0.17106605956749174,
+   "model_answer": 0.22454779320715468,
+   "order_of_means": 4,
+   "correct_prompts_only_scored": 0.239138995589625,
+   "untrained_max_true": 0.08818970255370275
+  },
+  "pca": {
+   "true": 0.273697349661172,
+   "model_answer": 0.30421102086574603,
+   "order_of_means": 3,
+   "correct_prompts_only_scored": 0.35823086650534136,
+   "untrained_max_true": 0.0992695271000919
+  }
+ },
+ "weekdays_w2_1-7": {
+  "n": 49,
+  "accuracy": 0.673469387755102,
+  "isomap": {
+   "true": 0.545592259418912,
+   "model_answer": 0.4281871186958296,
+   "order_of_means": 7,
+   "correct_prompts_only_scored": 0.4873263618617735,
+   "untrained_max_true": 0.15877534065854115
+  },
+  "diffmap": {
+   "true": 0.4448918279016894,
+   "model_answer": 0.40526008677408115,
+   "order_of_means": 5,
+   "correct_prompts_only_scored": 0.4056824424095033,
+   "untrained_max_true": 0.0687025793097594
+  },
+  "pca": {
+   "true": 0.5350582231387421,
+   "model_answer": 0.4065067818245773,
+   "order_of_means": 7,
+   "correct_prompts_only_scored": 0.4528693721815702,
+   "untrained_max_true": 0.09684906654592056
+  }
+ },
+ "months_w0_all": {
+  "n": 132,
+  "accuracy": 0.8939393939393939,
+  "isomap": {
+   "true": 0.8564474582900362,
+   "model_answer": 0.8539638135737239,
+   "order_of_means": 12,
+   "correct_prompts_only_scored": 0.8726999511323592,
+   "untrained_max_true": 0.09874067057066263
+  },
+  "diffmap": {
+   "true": 0.522587664787983,
+   "model_answer": 0.4941046971813311,
+   "order_of_means": 1,
+   "correct_prompts_only_scored": 0.5320939626623367,
+   "untrained_max_true": 0.06781708093532152
+  },
+  "pca": {
+   "true": 0.5030648443096539,
+   "model_answer": 0.5365049506901041,
+   "order_of_means": 2,
+   "correct_prompts_only_scored": 0.5218265231990895,
+   "untrained_max_true": 0.05724729163111601
+  }
+ },
+ "months_w0_1-7": {
+  "n": 84,
+  "accuracy": 0.9880952380952381,
+  "isomap": {
+   "true": 0.9417696146659477,
+   "model_answer": 0.9388989735524241,
+   "order_of_means": 10,
+   "correct_prompts_only_scored": 0.9413774085707601,
+   "untrained_max_true": 0.16454798045501973
+  },
+  "diffmap": {
+   "true": 0.9837849757505582,
+   "model_answer": 0.9817669082822746,
+   "order_of_means": 12,
+   "correct_prompts_only_scored": 0.9836237152779211,
+   "untrained_max_true": 0.22328574457023284
+  },
+  "pca": {
+   "true": 0.9746748588292468,
+   "model_answer": 0.9730954194896971,
+   "order_of_means": 12,
+   "correct_prompts_only_scored": 0.9743697379057265,
+   "untrained_max_true": 0.13182224460105385
+  }
+ },
+ "months_w1_all": {
+  "n": 132,
+  "accuracy": 0.7575757575757576,
+  "isomap": {
+   "true": 0.8597765224968016,
+   "model_answer": 0.8491647854373451,
+   "order_of_means": 12,
+   "correct_prompts_only_scored": 0.9042181255212786,
+   "untrained_max_true": 0.08289188053081052
+  },
+  "diffmap": {
+   "true": 0.8779629758909536,
+   "model_answer": 0.8744958444724852,
+   "order_of_means": 12,
+   "correct_prompts_only_scored": 0.9362708899596375,
+   "untrained_max_true": 0.05799709747841086
+  },
+  "pca": {
+   "true": 0.8653615160018095,
+   "model_answer": 0.8839386851213018,
+   "order_of_means": 12,
+   "correct_prompts_only_scored": 0.9352618262580759,
+   "untrained_max_true": 0.0898105439862014
+  }
+ },
+ "months_w1_1-7": {
+  "n": 84,
+  "accuracy": 0.9047619047619048,
+  "isomap": {
+   "true": 0.9219198694855943,
+   "model_answer": 0.9243605190143563,
+   "order_of_means": 12,
+   "correct_prompts_only_scored": 0.9457100850895889,
+   "untrained_max_true": 0.19715772882514584
+  },
+  "diffmap": {
+   "true": 0.9728570569782373,
+   "model_answer": 0.9612496461184197,
+   "order_of_means": 12,
+   "correct_prompts_only_scored": 0.9772568673785541,
+   "untrained_max_true": 0.13846125562953893
+  },
+  "pca": {
+   "true": 0.9759803802039525,
+   "model_answer": 0.9560452932776702,
+   "order_of_means": 12,
+   "correct_prompts_only_scored": 0.9793044514471086,
+   "untrained_max_true": 0.14351341000395978
+  }
+ },
+ "months_w2_all": {
+  "n": 132,
+  "accuracy": 0.5606060606060606,
+  "isomap": {
+   "true": 0.435946932356702,
+   "model_answer": 0.532526328524041,
+   "order_of_means": 3,
+   "correct_prompts_only_scored": 0.5525304610136441,
+   "untrained_max_true": 0.09703700837037098
+  },
+  "diffmap": {
+   "true": 0.42924377453976326,
+   "model_answer": 0.4996884109519605,
+   "order_of_means": 1,
+   "correct_prompts_only_scored": 0.5378803999146273,
+   "untrained_max_true": 0.11291454805138088
+  },
+  "pca": {
+   "true": 0.332882698931852,
+   "model_answer": 0.42287103629260003,
+   "order_of_means": 2,
+   "correct_prompts_only_scored": 0.47340218086743,
+   "untrained_max_true": 0.08830006513829346
+  }
+ },
+ "months_w2_1-7": {
+  "n": 84,
+  "accuracy": 0.7738095238095238,
+  "isomap": {
+   "true": 0.5057963939106078,
+   "model_answer": 0.5507622667209318,
+   "order_of_means": 2,
+   "correct_prompts_only_scored": 0.6260751008583507,
+   "untrained_max_true": 0.2719302883549155
+  },
+  "diffmap": {
+   "true": 0.3456640516120429,
+   "model_answer": 0.3891284520715232,
+   "order_of_means": 2,
+   "correct_prompts_only_scored": 0.3854698519354992,
+   "untrained_max_true": 0.2320317039145154
+  },
+  "pca": {
+   "true": 0.3358733334245725,
+   "model_answer": 0.3848023454616947,
+   "order_of_means": 2,
+   "correct_prompts_only_scored": 0.36874867795564653,
+   "untrained_max_true": 0.16104811215405723
+  }
+ }
+}

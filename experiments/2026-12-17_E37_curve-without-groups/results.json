@@ -1,0 +1,515 @@
+{
+ "weekdays_w0": {
+  "pca": {
+   "walk_right": true,
+   "walk": [
+    5,
+    4,
+    3,
+    2,
+    1,
+    0,
+    6
+   ],
+   "visited": 7,
+   "distance": 0.5566116974993853,
+   "R": 0.7404521264423444,
+   "kappa": {
+    "2.5": true,
+    "10.0": false
+   },
+   "untrained_walk_right": 0,
+   "untrained_min_distance": 3.271188316594346,
+   "works": false
+  },
+  "diffmap": {
+   "walk_right": true,
+   "walk": [
+    2,
+    1,
+    0,
+    6,
+    5,
+    4,
+    3
+   ],
+   "visited": 7,
+   "distance": 0.5568265388647637,
+   "R": 0.7413341440175487,
+   "kappa": {
+    "2.5": true,
+    "10.0": false
+   },
+   "untrained_walk_right": 0,
+   "untrained_min_distance": 3.301841021479057,
+   "works": false
+  },
+  "upper_limit_true_order": {
+   "walk_right": true,
+   "walk": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    0
+   ],
+   "visited": 7,
+   "distance": 0.17461592862541958,
+   "R": 0.9999999999999999
+  },
+  "upper_limit_after_steps": {
+   "walk_right": true,
+   "walk": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    0,
+    1
+   ],
+   "visited": 7,
+   "distance": 0.5532619151045075,
+   "R": 0.7414896328580013
+  }
+ },
+ "weekdays_w1": {
+  "pca": {
+   "walk_right": true,
+   "walk": [
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+   ],
+   "visited": 7,
+   "distance": 0.5405637034629602,
+   "R": 0.7389305009644309,
+   "kappa": {
+    "2.5": true,
+    "10.0": false
+   },
+   "untrained_walk_right": 0,
+   "untrained_min_distance": 3.5439740227261796,
+   "works": false
+  },
+  "diffmap": {
+   "walk_right": true,
+   "walk": [
+    5,
+    6,
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "visited": 7,
+   "distance": 0.540504534118585,
+   "R": 0.7390127943194886,
+   "kappa": {
+    "2.5": true,
+    "10.0": false
+   },
+   "untrained_walk_right": 0,
+   "untrained_min_distance": 3.528142353494497,
+   "works": false
+  },
+  "upper_limit_true_order": {
+   "walk_right": true,
+   "walk": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    0
+   ],
+   "visited": 7,
+   "distance": 0.14994291588582587,
+   "R": 0.9999999999999999
+  },
+  "upper_limit_after_steps": {
+   "walk_right": true,
+   "walk": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    0
+   ],
+   "visited": 7,
+   "distance": 0.3536220048598745,
+   "R": 0.907505440595916
+  }
+ },
+ "weekdays_w2": {
+  "pca": {
+   "walk_right": false,
+   "walk": [
+    4,
+    5,
+    6,
+    0,
+    1,
+    3
+   ],
+   "visited": 6,
+   "distance": 0.7176187539882297,
+   "R": 0.4546698039425549,
+   "kappa": {
+    "2.5": false,
+    "10.0": false
+   },
+   "untrained_walk_right": 0,
+   "untrained_min_distance": 3.079117626459487,
+   "works": false
+  },
+  "diffmap": {
+   "walk_right": false,
+   "walk": [
+    1,
+    0,
+    6,
+    5,
+    4,
+    3,
+    4,
+    3
+   ],
+   "visited": 6,
+   "distance": 0.7120100638297354,
+   "R": 0.44897493886163253,
+   "kappa": {
+    "2.5": false,
+    "10.0": false
+   },
+   "untrained_walk_right": 0,
+   "untrained_min_distance": 3.0560371699766034,
+   "works": false
+  },
+  "upper_limit_true_order": {
+   "walk_right": true,
+   "walk": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    0
+   ],
+   "visited": 7,
+   "distance": 0.1621452942525794,
+   "R": 0.9999999999999999
+  },
+  "upper_limit_after_steps": {
+   "walk_right": true,
+   "walk": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    0,
+    1
+   ],
+   "visited": 7,
+   "distance": 0.594623794657961,
+   "R": 0.7009291618925795
+  }
+ },
+ "months_w0": {
+  "pca": {
+   "walk_right": true,
+   "walk": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    0,
+    1,
+    2,
+    3
+   ],
+   "visited": 12,
+   "distance": 0.48929700657740127,
+   "R": 0.9791816523588239,
+   "kappa": {
+    "2.5": false,
+    "10.0": false
+   },
+   "untrained_walk_right": 0,
+   "untrained_min_distance": 1.3168972388523494,
+   "works": true
+  },
+  "diffmap": {
+   "walk_right": true,
+   "walk": [
+    3,
+    2,
+    1,
+    0,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4
+   ],
+   "visited": 12,
+   "distance": 0.48928984880099013,
+   "R": 0.9790983497344984,
+   "kappa": {
+    "2.5": false,
+    "10.0": false
+   },
+   "untrained_walk_right": 0,
+   "untrained_min_distance": 1.1868569699479652,
+   "works": true
+  },
+  "upper_limit_true_order": {
+   "walk_right": true,
+   "walk": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    0
+   ],
+   "visited": 12,
+   "distance": 0.5332377562845788,
+   "R": 1.0
+  },
+  "upper_limit_after_steps": {
+   "walk_right": true,
+   "walk": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    0,
+    1,
+    2,
+    3
+   ],
+   "visited": 12,
+   "distance": 0.4891429633914141,
+   "R": 0.9788567969997354
+  }
+ },
+ "months_w1": {
+  "pca": {
+   "walk_right": true,
+   "walk": [
+    2,
+    1,
+    0,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3
+   ],
+   "visited": 12,
+   "distance": 0.44425513312469267,
+   "R": 0.9711051076799341,
+   "kappa": {
+    "2.5": true,
+    "10.0": false
+   },
+   "untrained_walk_right": 0,
+   "untrained_min_distance": 1.3816251784883598,
+   "works": true
+  },
+  "diffmap": {
+   "walk_right": true,
+   "walk": [
+    3,
+    2,
+    1,
+    0,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4
+   ],
+   "visited": 12,
+   "distance": 0.44390926236166706,
+   "R": 0.9712821159436724,
+   "kappa": {
+    "2.5": true,
+    "10.0": false
+   },
+   "untrained_walk_right": 0,
+   "untrained_min_distance": 1.4283932434929516,
+   "works": true
+  },
+  "upper_limit_true_order": {
+   "walk_right": true,
+   "walk": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    0
+   ],
+   "visited": 12,
+   "distance": 0.48887668164805204,
+   "R": 1.0
+  },
+  "upper_limit_after_steps": {
+   "walk_right": true,
+   "walk": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    0,
+    1,
+    2,
+    3
+   ],
+   "visited": 12,
+   "distance": 0.44434582036045617,
+   "R": 0.9709029252646113
+  }
+ },
+ "months_w2": {
+  "pca": {
+   "walk_right": false,
+   "walk": [
+    2,
+    0,
+    2,
+    4,
+    3,
+    1,
+    11,
+    1,
+    3,
+    5,
+    4
+   ],
+   "visited": 7,
+   "distance": 0.6608673124609445,
+   "R": 0.3502331167685165,
+   "kappa": {
+    "2.5": false,
+    "10.0": false
+   },
+   "untrained_walk_right": 0,
+   "untrained_min_distance": 1.2095218161351626,
+   "works": false
+  },
+  "diffmap": {
+   "walk_right": false,
+   "walk": [
+    2,
+    0,
+    2,
+    4,
+    5,
+    3,
+    1,
+    11,
+    1,
+    3,
+    4
+   ],
+   "visited": 7,
+   "distance": 0.660300339165518,
+   "R": 0.3509995840485235,
+   "kappa": {
+    "2.5": false,
+    "10.0": false
+   },
+   "untrained_walk_right": 0,
+   "untrained_min_distance": 1.2022055373553573,
+   "works": false
+  },
+  "upper_limit_true_order": {
+   "walk_right": true,
+   "walk": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    0
+   ],
+   "visited": 12,
+   "distance": 0.5676540493217964,
+   "R": 1.0
+  },
+  "upper_limit_after_steps": {
+   "walk_right": false,
+   "walk": [
+    4,
+    6,
+    8,
+    7,
+    9,
+    10,
+    0,
+    11,
+    1,
+    2,
+    3
+   ],
+   "visited": 11,
+   "distance": 0.5664645218715649,
+   "R": 0.8468722148348897
+  }
+ }
+}

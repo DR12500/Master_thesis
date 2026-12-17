@@ -1,0 +1,187 @@
+{
+ "weekdays_w0": {
+  "natural_mass_on_names": 0.7436552047729492,
+  "natural_centroid_hellinger": 0.6419920325279236,
+  "energy_no_steering_approx": 9.885671615600586,
+  "geometric": {
+   "pairs": 21,
+   "mass_start_mid_end": [
+    0.801,
+    0.775,
+    0.785
+   ],
+   "start_top": 1.0,
+   "target_top": 1.0,
+   "p_target_end": 0.6928181811457589,
+   "p_target_start": 0.021148342132316127,
+   "mean_other_names_on_the_way": 1.0,
+   "energy_to_nearest_class_avg": 1.365805256613476,
+   "max_p_any_name_end": 0.6928181811457589,
+   "spread_along_path_hellinger": 0.7342758022127376
+  },
+  "linear": {
+   "pairs": 21,
+   "mass_start_mid_end": [
+    0.803,
+    0.698,
+    0.785
+   ],
+   "start_top": 1.0,
+   "target_top": 1.0,
+   "p_target_end": 0.6941756160841102,
+   "p_target_start": 0.020738403011082915,
+   "mean_other_names_on_the_way": 0.047619047619047616,
+   "energy_to_nearest_class_avg": 1.3644789034586404,
+   "max_p_any_name_end": 0.6941756160841102,
+   "spread_along_path_hellinger": 0.7362068354429735
+  }
+ },
+ "weekdays_w2": {
+  "natural_mass_on_names": 0.36763185262680054,
+  "natural_centroid_hellinger": 0.27197757363319397,
+  "energy_no_steering_approx": 1.4256432056427002,
+  "geometric": {
+   "pairs": 21,
+   "mass_start_mid_end": [
+    0.387,
+    0.398,
+    0.388
+   ],
+   "start_top": 1.0,
+   "target_top": 1.0,
+   "p_target_end": 0.2274963673026789,
+   "p_target_start": 0.034667796502444184,
+   "mean_other_names_on_the_way": 1.6666666666666667,
+   "energy_to_nearest_class_avg": 0.6394305738550727,
+   "max_p_any_name_end": 0.2274963673026789,
+   "spread_along_path_hellinger": 0.3179551590372668
+  },
+  "linear": {
+   "pairs": 21,
+   "mass_start_mid_end": [
+    0.387,
+    0.354,
+    0.387
+   ],
+   "start_top": 1.0,
+   "target_top": 1.0,
+   "p_target_end": 0.2275121915154159,
+   "p_target_start": 0.034524257569241205,
+   "mean_other_names_on_the_way": 0.2857142857142857,
+   "energy_to_nearest_class_avg": 0.29161110240796795,
+   "max_p_any_name_end": 0.2275121915154159,
+   "spread_along_path_hellinger": 0.31837493556202456
+  }
+ },
+ "months_w0": {
+  "natural_mass_on_names": 0.6929916143417358,
+  "natural_centroid_hellinger": 0.7311780452728271,
+  "energy_no_steering_approx": 12.81757640838623,
+  "geometric": {
+   "pairs": 50,
+   "mass_start_mid_end": [
+    0.724,
+    0.726,
+    0.727
+   ],
+   "start_top": 1.0,
+   "target_top": 1.0,
+   "p_target_end": 0.6894909073412419,
+   "p_target_start": 0.004888923525249993,
+   "mean_other_names_on_the_way": 2.28,
+   "energy_to_nearest_class_avg": 1.201692594784401,
+   "max_p_any_name_end": 0.6894909073412419,
+   "spread_along_path_hellinger": 0.7780329541222958
+  },
+  "linear": {
+   "pairs": 50,
+   "mass_start_mid_end": [
+    0.729,
+    0.69,
+    0.731
+   ],
+   "start_top": 1.0,
+   "target_top": 1.0,
+   "p_target_end": 0.6938017289340496,
+   "p_target_start": 0.004865150968544185,
+   "mean_other_names_on_the_way": 0.04,
+   "energy_to_nearest_class_avg": 1.2990343523011454,
+   "max_p_any_name_end": 0.6938017289340496,
+   "spread_along_path_hellinger": 0.7808414001872899
+  }
+ },
+ "months_w2": {
+  "natural_mass_on_names": 0.2239471673965454,
+  "natural_centroid_hellinger": 0.24031299352645874,
+  "energy_no_steering_approx": 1.0579473972320557,
+  "geometric": {
+   "pairs": 50,
+   "mass_start_mid_end": [
+    0.232,
+    0.363,
+    0.231
+   ],
+   "start_top": 1.0,
+   "target_top": 1.0,
+   "p_target_end": 0.13778367557562887,
+   "p_target_start": 0.009332827483740402,
+   "mean_other_names_on_the_way": 3.0,
+   "energy_to_nearest_class_avg": 3.841343397923302,
+   "max_p_any_name_end": 0.13778367557562887,
+   "spread_along_path_hellinger": 0.29769655223922875
+  },
+  "linear": {
+   "pairs": 50,
+   "mass_start_mid_end": [
+    0.233,
+    0.219,
+    0.232
+   ],
+   "start_top": 1.0,
+   "target_top": 1.0,
+   "p_target_end": 0.13801151960156857,
+   "p_target_start": 0.009411830574608758,
+   "mean_other_names_on_the_way": 0.26,
+   "energy_to_nearest_class_avg": 0.2944216671324891,
+   "max_p_any_name_end": 0.13801151960156857,
+   "spread_along_path_hellinger": 0.29758039172930867
+  }
+ },
+ "months_w2_prefix": {
+  "natural_mass_on_names": 0.8605163097381592,
+  "natural_centroid_hellinger": 0.7743096351623535,
+  "energy_no_steering_approx": 17.908206939697266,
+  "geometric": {
+   "pairs": 50,
+   "mass_start_mid_end": [
+    0.877,
+    0.87,
+    0.875
+   ],
+   "start_top": 1.0,
+   "target_top": 1.0,
+   "p_target_end": 0.7927651561796665,
+   "p_target_start": 0.008165497849622625,
+   "mean_other_names_on_the_way": 2.28,
+   "energy_to_nearest_class_avg": 1.4758752593697446,
+   "max_p_any_name_end": 0.7927651561796665,
+   "spread_along_path_hellinger": 0.8234956925964653
+  },
+  "linear": {
+   "pairs": 50,
+   "mass_start_mid_end": [
+    0.879,
+    0.846,
+    0.877
+   ],
+   "start_top": 1.0,
+   "target_top": 1.0,
+   "p_target_end": 0.7937649514526128,
+   "p_target_start": 0.00819937496442435,
+   "mean_other_names_on_the_way": 0.0,
+   "energy_to_nearest_class_avg": 1.6844273052524505,
+   "max_p_any_name_end": 0.7937649514526128,
+   "spread_along_path_hellinger": 0.8239405013461791
+  }
+ }
+}
