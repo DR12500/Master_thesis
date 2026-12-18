@@ -24,7 +24,7 @@ Same pipeline as E26 run (a) and E27 (weekdays, paper's wording, all other setti
 ## Results (2026-12-18)
 | Run | Energy curve / line | p | Isometry curve | Verdict |
 |---|---|---|---|---|
-| `L26_order` | 0.33 ± 0.02 / 1.39 ± 0.14 | 1e-9 | 1.00 | **works**: layer 26 is usable when the order is given. The failure most likely comes from the circle check; order, closed shape and rescaling are not separated (test: E41) |
+| `L26_order` | 0.33 ± 0.02 / 1.39 ± 0.14 | 1e-9 | 1.00 | **works**: layer 26 is usable when the order is given. The failure most likely comes from the circle check; order, closed shape and rescaling are not separated (E41: the decision of the check is enough; the three parts are still not separated) |
 | `L18` | 1.14 ± 0.03 / 1.81 ± 0.11 | 7e-8 | 0.53 | **fails** on isometry; no circle seen → by the rule not judged yet |
 
 Caveat: `L26_order` also rescales the directions (see above). It matches the fair reference E26 (d): 0.35 / 1.39, 1.00. At layer 18 the two directions carry almost no differences between the days (variance 0.08 and 0.16; layer 28: 33 and 23), so a follow-up there is not worth a GPU job.

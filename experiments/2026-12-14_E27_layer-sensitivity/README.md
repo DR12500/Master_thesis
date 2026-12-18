@@ -36,4 +36,4 @@ Other concepts, other wordings, label-free steps, the 70B model.
 | 28 (E26 a) | 0.32 ± 0.02 / 1.40 ± 0.13 | 1e-10 | 0.99 | 0.72 / 0.42 | yes | reference |
 | 30 | 0.37 ± 0.04 / 2.08 ± 0.18 | 8e-13 | 0.95 | 0.72 / 0.38 | yes | passes |
 
-**Not robust** by our rule (layer 26 fails). But the failures come exactly where the circle check says "no circle"; with the order given, layer 26 works (E33). Whether the check alone is the reason: E41.
+**Not robust** by our rule (layer 26 fails). But the failures come exactly where the circle check says "no circle"; with the order given, layer 26 works (E33). E41: raising only the limit of the check makes layer 26 work, so its "no" is enough to explain that failure (layers 18 and 24 not rerun).
