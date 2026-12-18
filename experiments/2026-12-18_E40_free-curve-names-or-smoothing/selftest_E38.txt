@@ -1,0 +1,7 @@
+['/home/dominik.rittner/Master_thesis/experiments/2026-12-03_E25_supervised-pipeline-wording1/artifacts/months/months/subspace/pca_k64/result/features/training_features.safetensors', '/home/dominik.rittner/Master_thesis/experiments/2026-12-03_E25_supervised-pipeline-wording1/artifacts/months/months/subspace/pca_k64/result/features/raw_features.safetensors']
+features (84, 64) prompts 84 own = correct 0.905
+[E40] places of Jan..Dec on the curve (rad): [5.48, 5.87, 6.15, 6.26, 0.39, 0.57, 0.97, 1.32, 1.93, 2.95, 4.32, 5.21]; smallest gap 0.115
+months in the right order along the curve: 12/12; nearest true average has the same name: 11/12
+distance curve points - true averages / averages - centre: 0.5
+size of the curve compared with the true averages (1 = same distance to the centre): 0.67
+same, distance to the OWN averages (no correct answers): 0.49

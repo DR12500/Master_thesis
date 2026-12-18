@@ -1,0 +1,10 @@
+==========================================
+SLURM_JOB_ID = 144147
+SLURM_NODELIST = pascal-node09.l3s.intra
+==========================================
+geometric {"mean":0.966108500957489,"se":0.0767856240272522,"geodesic_mean":9.171435356140137,"geodesic_se":1.6976455450057983}   "pearson_r": 0.4394678502485806,
+linear {"mean":1.5332434177398682,"se":0.08243169635534286,"geodesic_mean":14.744604110717773,"geodesic_se":1.3196537494659424}   "pearson_r": 0.3609123668663745,
+distance_from_behavior_manifold/paired_ttest_geometric_vs_linear_geodesic.json:  "mean_diff": -5.5731706619262695,
+distance_from_behavior_manifold/paired_ttest_geometric_vs_linear_geodesic.json:  "p_value": 1.577682135535075e-05,
+distance_from_behavior_manifold/paired_ttest_geometric_vs_linear.json:  "mean_diff": -0.5671349167823792,
+distance_from_behavior_manifold/paired_ttest_geometric_vs_linear.json:  "p_value": 1.0128018768548461e-10,
