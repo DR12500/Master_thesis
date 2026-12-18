@@ -1,0 +1,75 @@
+{
+  "analysis": "path_steering",
+  "subspace": "pca_k64",
+  "activation_manifold": "L28_last_token/spline_s0.0",
+  "model": "meta-llama/Llama-3.1-8B",
+  "task": "natural_domains_arithmetic",
+  "task_config": {
+    "name": "natural_domains_arithmetic",
+    "domain_type": "months",
+    "variant": "months",
+    "number_range": null,
+    "number_groups": null,
+    "max_new_tokens": 1,
+    "colormap": "twilight_shifted",
+    "colormap2": null,
+    "intervention_metric": "kl",
+    "reference_source": "empirical",
+    "n_train": 1000,
+    "n_test": 50,
+    "enumerate_all": true,
+    "balanced": false,
+    "resample_variable": "all",
+    "distance_function": "hellinger",
+    "target_variable": "result"
+  },
+  "criteria": {
+    "coherence/geometric": {
+      "mean": 0.23598335683345795,
+      "se": 0.0017957406817004085,
+      "worst_mean": 0.20908160507678986,
+      "worst_se": 0.0017829202115535736
+    },
+    "distance_from_behavior_manifold/geometric": {
+      "mean": 0.30486592650413513,
+      "se": 0.011350022628903389,
+      "geodesic_mean": 0.33117446303367615,
+      "geodesic_se": 0.012014702893793583
+    },
+    "isometry/geometric": {
+      "pearson_r": 0.995943183156462,
+      "n_pairs": 2871,
+      "n_centroids": 12,
+      "n_interior_per_pair": 1,
+      "n_vertices": 78,
+      "n_excluded_same_geodesic": 132
+    },
+    "coherence/linear": {
+      "mean": 0.22698289155960083,
+      "se": 0.0021863512229174376,
+      "worst_mean": 0.21033163368701935,
+      "worst_se": 0.0019963833037763834
+    },
+    "distance_from_behavior_manifold/linear": {
+      "mean": 0.33463573455810547,
+      "se": 0.011100426316261292,
+      "geodesic_mean": 1.075862169265747,
+      "geodesic_se": 0.07761051505804062
+    },
+    "isometry/linear": {
+      "pearson_r": 0.7941997215403368,
+      "n_pairs": 2871,
+      "n_centroids": 12,
+      "n_interior_per_pair": 1,
+      "n_vertices": 78,
+      "n_excluded_same_geodesic": 132
+    }
+  },
+  "visualizations": [],
+  "path_modes": [
+    "geometric",
+    "linear"
+  ],
+  "n_eval_samples": 100,
+  "seed": 42
+}

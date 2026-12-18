@@ -38,3 +38,5 @@ Weekdays (causalab layer; order = right neighbours in the pipeline's own two dir
 **Months: the order of the group averages is no evidence here.** Untrained models also get 12/12, because with 1–7 of 12 months ahead, neighbouring answers share most of their prompts' start months. The answer's share rises at the same place (0.05 at 17, 0.27 at 19, 0.45 at 21). Odd: at layer 27 the order is only 4/12 and 2/12, not explained.
 
 **Careful:** early layers (weekdays 5–17) also show 7/7, but the answer explains only about 1 % of the spread there. Exploratory, one wording.
+
+*Reviewed 2026-12-18: layer 26 itself was never checked for the order, only its neighbours (layers 25 and 27, both 7/7).*

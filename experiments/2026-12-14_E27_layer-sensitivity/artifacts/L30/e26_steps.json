@@ -1,0 +1,15 @@
+{
+  "domain": "weekdays",
+  "runner": "runners/weekdays/weekdays_8b_pipeline",
+  "steps": {
+    "grouping": "supervised",
+    "order": "supervised",
+    "pairs": "supervised",
+    "readout": "supervised"
+  },
+  "hydra_extra": [
+    "locate.layers=[30]",
+    "subspace.layers=[30]",
+    "activation_manifold.layers=[30]"
+  ]
+}

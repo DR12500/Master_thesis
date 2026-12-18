@@ -1,0 +1,3921 @@
+{
+  "_format_version": 1,
+  "_schema": "tensors_with_meta",
+  "skeleton": {
+    "__kind__": "dict",
+    "items": {
+      "k32": {
+        "__kind__": "dict",
+        "items": {
+          "0,1": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 0
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 1
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/0,1/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/0,1/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/0,1/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/0,1/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/0,1/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/0,1/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.13888464868068695
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.12974265217781067
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.0484762005507946
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.032336410135030746
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.029632169753313065
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.029632169753313065
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/0,1/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/0,1/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/0,1/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/0,1/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/0,1/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/0,1/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/0,1/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/0,1/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/0,1/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/0,1/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/0,1/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.8493594527244568
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 1.7762413024902344
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.9177870750427246
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.830854594707489
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 0.9662443995475769
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.9141660332679749
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "0,2": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 0
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 2
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/0,2/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/0,2/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/0,2/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/0,2/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/0,2/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/0,2/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 1.2405381202697754
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.22505204379558563
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.048946309834718704
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.027456503361463547
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.027456503361463547
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/0,2/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/0,2/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/0,2/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/0,2/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/0,2/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/0,2/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/0,2/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/0,2/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/0,2/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/0,2/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/0,2/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.4428060054779053
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 3.298332691192627
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.7562049627304077
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.3036642074584961
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 2.7444615364074707
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.6657127737998962
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "0,3": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 0
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 3
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/0,3/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/0,3/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/0,3/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/0,3/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/0,3/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/0,3/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 3.382974624633789
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.5615410208702087
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.16100342571735382
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.038949910551309586
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.020512297749519348
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.016698148101568222
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.01666494458913803
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.015074657276272774
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.015074657276272774
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/0,3/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/0,3/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/0,3/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/0,3/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/0,3/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/0,3/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/0,3/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/0,3/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/0,3/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/0,3/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/0,3/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.4799078106880188
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 4.6888275146484375
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.7884606122970581
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.1818028688430786
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 3.260613203048706
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.484157532453537
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "0,4": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 0
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 4
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/0,4/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/0,4/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/0,4/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/0,4/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/0,4/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/0,4/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 2.424760341644287
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.17174531519412994
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.03994544595479965
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.023430919274687767
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.020396564155817032
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.02006402425467968
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.018825313076376915
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.018825313076376915
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/0,4/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/0,4/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/0,4/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/0,4/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/0,4/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/0,4/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/0,4/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/0,4/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/0,4/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/0,4/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/0,4/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.653778076171875
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 3.8166756629943848
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.762140154838562
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.14614343643188477
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 3.275881290435791
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.4367082715034485
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "0,5": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 0
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 5
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/0,5/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/0,5/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/0,5/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/0,5/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/0,5/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/0,5/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 1.0353341102600098
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 1.0074045658111572
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.04913407564163208
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.021318983286619186
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.015234810300171375
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.012614131905138493
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.012614131905138493
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/0,5/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/0,5/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/0,5/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/0,5/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/0,5/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/0,5/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/0,5/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/0,5/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/0,5/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/0,5/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/0,5/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.7963873147964478
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 3.382920503616333
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.8921598792076111
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.29272329807281494
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 2.8881516456604004
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.6055490374565125
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "0,6": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 0
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 6
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/0,6/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/0,6/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/0,6/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/0,6/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/0,6/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/0,6/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.11501657962799072
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.11501657962799072
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/0,6/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/0,6/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/0,6/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/0,6/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/0,6/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/0,6/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/0,6/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/0,6/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/0,6/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/0,6/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/0,6/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.7556260228157043
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 1.1766506433486938
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.8200302124023438
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.8204902410507202
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 1.0512185096740723
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.9067912101745605
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "1,2": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 1
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 2
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/1,2/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/1,2/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/1,2/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/1,2/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/1,2/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/1,2/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.26753440499305725
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.2544252574443817
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.05298110842704773
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.030652757734060287
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.024224698543548584
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.024224698543548584
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/1,2/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/1,2/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/1,2/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/1,2/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/1,2/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/1,2/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/1,2/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/1,2/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/1,2/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/1,2/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/1,2/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.8706275224685669
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 2.1533236503601074
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.9466493725776672
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.8476394414901733
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 0.9462981224060059
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.9209839105606079
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "1,3": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 1
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 3
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/1,3/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/1,3/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/1,3/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/1,3/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/1,3/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/1,3/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 1.6881129741668701
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.5743424296379089
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.17395521700382233
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.05208183079957962
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.025514917448163033
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.01681307703256607
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.01610756106674671
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.01610756106674671
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/1,3/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/1,3/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/1,3/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/1,3/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/1,3/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/1,3/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/1,3/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/1,3/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/1,3/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/1,3/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/1,3/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.6100659370422363
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 4.133882522583008
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.9471335411071777
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.2772064208984375
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 2.7573082447052
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.6404736042022705
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "1,4": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 1
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 4
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/1,4/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/1,4/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/1,4/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/1,4/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/1,4/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/1,4/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 2.7811014652252197
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 2.758082389831543
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.49545857310295105
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.07212743908166885
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.03468076512217522
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.01955253630876541
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.016680028289556503
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.0163108017295599
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.0163108017295599
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/1,4/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/1,4/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/1,4/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/1,4/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/1,4/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/1,4/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/1,4/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/1,4/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/1,4/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/1,4/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/1,4/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.5319129228591919
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 4.051592826843262
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.7580595016479492
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.1817135214805603
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 2.935375690460205
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.4394147992134094
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "1,5": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 1
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 5
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/1,5/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/1,5/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/1,5/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/1,5/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/1,5/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/1,5/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 3.1757819652557373
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 3.0534257888793945
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.10821276903152466
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.052896395325660706
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.0342189259827137
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.027351561933755875
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.024211307987570763
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.024211307987570763
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/1,5/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/1,5/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/1,5/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/1,5/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/1,5/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/1,5/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/1,5/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/1,5/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/1,5/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/1,5/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/1,5/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.5584143400192261
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 4.539974689483643
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.8078722357749939
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.1641421914100647
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 3.1830761432647705
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.4345572590827942
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "1,6": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 1
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 6
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/1,6/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/1,6/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/1,6/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/1,6/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/1,6/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/1,6/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.9524762034416199
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.9344627857208252
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.12668858468532562
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.03686317428946495
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.02382803149521351
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.021945200860500336
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.02025279402732849
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.02025279402732849
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/1,6/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/1,6/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/1,6/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/1,6/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/1,6/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/1,6/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/1,6/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/1,6/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/1,6/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/1,6/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/1,6/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.39962345361709595
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 3.34572172164917
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.7768263816833496
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.27412521839141846
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 2.83827543258667
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.6589754819869995
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "2,3": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 2
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 3
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/2,3/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/2,3/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/2,3/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/2,3/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/2,3/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/2,3/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.24435675144195557
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.2349325716495514
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.05683460086584091
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.025052323937416077
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.01900515891611576
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.01789180003106594
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.01789180003106594
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/2,3/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/2,3/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/2,3/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/2,3/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/2,3/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/2,3/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/2,3/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/2,3/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/2,3/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/2,3/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/2,3/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.9006408452987671
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 2.581608295440674
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.9526590704917908
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.8727158904075623
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 0.9206932187080383
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.9326831102371216
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "2,4": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 2
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 4
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/2,4/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/2,4/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/2,4/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/2,4/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/2,4/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/2,4/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 1.4647769927978516
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.19766616821289062
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.0486217699944973
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.02416151948273182
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.01872672699391842
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.016366006806492805
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.016366006806492805
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/2,4/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/2,4/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/2,4/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/2,4/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/2,4/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/2,4/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/2,4/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/2,4/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/2,4/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/2,4/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/2,4/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.7752063870429993
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 3.102735757827759
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.8143830299377441
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.22056686878204346
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 2.5331175327301025
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.5831632018089294
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "2,5": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 2
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 5
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/2,5/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/2,5/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/2,5/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/2,5/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/2,5/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/2,5/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 3.501549005508423
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 1.1908880472183228
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.0818282961845398
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.03380363807082176
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.02064858004450798
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.01984519325196743
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.01984519325196743
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/2,5/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/2,5/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/2,5/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/2,5/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/2,5/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/2,5/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/2,5/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/2,5/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/2,5/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/2,5/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/2,5/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.768957793712616
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 4.194215297698975
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.8360621333122253
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.20160454511642456
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 2.94999098777771
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.4395306706428528
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "2,6": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 2
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 6
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/2,6/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/2,6/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/2,6/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/2,6/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/2,6/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/2,6/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 3.040703058242798
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.5351748466491699
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.0591493658721447
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.03762419894337654
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.034833427518606186
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.034168731421232224
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.034168731421232224
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/2,6/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/2,6/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/2,6/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/2,6/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/2,6/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/2,6/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/2,6/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/2,6/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/2,6/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/2,6/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/2,6/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.34016406536102295
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 4.353220462799072
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.7060767412185669
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.1477644443511963
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 3.2762298583984375
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.47941887378692627
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "3,4": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 3
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 4
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/3,4/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/3,4/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/3,4/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/3,4/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/3,4/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/3,4/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.16907383501529694
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.16038280725479126
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.034346673637628555
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.025917964056134224
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.020177392289042473
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.020081479102373123
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.020081479102373123
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/3,4/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/3,4/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/3,4/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/3,4/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/3,4/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/3,4/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/3,4/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/3,4/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/3,4/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/3,4/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/3,4/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.9239028096199036
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 1.7710635662078857
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.9682913422584534
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.8126043081283569
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 0.9890071153640747
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.9040616154670715
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "3,5": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 3
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 5
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/3,5/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/3,5/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/3,5/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/3,5/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/3,5/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/3,5/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 1.2627733945846558
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 1.236365795135498
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.10766294598579407
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.03284946084022522
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.0219388697296381
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.019237766042351723
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.019237766042351723
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/3,5/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/3,5/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/3,5/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/3,5/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/3,5/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/3,5/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/3,5/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/3,5/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/3,5/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/3,5/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/3,5/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.7971076965332031
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 3.5612845420837402
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 1.1078680753707886
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.23138731718063354
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 2.7215869426727295
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.6284239292144775
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "3,6": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 3
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 6
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/3,6/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/3,6/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/3,6/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/3,6/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/3,6/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/3,6/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 3.8525211811065674
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.47350820899009705
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.10371768474578857
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.02884804643690586
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.020556947216391563
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.01872423104941845
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.01872423104941845
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/3,6/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/3,6/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/3,6/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/3,6/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/3,6/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/3,6/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/3,6/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/3,6/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/3,6/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/3,6/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/3,6/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.842259407043457
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 4.058473110198975
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.8832647800445557
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.22254961729049683
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 3
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 3.138195276260376
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.44610393047332764
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "4,5": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 4
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 5
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/4,5/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/4,5/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/4,5/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/4,5/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/4,5/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/4,5/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.1637013852596283
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.04774138703942299
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.02755482867360115
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.02074359729886055
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.019420137628912926
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.019377784803509712
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.019144874066114426
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.019144874066114426
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/4,5/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/4,5/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/4,5/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/4,5/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/4,5/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/4,5/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/4,5/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/4,5/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/4,5/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/4,5/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/4,5/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.8862769603729248
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 1.894160270690918
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.9397034049034119
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.813359260559082
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 1.056084394454956
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.9030846953392029
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "4,6": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 4
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 6
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/4,6/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/4,6/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/4,6/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/4,6/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/4,6/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/4,6/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 1.715710997581482
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 1.695602297782898
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.4442000091075897
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.31532683968544006
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.1341848075389862
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.043855149298906326
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.018800240010023117
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.018800240010023117
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/4,6/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/4,6/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/4,6/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/4,6/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/4,6/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/4,6/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/4,6/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/4,6/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/4,6/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/4,6/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/4,6/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.9082846641540527
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 4.384023189544678
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 1.8245570659637451
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.2999749779701233
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 2.8242907524108887
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.6001529097557068
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          },
+          "5,6": {
+            "__kind__": "dict",
+            "items": {
+              "base_class": {
+                "__kind__": "scalar",
+                "value": 5
+              },
+              "cf_class": {
+                "__kind__": "scalar",
+                "value": 6
+              },
+              "n_samples": {
+                "__kind__": "scalar",
+                "value": 16
+              },
+              "v_optimized_k": {
+                "__tref__": "k32/5,6/v_optimized_k"
+              },
+              "v_init_k": {
+                "__tref__": "k32/5,6/v_init_k"
+              },
+              "opt_probs_raw": {
+                "__tref__": "k32/5,6/opt_probs_raw"
+              },
+              "f_start_k": {
+                "__tref__": "k32/5,6/f_start_k"
+              },
+              "f_end_k": {
+                "__tref__": "k32/5,6/f_end_k"
+              },
+              "opt_probs_AW1": {
+                "__tref__": "k32/5,6/opt_probs_AW1"
+              },
+              "loss_history": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.11328145861625671
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.1077386662364006
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.030560510233044624
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.016390487551689148
+                  },
+                  {
+                    "__kind__": "scalar",
+                    "value": 0.016390487551689148
+                  }
+                ]
+              },
+              "per_step_loss": {
+                "__tref__": "k32/5,6/per_step_loss"
+              },
+              "p_target_AW1": {
+                "__tref__": "k32/5,6/p_target_AW1"
+              },
+              "p_start": {
+                "__tref__": "k32/5,6/p_start"
+              },
+              "p_end": {
+                "__tref__": "k32/5,6/p_end"
+              },
+              "path_history_k": {
+                "__kind__": "list",
+                "items": [
+                  {
+                    "__tref__": "k32/5,6/path_history_k/0"
+                  }
+                ]
+              },
+              "geo_probs_raw": {
+                "__tref__": "k32/5,6/geo_probs_raw"
+              },
+              "geo_probs_AW1": {
+                "__tref__": "k32/5,6/geo_probs_AW1"
+              },
+              "v_geometric_k": {
+                "__tref__": "k32/5,6/v_geometric_k"
+              },
+              "lin_probs_raw": {
+                "__tref__": "k32/5,6/lin_probs_raw"
+              },
+              "lin_probs_AW1": {
+                "__tref__": "k32/5,6/lin_probs_AW1"
+              },
+              "v_linear_k": {
+                "__tref__": "k32/5,6/v_linear_k"
+              },
+              "recapitulation_optimized": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.9387931823730469
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 2.437506914138794
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 1.0322980880737305
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              },
+              "recapitulation_linear": {
+                "__kind__": "dict",
+                "items": {
+                  "r_squared": {
+                    "__kind__": "scalar",
+                    "value": 0.9161115884780884
+                  },
+                  "intrinsic_dim": {
+                    "__kind__": "scalar",
+                    "value": 2
+                  },
+                  "mean_dist_from_geometric": {
+                    "__kind__": "scalar",
+                    "value": 0.9183056950569153
+                  },
+                  "arc_length_ratio": {
+                    "__kind__": "scalar",
+                    "value": 0.952324628829956
+                  }
+                },
+                "key_kinds": {
+                  "r_squared": "scalar",
+                  "intrinsic_dim": "scalar",
+                  "mean_dist_from_geometric": "scalar",
+                  "arc_length_ratio": "scalar"
+                }
+              }
+            },
+            "key_kinds": {
+              "base_class": "scalar",
+              "cf_class": "scalar",
+              "n_samples": "scalar",
+              "v_optimized_k": "scalar",
+              "v_init_k": "scalar",
+              "opt_probs_raw": "scalar",
+              "f_start_k": "scalar",
+              "f_end_k": "scalar",
+              "opt_probs_AW1": "scalar",
+              "loss_history": "scalar",
+              "per_step_loss": "scalar",
+              "p_target_AW1": "scalar",
+              "p_start": "scalar",
+              "p_end": "scalar",
+              "path_history_k": "scalar",
+              "geo_probs_raw": "scalar",
+              "geo_probs_AW1": "scalar",
+              "v_geometric_k": "scalar",
+              "lin_probs_raw": "scalar",
+              "lin_probs_AW1": "scalar",
+              "v_linear_k": "scalar",
+              "recapitulation_optimized": "scalar",
+              "recapitulation_linear": "scalar"
+            }
+          }
+        },
+        "key_kinds": {
+          "0,1": "tuple",
+          "0,2": "tuple",
+          "0,3": "tuple",
+          "0,4": "tuple",
+          "0,5": "tuple",
+          "0,6": "tuple",
+          "1,2": "tuple",
+          "1,3": "tuple",
+          "1,4": "tuple",
+          "1,5": "tuple",
+          "1,6": "tuple",
+          "2,3": "tuple",
+          "2,4": "tuple",
+          "2,5": "tuple",
+          "2,6": "tuple",
+          "3,4": "tuple",
+          "3,5": "tuple",
+          "3,6": "tuple",
+          "4,5": "tuple",
+          "4,6": "tuple",
+          "5,6": "tuple"
+        }
+      }
+    },
+    "key_kinds": {
+      "k32": "scalar"
+    }
+  }
+}

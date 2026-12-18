@@ -1,0 +1,2749 @@
+{
+  "top_k": 10,
+  "examples": [
+    {
+      "raw_output": " Tuesday",
+      "top_tokens": [
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.698917
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.057371
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.03943
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.0271
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.013627
+        },
+        {
+          "token": " One",
+          "token_id": 3861,
+          "prob": 0.007764
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.006852
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.006047
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.006047
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.005336
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Wednesday",
+      "top_tokens": [
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.587691
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.07019
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.061942
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.048241
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.029259
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.018891
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.015661
+        },
+        {
+          "token": " Two",
+          "token_id": 9220,
+          "prob": 0.012984
+        },
+        {
+          "token": " Well",
+          "token_id": 8489,
+          "prob": 0.006133
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.005762
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Thursday",
+      "top_tokens": [
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.687722
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.038799
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.038799
+        },
+        {
+          "token": " Three",
+          "token_id": 14853,
+          "prob": 0.026666
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.02505
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.018327
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.00981
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.008657
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.00764
+        },
+        {
+          "token": " Th",
+          "token_id": 666,
+          "prob": 0.006742
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Friday",
+      "top_tokens": [
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.72194
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.046152
+        },
+        {
+          "token": " Four",
+          "token_id": 13625,
+          "prob": 0.03172
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.029798
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.02048
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.018073
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.009674
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.009088
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.005512
+        },
+        {
+          "token": " four",
+          "token_id": 3116,
+          "prob": 0.005178
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Saturday",
+      "top_tokens": [
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.390537
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.304151
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.052853
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.030115
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.023454
+        },
+        {
+          "token": " Five",
+          "token_id": 21594,
+          "prob": 0.023454
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.019444
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.015143
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.010407
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.00672
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " Sunday",
+      "top_tokens": [
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.61046
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.064342
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.05011
+        },
+        {
+          "token": " Six",
+          "token_id": 19198,
+          "prob": 0.039025
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.030393
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.020889
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.019623
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.01267
+        },
+        {
+          "token": " Next",
+          "token_id": 9479,
+          "prob": 0.011902
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.007219
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Monday",
+      "top_tokens": [
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.249425
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.220117
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.103976
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.103976
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.063065
+        },
+        {
+          "token": " Seven",
+          "token_id": 31048,
+          "prob": 0.043344
+        },
+        {
+          "token": " Next",
+          "token_id": 9479,
+          "prob": 0.015945
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.014072
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.014072
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.012418
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " Wednesday",
+      "top_tokens": [
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.738419
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.047206
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.026897
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.015325
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.012705
+        },
+        {
+          "token": " Wed",
+          "token_id": 6658,
+          "prob": 0.011935
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.009295
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.006389
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.006002
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.006002
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Thursday",
+      "top_tokens": [
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.620497
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.074108
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.044949
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.039667
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.035006
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.012098
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.010029
+        },
+        {
+          "token": " Two",
+          "token_id": 9220,
+          "prob": 0.007811
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.006893
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.006083
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Friday",
+      "top_tokens": [
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.742288
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.041877
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.036956
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.022415
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.019781
+        },
+        {
+          "token": " Three",
+          "token_id": 14853,
+          "prob": 0.013595
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.009344
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.007277
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.006033
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.004698
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Saturday",
+      "top_tokens": [
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.679411
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.118064
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.023248
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.019273
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.018106
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.012444
+        },
+        {
+          "token": " Four",
+          "token_id": 13625,
+          "prob": 0.010982
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.006661
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.004578
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.00404
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Sunday",
+      "top_tokens": [
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.571422
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.099298
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.060227
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.05315
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.018368
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.011859
+        },
+        {
+          "token": " Next",
+          "token_id": 9479,
+          "prob": 0.009236
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.008151
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.007657
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.006757
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Monday",
+      "top_tokens": [
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.437894
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.086227
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.076095
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.067153
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.040731
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.040731
+        },
+        {
+          "token": " Six",
+          "token_id": 19198,
+          "prob": 0.026298
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.020481
+        },
+        {
+          "token": " Next",
+          "token_id": 9479,
+          "prob": 0.020481
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.01924
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " Tuesday",
+      "top_tokens": [
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.544319
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.107183
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.083474
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.034797
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.030708
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.021106
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.018626
+        },
+        {
+          "token": " Next",
+          "token_id": 9479,
+          "prob": 0.011297
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.011297
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.011297
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Thursday",
+      "top_tokens": [
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.684983
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.056227
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.04962
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.030096
+        },
+        {
+          "token": " One",
+          "token_id": 3861,
+          "prob": 0.015133
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.014216
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.0081
+        },
+        {
+          "token": " Th",
+          "token_id": 666,
+          "prob": 0.006308
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.005926
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.004913
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Friday",
+      "top_tokens": [
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.65601
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.047521
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.047521
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.041937
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.041937
+        },
+        {
+          "token": " Two",
+          "token_id": 9220,
+          "prob": 0.017482
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.01279
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.010603
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.00442
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.00442
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Saturday",
+      "top_tokens": [
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.722803
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.046207
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.035986
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.024733
+        },
+        {
+          "token": " Three",
+          "token_id": 14853,
+          "prob": 0.024733
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.020504
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.010975
+        },
+        {
+          "token": " On",
+          "token_id": 1952,
+          "prob": 0.005519
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.00487
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.00487
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Sunday",
+      "top_tokens": [
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.725712
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.036131
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.031886
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.028139
+        },
+        {
+          "token": " Four",
+          "token_id": 13625,
+          "prob": 0.01934
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.016033
+        },
+        {
+          "token": " On",
+          "token_id": 1952,
+          "prob": 0.007573
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.006279
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.005898
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.00489
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Monday",
+      "top_tokens": [
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.578581
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.088728
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.053816
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.047493
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.015419
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.015419
+        },
+        {
+          "token": " Next",
+          "token_id": 9479,
+          "prob": 0.013607
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.012008
+        },
+        {
+          "token": " Five",
+          "token_id": 21594,
+          "prob": 0.012008
+        },
+        {
+          "token": " (",
+          "token_id": 320,
+          "prob": 0.009352
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " Tuesday",
+      "top_tokens": [
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.31528
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.191227
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.115985
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.062082
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.054787
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.037655
+        },
+        {
+          "token": " Six",
+          "token_id": 19198,
+          "prob": 0.02588
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.024312
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.021455
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.011484
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Wednesday",
+      "top_tokens": [
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.47284
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.119553
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.082167
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.056473
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.038813
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.026676
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.018334
+        },
+        {
+          "token": " Next",
+          "token_id": 9479,
+          "prob": 0.018334
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.01618
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.013413
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Friday",
+      "top_tokens": [
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.752437
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.04245
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.029175
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.018837
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.015616
+        },
+        {
+          "token": " One",
+          "token_id": 3861,
+          "prob": 0.011425
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.008898
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.00507
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.00507
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.003948
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Saturday",
+      "top_tokens": [
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.508374
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.088342
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.088342
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.053582
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.053582
+        },
+        {
+          "token": " Two",
+          "token_id": 9220,
+          "prob": 0.023777
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.018518
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.010551
+        },
+        {
+          "token": " On",
+          "token_id": 1952,
+          "prob": 0.006812
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.004984
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Sunday",
+      "top_tokens": [
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.686104
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.049701
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.038707
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.023477
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.015158
+        },
+        {
+          "token": " Three",
+          "token_id": 14853,
+          "prob": 0.015158
+        },
+        {
+          "token": " On",
+          "token_id": 1952,
+          "prob": 0.009787
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.008113
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.00716
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.005936
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Monday",
+      "top_tokens": [
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.714976
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.051793
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.045707
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.02159
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.019053
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.008455
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.007943
+        },
+        {
+          "token": " Four",
+          "token_id": 13625,
+          "prob": 0.007943
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.007461
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.006585
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Tuesday",
+      "top_tokens": [
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.60628
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.063901
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.043919
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.038758
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.030185
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.019489
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.018308
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.014258
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.013394
+        },
+        {
+          "token": " Five",
+          "token_id": 21594,
+          "prob": 0.010432
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Wednesday",
+      "top_tokens": [
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.354846
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.089719
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.089719
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.054417
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.054417
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.048023
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.048023
+        },
+        {
+          "token": " Six",
+          "token_id": 19198,
+          "prob": 0.035135
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.02131
+        },
+        {
+          "token": " Next",
+          "token_id": 9479,
+          "prob": 0.014646
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Thursday",
+      "top_tokens": [
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.422035
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.137015
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.073339
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.041787
+        },
+        {
+          "token": " Next",
+          "token_id": 9479,
+          "prob": 0.034643
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.02872
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.02381
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.015373
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.013566
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.012744
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Saturday",
+      "top_tokens": [
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.610413
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.056777
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.050106
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.044218
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.022234
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.020887
+        },
+        {
+          "token": " One",
+          "token_id": 3861,
+          "prob": 0.01118
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.00818
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.00637
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.005622
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Sunday",
+      "top_tokens": [
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.595233
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.080556
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.062737
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.029635
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.026153
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.015862
+        },
+        {
+          "token": " Two",
+          "token_id": 9220,
+          "prob": 0.01315
+        },
+        {
+          "token": " On",
+          "token_id": 1952,
+          "prob": 0.007493
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.006212
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.005482
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Monday",
+      "top_tokens": [
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.780506
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.030263
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.026707
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.023569
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.015217
+        },
+        {
+          "token": " Three",
+          "token_id": 14853,
+          "prob": 0.011851
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.006344
+        },
+        {
+          "token": " On",
+          "token_id": 1952,
+          "prob": 0.004641
+        },
+        {
+          "token": " Most",
+          "token_id": 7648,
+          "prob": 0.004096
+        },
+        {
+          "token": " This",
+          "token_id": 1115,
+          "prob": 0.004096
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Tuesday",
+      "top_tokens": [
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.535684
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.153476
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.049826
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.041307
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.02667
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.015196
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.015196
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.012598
+        },
+        {
+          "token": " Four",
+          "token_id": 13625,
+          "prob": 0.010444
+        },
+        {
+          "token": " Three",
+          "token_id": 14853,
+          "prob": 0.009217
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Wednesday",
+      "top_tokens": [
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.261135
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.139776
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.079642
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.054737
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.048305
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.045378
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.042629
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.0332
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.031188
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.020137
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Thursday",
+      "top_tokens": [
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.361661
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.133047
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.062847
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.048945
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.043194
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.040577
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.031602
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.021719
+        },
+        {
+          "token": " Six",
+          "token_id": 19198,
+          "prob": 0.019167
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.018006
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Friday",
+      "top_tokens": [
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.434917
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.075577
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.062656
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.062656
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.05886
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.033537
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.017951
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.015842
+        },
+        {
+          "token": " Seven",
+          "token_id": 31048,
+          "prob": 0.014882
+        },
+        {
+          "token": " Yes",
+          "token_id": 7566,
+          "prob": 0.013133
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Sunday",
+      "top_tokens": [
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.609751
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.082521
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.050051
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.050051
+        },
+        {
+          "token": " One",
+          "token_id": 3861,
+          "prob": 0.025167
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.016249
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.008171
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.006363
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.006363
+        },
+        {
+          "token": " There",
+          "token_id": 2684,
+          "prob": 0.004956
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Monday",
+      "top_tokens": [
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.665614
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.079496
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.048217
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.042551
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.025809
+        },
+        {
+          "token": " Two",
+          "token_id": 9220,
+          "prob": 0.010759
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.009494
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.005082
+        },
+        {
+          "token": " Most",
+          "token_id": 7648,
+          "prob": 0.004774
+        },
+        {
+          "token": " On",
+          "token_id": 1952,
+          "prob": 0.004485
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Tuesday",
+      "top_tokens": [
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.681587
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.104525
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.038453
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.026428
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.023323
+        },
+        {
+          "token": " Three",
+          "token_id": 14853,
+          "prob": 0.020582
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.00858
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.005897
+        },
+        {
+          "token": " This",
+          "token_id": 1115,
+          "prob": 0.004592
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.004053
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Wednesday",
+      "top_tokens": [
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.605901
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.10529
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.038734
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.038734
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.02207
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.018297
+        },
+        {
+          "token": " Four",
+          "token_id": 13625,
+          "prob": 0.015168
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.010425
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.010425
+        },
+        {
+          "token": " Wed",
+          "token_id": 6658,
+          "prob": 0.006731
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Thursday",
+      "top_tokens": [
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.486306
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.084507
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.074577
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.051256
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.051256
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.01664
+        },
+        {
+          "token": " Five",
+          "token_id": 21594,
+          "prob": 0.015632
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.01296
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.011437
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.010744
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Friday",
+      "top_tokens": [
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.594211
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.062629
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.05527
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.043045
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.037987
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.033523
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.013128
+        },
+        {
+          "token": " Six",
+          "token_id": 19198,
+          "prob": 0.010224
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.008476
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.007962
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Saturday",
+      "top_tokens": [
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.427739
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.138866
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.108149
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.065596
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.045083
+        },
+        {
+          "token": " Seven",
+          "token_id": 31048,
+          "prob": 0.017655
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.010708
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.00834
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.00834
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.007834
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Monday",
+      "top_tokens": [
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.825353
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.032002
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.028242
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.008091
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.007601
+        },
+        {
+          "token": " One",
+          "token_id": 3861,
+          "prob": 0.004908
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.00461
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.003822
+        },
+        {
+          "token": " There",
+          "token_id": 2684,
+          "prob": 0.003169
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.002796
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Tuesday",
+      "top_tokens": [
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.649012
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.099529
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.053274
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.04149
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.025165
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.008697
+        },
+        {
+          "token": " Three",
+          "token_id": 14853,
+          "prob": 0.006773
+        },
+        {
+          "token": " Two",
+          "token_id": 9220,
+          "prob": 0.006363
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.006363
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.004655
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Wednesday",
+      "top_tokens": [
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.761192
+        },
+        {
+          "token": " Tuesday",
+          "token_id": 7742,
+          "prob": 0.055141
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.022986
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.017902
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.012304
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.007944
+        },
+        {
+          "token": " Three",
+          "token_id": 14853,
+          "prob": 0.007944
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.00701
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.00701
+        },
+        {
+          "token": " Wed",
+          "token_id": 6658,
+          "prob": 0.005812
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Thursday",
+      "top_tokens": [
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.66314
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.089746
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.025713
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.021317
+        },
+        {
+          "token": " Th",
+          "token_id": 666,
+          "prob": 0.020025
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.018812
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.010069
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.010069
+        },
+        {
+          "token": " Four",
+          "token_id": 13625,
+          "prob": 0.008348
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.00692
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Friday",
+      "top_tokens": [
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.537218
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.153915
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.044098
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.038916
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.011869
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.011869
+        },
+        {
+          "token": " Five",
+          "token_id": 21594,
+          "prob": 0.01115
+        },
+        {
+          "token": " Th",
+          "token_id": 666,
+          "prob": 0.01115
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.009243
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.008683
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Saturday",
+      "top_tokens": [
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.594965
+        },
+        {
+          "token": " Friday",
+          "token_id": 6740,
+          "prob": 0.103389
+        },
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.091241
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.038035
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.038035
+        },
+        {
+          "token": " Six",
+          "token_id": 19198,
+          "prob": 0.0116
+        },
+        {
+          "token": " Wednesday",
+          "token_id": 8079,
+          "prob": 0.0116
+        },
+        {
+          "token": " Next",
+          "token_id": 9479,
+          "prob": 0.009034
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.008487
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.005147
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " Sunday",
+      "top_tokens": [
+        {
+          "token": " Sunday",
+          "token_id": 7418,
+          "prob": 0.605592
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.081958
+        },
+        {
+          "token": " Saturday",
+          "token_id": 7884,
+          "prob": 0.056329
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.038714
+        },
+        {
+          "token": " Thursday",
+          "token_id": 7950,
+          "prob": 0.023481
+        },
+        {
+          "token": " Next",
+          "token_id": 9479,
+          "prob": 0.016138
+        },
+        {
+          "token": " Monday",
+          "token_id": 7159,
+          "prob": 0.01042
+        },
+        {
+          "token": " Seven",
+          "token_id": 31048,
+          "prob": 0.009788
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.007623
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.007161
+        }
+      ],
+      "correct": true
+    }
+  ]
+}

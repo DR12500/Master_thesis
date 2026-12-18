@@ -1,0 +1,200 @@
+{
+  "samples": [
+    {
+      "raw_input": "Q: What day is one days after Monday?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: What day is two days after Monday?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: What day is three days after Monday?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: What day is four days after Monday?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: What day is five days after Monday?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: What day is six days after Monday?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: What day is seven days after Monday?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: What day is one days after Tuesday?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: What day is two days after Tuesday?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: What day is three days after Tuesday?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: What day is four days after Tuesday?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: What day is five days after Tuesday?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: What day is six days after Tuesday?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: What day is seven days after Tuesday?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: What day is one days after Wednesday?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: What day is two days after Wednesday?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: What day is three days after Wednesday?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: What day is four days after Wednesday?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: What day is five days after Wednesday?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: What day is six days after Wednesday?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: What day is seven days after Wednesday?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: What day is one days after Thursday?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: What day is two days after Thursday?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: What day is three days after Thursday?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: What day is four days after Thursday?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: What day is five days after Thursday?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: What day is six days after Thursday?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: What day is seven days after Thursday?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: What day is one days after Friday?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: What day is two days after Friday?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: What day is three days after Friday?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: What day is four days after Friday?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: What day is five days after Friday?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: What day is six days after Friday?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: What day is seven days after Friday?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: What day is one days after Saturday?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: What day is two days after Saturday?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: What day is three days after Saturday?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: What day is four days after Saturday?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: What day is five days after Saturday?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: What day is six days after Saturday?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: What day is seven days after Saturday?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: What day is one days after Sunday?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: What day is two days after Sunday?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: What day is three days after Sunday?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: What day is four days after Sunday?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: What day is five days after Sunday?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: What day is six days after Sunday?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: What day is seven days after Sunday?\nA:",
+      "raw_output": " Sunday"
+    }
+  ]
+}

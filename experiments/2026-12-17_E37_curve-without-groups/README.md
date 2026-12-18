@@ -42,7 +42,7 @@ PCA and diffusion maps as the start give the same result in every case.
 **Reading**
 - Wordings 0 and 1: a closed curve through the single points passes all days and months in the right order, without any answer.
 - **The smoothing width matters a lot:** kappa = 10 fails everywhere; months w0 works only at kappa = 5. A label-free way to choose it is missing.
-- Even when started from the correct order (upper limit), the smoothed curve has a distance of 0.49–0.57 for months. So the 0.5 limit is strict for months; smoothing pulls the curve inwards. For weekdays the limit would be 0.15–0.17, so there is room.
+- Even when started from the correct order (upper limit), the smoothed curve has a distance of 0.49–0.57 for months. So the 0.5 limit is strict for months; smoothing pulls the curve inwards. For weekdays the limit would be 0.15–0.17, but after the 20 steps even the correct start gives 0.35–0.59, so the steps themselves pull the curve away.
 - Wording 2 fails, as with own groups (E36).
 
 **Not shown:** steering along this curve. One layer, one model, months not a clean test set.
