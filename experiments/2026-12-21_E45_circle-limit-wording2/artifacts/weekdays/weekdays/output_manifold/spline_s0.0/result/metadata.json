@@ -1,0 +1,42 @@
+{
+  "analysis": "output_manifold",
+  "intrinsic_mode": "pca",
+  "method": "spline",
+  "smoothness": 0.0,
+  "intrinsic_dim": 1,
+  "ambient_dim": 8,
+  "n_classes": 7,
+  "model": "llama31_8b",
+  "task": "natural_domains_arithmetic",
+  "task_config": {
+    "name": "natural_domains_arithmetic",
+    "domain_type": "weekdays",
+    "variant": "weekdays",
+    "number_range": null,
+    "number_groups": null,
+    "max_new_tokens": 1,
+    "colormap": "rainbow",
+    "colormap2": null,
+    "intervention_metric": "kl",
+    "reference_source": "empirical",
+    "n_train": 1000,
+    "n_test": 50,
+    "enumerate_all": true,
+    "balanced": false,
+    "resample_variable": "all",
+    "distance_function": "hellinger",
+    "target_variable": "result"
+  },
+  "recon_mse": 1.5632336694945284e-15,
+  "mean_hellinger": 6.941342159450206e-08,
+  "max_hellinger": 1.398845266961946e-07,
+  "per_class_hellinger": [
+    1.398845266961946e-07,
+    5.960464477539063e-08,
+    1.0536712127723507e-08,
+    6.828569911354542e-08,
+    1.0065180127401869e-07,
+    4.970157170342778e-08,
+    5.7228995471213816e-08
+  ]
+}

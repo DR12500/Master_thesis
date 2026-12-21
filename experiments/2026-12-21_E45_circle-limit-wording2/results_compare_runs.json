@@ -1,0 +1,110 @@
+{
+ "E23": {
+  "share of the first 3 directions": [
+   0.1631,
+   0.151,
+   0.119
+  ],
+  "variance of the 7 averages on directions 1 and 2": [
+   14.94,
+   4.99
+  ],
+  "relative difference (limit 0.45)": 0.6658127308262491,
+  "same, on the axes of the averages themselves (independent of rotation)": 0.9269039431651759,
+  "order by angle": [
+   "Sat",
+   "Fri",
+   "Thu",
+   "Wed",
+   "Tue",
+   "Mon",
+   "Sun"
+  ],
+  "order on direction 1 alone": [
+   "Fri",
+   "Thu",
+   "Sat",
+   "Wed",
+   "Sun",
+   "Tue",
+   "Mon"
+  ],
+  "neighbours right on direction 1 (of 6)": 2
+ },
+ "E30": {
+  "share of the first 3 directions": [
+   0.1622,
+   0.1507,
+   0.1202
+  ],
+  "variance of the 7 averages on directions 1 and 2": [
+   12.56,
+   6.69
+  ],
+  "relative difference (limit 0.45)": 0.4672404102183804,
+  "same, on the axes of the averages themselves (independent of rotation)": 0.9317023799459216,
+  "order by angle": [
+   "Sat",
+   "Fri",
+   "Thu",
+   "Wed",
+   "Tue",
+   "Mon",
+   "Sun"
+  ],
+  "order on direction 1 alone": [
+   "Fri",
+   "Thu",
+   "Sat",
+   "Wed",
+   "Sun",
+   "Tue",
+   "Mon"
+  ],
+  "neighbours right on direction 1 (of 6)": 2
+ },
+ "E45": {
+  "share of the first 3 directions": [
+   0.1622,
+   0.1507,
+   0.1202
+  ],
+  "variance of the 7 averages on directions 1 and 2": [
+   12.56,
+   6.69
+  ],
+  "relative difference (limit 0.45)": 0.4672404102183804,
+  "same, on the axes of the averages themselves (independent of rotation)": 0.9317023799459216,
+  "order by angle": [
+   "Sat",
+   "Fri",
+   "Thu",
+   "Wed",
+   "Tue",
+   "Mon",
+   "Sun"
+  ],
+  "order on direction 1 alone": [
+   "Fri",
+   "Thu",
+   "Sat",
+   "Wed",
+   "Sun",
+   "Tue",
+   "Mon"
+  ],
+  "neighbours right on direction 1 (of 6)": 2
+ },
+ "E23 vs E30": {
+  "mean size of the difference / mean distance to the average": 0.0553861520777918,
+  "largest single difference": 0.375,
+  "angle between first directions (degrees)": 7.727700450726508,
+  "largest angle between the two planes (degrees)": 1.696450092433856
+ },
+ "E23 vs E45": {
+  "mean size of the difference / mean distance to the average": 0.0553861520777918,
+  "largest single difference": 0.375,
+  "angle between first directions (degrees)": 7.727700450726508,
+  "largest angle between the two planes (degrees)": 1.696450092433856
+ }
+}

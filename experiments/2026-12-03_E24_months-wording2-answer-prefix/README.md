@@ -23,4 +23,6 @@ The months runner has no pullback step (as in E11/E23).
 
 **Reading:** E23's reversal for months is explained by the first-token assumption. With the answer prefix, the labelled curve is again much more natural than the straight line, close to the paper's wording.
 
+*Corrected 2026-12-22:* this is too strong. The prefix also repaired the order of the months along the curve (E29), so the first word alone is not shown to be the cause.
+
 Outputs: `artifacts/months/` (large files stay local; small `.json` kept, see `../REPRODUCE.md`). Numbers from `baseline/accuracy.json`, `baseline/top_logits.json`, `path_steering/.../criteria/{distance_from_behavior_manifold,isometry}/`.

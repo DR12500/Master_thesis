@@ -27,6 +27,8 @@ Both COMPLETED 2026-12-04.
 
 **Reading:** the paper's result holds on wording 1 for both concepts; weekdays w1 is almost identical to w0, months w1 is somewhat weaker (curve E_BC 0.64 vs. 0.37). With E23/E24: the pipeline is robust to wording as long as the first output token is the answer.
 
+*Corrected 2026-12-22:* the last sentence is a pattern over a few runs, not a proven cause. On months the first word and the order were repaired together (E24, E29); on weekdays the right order alone is not enough (E45).
+
 Check: the weekdays t-value (−7.40) is close in size to E23's (+7.42), but per-pair values, means and sign differ, and the logs show the intended templates; it is a coincidence.
 
 Outputs: `artifacts/<domain>/` (large files stay local; small `.json` kept, see `../REPRODUCE.md`).
