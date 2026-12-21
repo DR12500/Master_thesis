@@ -1,0 +1,19 @@
+{
+  "ResidualStream(Layer-28,block_output,Token-last_token)": {
+    "id": "ResidualStream(Layer-28,block_output,Token-last_token)",
+    "feature_indices": null,
+    "layer": 28,
+    "component_type": "block_output",
+    "unit": "pos",
+    "index_id": "last_token",
+    "featurizer_info": {
+      "id": "PCA >> standardize >> manifold",
+      "n_features": 64,
+      "is_trivial": false
+    },
+    "shape": [
+      4096
+    ],
+    "version": "2.0"
+  }
+}

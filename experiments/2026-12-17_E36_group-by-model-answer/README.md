@@ -75,6 +75,6 @@ How much of the advantage over the line is lost, measured in two ways:
 | months w2 | – / 41 % | – / 11 % |
 
 - The 27 % has an SE of roughly 6 points (hand calculation), so "above 20 %" is not certain.
-- **The ruler favours the correct groups:** it is built from outputs averaged by the correct answer. On w2 the model answers differently in a third of the prompts, so part of the price may only be the ruler. Open: rescoring with a ruler from own-answer groups.
+- **The ruler favours the correct groups:** it is built from outputs averaged by the correct answer. On w2 the model answers differently in a third of the prompts, so part of the price may only be the ruler. **Done in E44 (2026-12-19):** with an own-answer ruler the price disappears, also on w0; that ruler favours own groups, so the energy cannot rank the two methods.
 - Weekdays w1 (0.12) and months w1 (0.11) were above the 10 % limit, but were not run (budget).
 - The w0 ruler is built the same way as in E26 (a), but is not byte-identical to it.

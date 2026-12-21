@@ -1,0 +1,4709 @@
+{
+  "top_k": 10,
+  "examples": [
+    {
+      "raw_output": " February",
+      "top_tokens": [
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.737229
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.036704
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.026854
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.022262
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.016288
+        },
+        {
+          "token": " Feb",
+          "token_id": 13806,
+          "prob": 0.008718
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.008718
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.006378
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.005992
+        },
+        {
+          "token": " This",
+          "token_id": 1115,
+          "prob": 0.005629
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " March",
+      "top_tokens": [
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.625671
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.048247
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.039998
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.029263
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.017749
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.015663
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.012985
+        },
+        {
+          "token": " Three",
+          "token_id": 14853,
+          "prob": 0.010113
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.0095
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.008384
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " April",
+      "top_tokens": [
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.635217
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.091512
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.026219
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.019182
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.013184
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.01093
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.010267
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.010267
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.009645
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.008512
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " May",
+      "top_tokens": [
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.71703
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.066694
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.029595
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.024535
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.010888
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.009608
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.00703
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.006204
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.005475
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.004831
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " June",
+      "top_tokens": [
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.665701
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.070164
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.031135
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.013816
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.012979
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.011454
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.01076
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.010108
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.010108
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.009496
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " July",
+      "top_tokens": [
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.695565
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.07804
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.039241
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.017413
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.011968
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.010562
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.007259
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.006018
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.006018
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.004687
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " August",
+      "top_tokens": [
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.660433
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.083965
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.027259
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.019943
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.014591
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.012876
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.010675
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.00885
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.008314
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.008314
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " March",
+      "top_tokens": [
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.693171
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.036737
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.026877
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.023719
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.020932
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.011927
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.010525
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.010525
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.009888
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.005634
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " April",
+      "top_tokens": [
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.680997
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.040897
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.024805
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.024805
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.014134
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.014134
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.011007
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.009714
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.008053
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.006272
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " May",
+      "top_tokens": [
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.633341
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.08052
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.062709
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.016878
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.014895
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.013145
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.0116
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.0116
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.007036
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.005147
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " June",
+      "top_tokens": [
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.768353
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.043348
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.024699
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.01322
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.010296
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.010296
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.007533
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.007533
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.006648
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.005866
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " July",
+      "top_tokens": [
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.683966
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.043724
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.02652
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.02652
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.014195
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.013335
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.009165
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.00861
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.008088
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.007598
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " August",
+      "top_tokens": [
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.776327
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.026564
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.022023
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.016112
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.013357
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.010403
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.007611
+        },
+        {
+          "token": " Eight",
+          "token_id": 36944,
+          "prob": 0.006717
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.005927
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.005568
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " September",
+      "top_tokens": [
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.625793
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.051368
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.024265
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.024265
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.021413
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.018897
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.017752
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.014717
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.014717
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.012201
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " April",
+      "top_tokens": [
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.778563
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.023511
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.016159
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.01518
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.01426
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.010433
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.008649
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.008125
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.006328
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.005944
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " May",
+      "top_tokens": [
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.714275
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.035562
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.026017
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.017882
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.014824
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.014824
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.011545
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.008447
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.007003
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.007003
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " June",
+      "top_tokens": [
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.83467
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.012674
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.011906
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.011185
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.008183
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.007221
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.006784
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.006373
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.005283
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.004662
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " July",
+      "top_tokens": [
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.82282
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.019351
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.011737
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.008067
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.007119
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.006687
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.006282
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.006282
+        },
+        {
+          "token": " Seven",
+          "token_id": 31048,
+          "prob": 0.005902
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.005902
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " August",
+      "top_tokens": [
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.819626
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.01598
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.012445
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.009105
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.008035
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.007548
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.006662
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.006258
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.006258
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.006258
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " September",
+      "top_tokens": [
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.818292
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.019244
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.010965
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.010965
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.009677
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.009677
+        },
+        {
+          "token": " Nine",
+          "token_id": 38166,
+          "prob": 0.007536
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.006651
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.006248
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.006248
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " October",
+      "top_tokens": [
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.65249
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.047266
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.041712
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.032486
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.020974
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.019704
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.019704
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.013542
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.013542
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.008743
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " May",
+      "top_tokens": [
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.770602
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.036042
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.015993
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.014114
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.013259
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.010992
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.010326
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.007555
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.007097
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.004582
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " June",
+      "top_tokens": [
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.723871
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.028068
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.026367
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.015023
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.013258
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.0117
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.010325
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.009112
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.00856
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.005883
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " July",
+      "top_tokens": [
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.727156
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.019378
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.018204
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.017101
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.017101
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.010372
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.009154
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.008599
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.008078
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.007589
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " August",
+      "top_tokens": [
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.874198
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.011714
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.009711
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.007563
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.00627
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.005198
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.004883
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.004587
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.003803
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.003803
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " September",
+      "top_tokens": [
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.752849
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.020063
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.018847
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.015625
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.015625
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.012169
+        },
+        {
+          "token": " Nine",
+          "token_id": 38166,
+          "prob": 0.008363
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.008363
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.008363
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.007857
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " October",
+      "top_tokens": [
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.755524
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.035336
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.018914
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.017768
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.013838
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.010124
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.008934
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.006958
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.006141
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.005768
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " November",
+      "top_tokens": [
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.675844
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.03161
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.021725
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.020409
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.018011
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.013177
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.013177
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.012379
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.009056
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.007508
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " June",
+      "top_tokens": [
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.764785
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.033602
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.021695
+        },
+        {
+          "token": " Jun",
+          "token_id": 12044,
+          "prob": 0.011613
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.011613
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.009044
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.008496
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.007981
+        },
+        {
+          "token": " J",
+          "token_id": 622,
+          "prob": 0.007498
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.007043
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " July",
+      "top_tokens": [
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.705701
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.035135
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.033006
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.017667
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.010066
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.010066
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.008883
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.00784
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.007365
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.006499
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " August",
+      "top_tokens": [
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.826987
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.015147
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.011796
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.011082
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.00978
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.008107
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.007155
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.005932
+        },
+        {
+          "token": " A",
+          "token_id": 362,
+          "prob": 0.005572
+        },
+        {
+          "token": " Aug",
+          "token_id": 5033,
+          "prob": 0.005572
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " September",
+      "top_tokens": [
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.816658
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.018042
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.014958
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.014051
+        },
+        {
+          "token": " Sept",
+          "token_id": 5488,
+          "prob": 0.009657
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.007065
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.006235
+        },
+        {
+          "token": " Sep",
+          "token_id": 17907,
+          "prob": 0.005857
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.005503
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.005169
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " October",
+      "top_tokens": [
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.636744
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.086174
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.023193
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.021788
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.020468
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.015941
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.014068
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.012415
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.009668
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.009668
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " November",
+      "top_tokens": [
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.72735
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.028202
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.024889
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.012515
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.012515
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.011757
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.008601
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.00808
+        },
+        {
+          "token": " Nov",
+          "token_id": 4723,
+          "prob": 0.007591
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.006699
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " December",
+      "top_tokens": [
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.651603
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.028629
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.028629
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.025265
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.023735
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.013524
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.012704
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.010532
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.010532
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.009894
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " July",
+      "top_tokens": [
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.760927
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.033433
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.014836
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.013937
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.009579
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.008998
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.008998
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.007941
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.00746
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.006184
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " August",
+      "top_tokens": [
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.808496
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.022935
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.01678
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.011533
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.008982
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.007926
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.007446
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.006995
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.006571
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.003744
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " September",
+      "top_tokens": [
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.798275
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.019984
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.014621
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.014621
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.010697
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.007352
+        },
+        {
+          "token": " Sept",
+          "token_id": 5488,
+          "prob": 0.006906
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.005379
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.005379
+        },
+        {
+          "token": " Nine",
+          "token_id": 38166,
+          "prob": 0.004747
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " October",
+      "top_tokens": [
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.75137
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.048033
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.0166
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.015594
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.013762
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.008347
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.007841
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.007366
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.006107
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.005063
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " November",
+      "top_tokens": [
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.695465
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.026966
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.017411
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.016356
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.015365
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.014434
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.012738
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.009319
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.008224
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.008224
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " December",
+      "top_tokens": [
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.783773
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.026819
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.020887
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.018433
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.010503
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.008707
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.008707
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.007218
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.004378
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.003864
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " January",
+      "top_tokens": [
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.23577
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.162042
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.071906
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.056
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.046426
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.043613
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.033966
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.028159
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.02193
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.020601
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " August",
+      "top_tokens": [
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.819744
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.021845
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.011693
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.010319
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.009694
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.008555
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.006259
+        },
+        {
+          "token": " Aug",
+          "token_id": 5033,
+          "prob": 0.005523
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.005189
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.005189
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " September",
+      "top_tokens": [
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.744155
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.041982
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.022472
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.017501
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.009972
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.0088
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.008267
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.005682
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.005337
+        },
+        {
+          "token": " Sept",
+          "token_id": 5488,
+          "prob": 0.005337
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " October",
+      "top_tokens": [
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.717403
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.035717
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.026131
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.01585
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.014889
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.010893
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.008484
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.00797
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.007487
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.007487
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " November",
+      "top_tokens": [
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.783299
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.020874
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.01961
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.011894
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.009263
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.007214
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.006366
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.006366
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.005278
+        },
+        {
+          "token": " No",
+          "token_id": 2360,
+          "prob": 0.004958
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " December",
+      "top_tokens": [
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.376419
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.332189
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.030898
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.024064
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.017605
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.01288
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.011367
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.010031
+        },
+        {
+          "token": " No",
+          "token_id": 2360,
+          "prob": 0.007339
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.006894
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " January",
+      "top_tokens": [
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.363796
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.363796
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.038344
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.028053
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.015016
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.015016
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.013251
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.009695
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.009107
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.007093
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " February",
+      "top_tokens": [
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.153824
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.119799
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.105722
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.099316
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.068259
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.038893
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.032243
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.03029
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.026731
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.025111
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " September",
+      "top_tokens": [
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.811837
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.02778
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.010879
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.01022
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.007959
+        },
+        {
+          "token": " Sept",
+          "token_id": 5488,
+          "prob": 0.007024
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.006598
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.006598
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.005823
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.00547
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " October",
+      "top_tokens": [
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.754846
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.031156
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.021413
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.018897
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.013825
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.009502
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.008386
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.008386
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.007878
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.006531
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " November",
+      "top_tokens": [
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.814857
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.01402
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.011623
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.011623
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.009052
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.00705
+        },
+        {
+          "token": " Not",
+          "token_id": 2876,
+          "prob": 0.005158
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.004845
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.004552
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.004276
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " December",
+      "top_tokens": [
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.775779
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.018245
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.016101
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.016101
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.009766
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.008618
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.008096
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.006712
+        },
+        {
+          "token": " DE",
+          "token_id": 3467,
+          "prob": 0.006305
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.005564
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " January",
+      "top_tokens": [
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.315552
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.245752
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.048391
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.035404
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.031244
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.025902
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.024333
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.017802
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.013864
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.013024
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " February",
+      "top_tokens": [
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.838341
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.01273
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.011958
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.011234
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.008219
+        },
+        {
+          "token": " Feb",
+          "token_id": 13806,
+          "prob": 0.005649
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.004985
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.004399
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.004133
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.003882
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " March",
+      "top_tokens": [
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.256181
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.199514
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.06895
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.044518
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.04182
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.04182
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.023829
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.022385
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.021029
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.019755
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " October",
+      "top_tokens": [
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.782503
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.030341
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.015256
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.015256
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.011882
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.008166
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.00636
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.005974
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.005974
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.005613
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " November",
+      "top_tokens": [
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.763607
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.031518
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.021662
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.009612
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.00903
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.00903
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.00903
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.006206
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.005145
+        },
+        {
+          "token": " No",
+          "token_id": 2360,
+          "prob": 0.005145
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " December",
+      "top_tokens": [
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.710876
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.033248
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.021467
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.014754
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.012231
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.012231
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.010794
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.006969
+        },
+        {
+          "token": " DE",
+          "token_id": 3467,
+          "prob": 0.00615
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.00615
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " January",
+      "top_tokens": [
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.396496
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.187291
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.05366
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.047355
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.03688
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.01974
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.018544
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.018544
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.011973
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.009926
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " February",
+      "top_tokens": [
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.540612
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.154888
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.032466
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.019692
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.017378
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.017378
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.017378
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.014407
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.01122
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.01122
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " March",
+      "top_tokens": [
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.814225
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.017989
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.017989
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.01401
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.013161
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.007044
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.006217
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.005486
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.004842
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.004842
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " April",
+      "top_tokens": [
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.255216
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.136607
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.068691
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.060619
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.04721
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.04721
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.04435
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.02527
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.023739
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.023739
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " November",
+      "top_tokens": [
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.786488
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.030495
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.012712
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.0099
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.009301
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.007243
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.007243
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "prob": 0.006804
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.006392
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.005641
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " December",
+      "top_tokens": [
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.707142
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.035207
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.027419
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.024197
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.014676
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.012952
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.01143
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.008362
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.006118
+        },
+        {
+          "token": "\u00a0",
+          "token_id": 4194,
+          "prob": 0.005399
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " January",
+      "top_tokens": [
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.298017
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.204824
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.085383
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.040332
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.037889
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.035593
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.029508
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.021588
+        },
+        {
+          "token": " November",
+          "token_id": 6841,
+          "prob": 0.013938
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.012301
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " February",
+      "top_tokens": [
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.794429
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.044819
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.017551
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.01455
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.009394
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.007788
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.006457
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.006066
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.006066
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.005353
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " March",
+      "top_tokens": [
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.687788
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.041305
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.030219
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.023535
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.017218
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.012597
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.011834
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.010444
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.010444
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.010444
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " April",
+      "top_tokens": [
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.758216
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.025945
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.024373
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.024373
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.016751
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.013887
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.011513
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.010815
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.005438
+        },
+        {
+          "token": " How",
+          "token_id": 2650,
+          "prob": 0.005109
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " May",
+      "top_tokens": [
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.370135
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.174839
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.053323
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.053323
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.028542
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.023662
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.019616
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.017311
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.016263
+        },
+        {
+          "token": " October",
+          "token_id": 6664,
+          "prob": 0.015277
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " December",
+      "top_tokens": [
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.769479
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.03831
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.021828
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.012437
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.009099
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.008548
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.006657
+        },
+        {
+          "token": " This",
+          "token_id": 1115,
+          "prob": 0.006254
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.005875
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.005875
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " January",
+      "top_tokens": [
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.363061
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.142177
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.133563
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.059268
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.038266
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.024707
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.021804
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.014985
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.009675
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.007535
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " February",
+      "top_tokens": [
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.733006
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.041353
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.030255
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.016194
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.016194
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.014291
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.013425
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.00765
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.00765
+        },
+        {
+          "token": " Feb",
+          "token_id": 13806,
+          "prob": 0.004939
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " March",
+      "top_tokens": [
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.766501
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.024639
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.024639
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.020427
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.014039
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.014039
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.009649
+        },
+        {
+          "token": " Yes",
+          "token_id": 7566,
+          "prob": 0.007059
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.006632
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.005852
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " April",
+      "top_tokens": [
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.341972
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.161536
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.142555
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.092041
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.029881
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.021862
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.015994
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.012456
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.011702
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.010993
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " May",
+      "top_tokens": [
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.445521
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.23847
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.087728
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.032273
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.020837
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.018389
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.011153
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.010478
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.007666
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.00597
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " June",
+      "top_tokens": [
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.422366
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.15538
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.12101
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.04182
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.027001
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.021028
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.015385
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.011256
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.010574
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.009933
+        }
+      ],
+      "correct": false
+    },
+    {
+      "raw_output": " January",
+      "top_tokens": [
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.693212
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.041631
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.022283
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.019665
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.011927
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.011205
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.009888
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.008726
+        },
+        {
+          "token": " In",
+          "token_id": 763,
+          "prob": 0.008198
+        },
+        {
+          "token": " Jan",
+          "token_id": 4448,
+          "prob": 0.007701
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " February",
+      "top_tokens": [
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.654649
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.047423
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.044549
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.027021
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.025384
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.019769
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.012764
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.009338
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.006832
+        },
+        {
+          "token": " If",
+          "token_id": 1442,
+          "prob": 0.005321
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " March",
+      "top_tokens": [
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.766804
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.024649
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.021753
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.019197
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.014045
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.011643
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.008518
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.008002
+        },
+        {
+          "token": " M",
+          "token_id": 386,
+          "prob": 0.004854
+        },
+        {
+          "token": " Yes",
+          "token_id": 7566,
+          "prob": 0.00456
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " April",
+      "top_tokens": [
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.510946
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.187966
+        },
+        {
+          "token": " February",
+          "token_id": 7552,
+          "prob": 0.037013
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.025438
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.023897
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.017484
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.014494
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.010604
+        },
+        {
+          "token": " That",
+          "token_id": 3011,
+          "prob": 0.009962
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.009962
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " May",
+      "top_tokens": [
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.364729
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.22122
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.111236
+        },
+        {
+          "token": " March",
+          "token_id": 5587,
+          "prob": 0.033925
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.026421
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.02482
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.013285
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.013285
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.00972
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.009131
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " June",
+      "top_tokens": [
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.748405
+        },
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.065395
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.018736
+        },
+        {
+          "token": " What",
+          "token_id": 3639,
+          "prob": 0.015533
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.010029
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.00885
+        },
+        {
+          "token": " You",
+          "token_id": 1472,
+          "prob": 0.008314
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.00781
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.006475
+        },
+        {
+          "token": " April",
+          "token_id": 5936,
+          "prob": 0.003927
+        }
+      ],
+      "correct": true
+    },
+    {
+      "raw_output": " July",
+      "top_tokens": [
+        {
+          "token": " July",
+          "token_id": 5887,
+          "prob": 0.425529
+        },
+        {
+          "token": " September",
+          "token_id": 6250,
+          "prob": 0.201006
+        },
+        {
+          "token": " August",
+          "token_id": 6287,
+          "prob": 0.061303
+        },
+        {
+          "token": " It",
+          "token_id": 1102,
+          "prob": 0.025555
+        },
+        {
+          "token": " June",
+          "token_id": 5651,
+          "prob": 0.025555
+        },
+        {
+          "token": " The",
+          "token_id": 578,
+          "prob": 0.0165
+        },
+        {
+          "token": " December",
+          "token_id": 6790,
+          "prob": 0.0165
+        },
+        {
+          "token": " I",
+          "token_id": 358,
+          "prob": 0.012071
+        },
+        {
+          "token": " May",
+          "token_id": 3297,
+          "prob": 0.010653
+        },
+        {
+          "token": " January",
+          "token_id": 6186,
+          "prob": 0.010653
+        }
+      ],
+      "correct": true
+    }
+  ]
+}

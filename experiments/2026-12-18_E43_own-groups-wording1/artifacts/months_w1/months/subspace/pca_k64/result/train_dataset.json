@@ -1,0 +1,1514 @@
+[
+  {
+    "input": {
+      "entity": "January",
+      "number": "one",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "Q: What month comes one months after January?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "one",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "Q: What month comes one months after November?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "January",
+      "number": "two",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "Q: What month comes two months after January?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "six",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "Q: What month comes six months after January?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "January",
+      "number": "three",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "Q: What month comes three months after January?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "two",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "Q: What month comes two months after May?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "January",
+      "number": "four",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "Q: What month comes four months after January?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "two",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "Q: What month comes two months after April?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "January",
+      "number": "five",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "Q: What month comes five months after January?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "one",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "Q: What month comes one months after December?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "January",
+      "number": "six",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "Q: What month comes six months after January?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "six",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "Q: What month comes six months after November?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "January",
+      "number": "seven",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "Q: What month comes seven months after January?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "September",
+        "number": "one",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "Q: What month comes one months after September?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "one",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "Q: What month comes one months after February?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "October",
+        "number": "four",
+        "result": "February",
+        "raw_output": " February",
+        "raw_input": "Q: What month comes four months after October?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "two",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "Q: What month comes two months after February?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "one",
+        "result": "February",
+        "raw_output": " February",
+        "raw_input": "Q: What month comes one months after January?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "three",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "Q: What month comes three months after February?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "two",
+        "result": "April",
+        "raw_output": " April",
+        "raw_input": "Q: What month comes two months after February?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "four",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "Q: What month comes four months after February?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "five",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "Q: What month comes five months after April?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "five",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "Q: What month comes five months after February?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "October",
+        "number": "one",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "Q: What month comes one months after October?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "six",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "Q: What month comes six months after February?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "September",
+        "number": "two",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "Q: What month comes two months after September?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "seven",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "Q: What month comes seven months after February?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "six",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "Q: What month comes six months after December?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "one",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "Q: What month comes one months after March?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "five",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "Q: What month comes five months after December?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "two",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "Q: What month comes two months after March?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "July",
+        "number": "two",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "Q: What month comes two months after July?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "three",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "Q: What month comes three months after March?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "August",
+        "number": "five",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "Q: What month comes five months after August?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "four",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "Q: What month comes four months after March?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "seven",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "Q: What month comes seven months after May?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "five",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "Q: What month comes five months after March?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "seven",
+        "result": "August",
+        "raw_output": " August",
+        "raw_input": "Q: What month comes seven months after January?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "six",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "Q: What month comes six months after March?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "March",
+        "number": "six",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "Q: What month comes six months after March?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "seven",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "Q: What month comes seven months after March?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "July",
+        "number": "three",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "Q: What month comes three months after July?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "one",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "Q: What month comes one months after April?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "two",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "Q: What month comes two months after May?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "two",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "Q: What month comes two months after April?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "seven",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "Q: What month comes seven months after April?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "three",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "Q: What month comes three months after April?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "one",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "Q: What month comes one months after June?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "four",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "Q: What month comes four months after April?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "four",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "Q: What month comes four months after February?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "five",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "Q: What month comes five months after April?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "three",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "Q: What month comes three months after February?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "six",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "Q: What month comes six months after April?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "five",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "Q: What month comes five months after June?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "seven",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "Q: What month comes seven months after April?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "seven",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "Q: What month comes seven months after May?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "one",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "Q: What month comes one months after May?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "six",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "Q: What month comes six months after January?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "two",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "Q: What month comes two months after May?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "August",
+        "number": "five",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "Q: What month comes five months after August?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "three",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "Q: What month comes three months after May?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "four",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "Q: What month comes four months after February?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "four",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "Q: What month comes four months after May?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "five",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "Q: What month comes five months after February?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "five",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "Q: What month comes five months after May?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "seven",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "Q: What month comes seven months after May?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "six",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "Q: What month comes six months after May?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "five",
+        "result": "April",
+        "raw_output": " April",
+        "raw_input": "Q: What month comes five months after November?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "seven",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "Q: What month comes seven months after May?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "five",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "Q: What month comes five months after June?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "one",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "Q: What month comes one months after June?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "six",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "Q: What month comes six months after April?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "two",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "Q: What month comes two months after June?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "one",
+        "result": "March",
+        "raw_output": " March",
+        "raw_input": "Q: What month comes one months after February?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "three",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "Q: What month comes three months after June?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "two",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "Q: What month comes two months after November?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "four",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "Q: What month comes four months after June?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "one",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "Q: What month comes one months after May?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "five",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "Q: What month comes five months after June?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "seven",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "Q: What month comes seven months after April?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "six",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "Q: What month comes six months after June?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "four",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "Q: What month comes four months after February?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "seven",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "Q: What month comes seven months after June?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "four",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "Q: What month comes four months after May?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "one",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "Q: What month comes one months after July?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "seven",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "Q: What month comes seven months after November?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "two",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "Q: What month comes two months after July?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "two",
+        "result": "August",
+        "raw_output": " August",
+        "raw_input": "Q: What month comes two months after June?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "three",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "Q: What month comes three months after July?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "three",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "Q: What month comes three months after June?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "four",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "Q: What month comes four months after July?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "six",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "Q: What month comes six months after April?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "five",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "Q: What month comes five months after July?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "six",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "Q: What month comes six months after May?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "six",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "Q: What month comes six months after July?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "six",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "Q: What month comes six months after November?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "seven",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "Q: What month comes seven months after July?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "five",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "Q: What month comes five months after February?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "one",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "Q: What month comes one months after August?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "two",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "Q: What month comes two months after November?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "two",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "Q: What month comes two months after August?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "September",
+        "number": "six",
+        "result": "March",
+        "raw_output": " March",
+        "raw_input": "Q: What month comes six months after September?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "three",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "Q: What month comes three months after August?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "two",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "Q: What month comes two months after April?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "four",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "Q: What month comes four months after August?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "August",
+        "number": "four",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "Q: What month comes four months after August?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "five",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "Q: What month comes five months after August?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "six",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "Q: What month comes six months after May?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "six",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "Q: What month comes six months after August?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "five",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "Q: What month comes five months after December?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "seven",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "Q: What month comes seven months after August?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "six",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "Q: What month comes six months after April?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "one",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "Q: What month comes one months after September?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "seven",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "Q: What month comes seven months after June?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "two",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "Q: What month comes two months after September?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "two",
+        "result": "March",
+        "raw_output": " March",
+        "raw_input": "Q: What month comes two months after January?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "three",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "Q: What month comes three months after September?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "seven",
+        "result": "August",
+        "raw_output": " August",
+        "raw_input": "Q: What month comes seven months after January?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "four",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "Q: What month comes four months after September?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "four",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "Q: What month comes four months after June?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "five",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "Q: What month comes five months after September?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "one",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "Q: What month comes one months after May?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "six",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "Q: What month comes six months after September?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "five",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "Q: What month comes five months after April?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "seven",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "Q: What month comes seven months after September?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "three",
+        "result": "March",
+        "raw_output": " March",
+        "raw_input": "Q: What month comes three months after December?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "one",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "Q: What month comes one months after October?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "six",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "Q: What month comes six months after April?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "two",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "Q: What month comes two months after October?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "August",
+        "number": "four",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "Q: What month comes four months after August?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "three",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "Q: What month comes three months after October?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "four",
+        "result": "March",
+        "raw_output": " March",
+        "raw_input": "Q: What month comes four months after November?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "four",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "Q: What month comes four months after October?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "March",
+        "number": "three",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "Q: What month comes three months after March?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "five",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "Q: What month comes five months after October?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "March",
+        "number": "two",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "Q: What month comes two months after March?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "six",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "Q: What month comes six months after October?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "five",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "Q: What month comes five months after December?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "seven",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "Q: What month comes seven months after October?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "September",
+        "number": "three",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "Q: What month comes three months after September?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "one",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "Q: What month comes one months after November?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "five",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "Q: What month comes five months after December?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "two",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "Q: What month comes two months after November?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "July",
+        "number": "five",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "Q: What month comes five months after July?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "three",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "Q: What month comes three months after November?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "July",
+        "number": "three",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "Q: What month comes three months after July?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "four",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "Q: What month comes four months after November?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "two",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "Q: What month comes two months after April?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "five",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "Q: What month comes five months after November?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "September",
+        "number": "four",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "Q: What month comes four months after September?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "six",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "Q: What month comes six months after November?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "seven",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "Q: What month comes seven months after February?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "seven",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "Q: What month comes seven months after November?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "seven",
+        "result": "August",
+        "raw_output": " August",
+        "raw_input": "Q: What month comes seven months after January?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "one",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "Q: What month comes one months after December?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "two",
+        "result": "April",
+        "raw_output": " April",
+        "raw_input": "Q: What month comes two months after February?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "two",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "Q: What month comes two months after December?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "two",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "Q: What month comes two months after November?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "three",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "Q: What month comes three months after December?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "four",
+        "result": "March",
+        "raw_output": " March",
+        "raw_input": "Q: What month comes four months after November?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "four",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "Q: What month comes four months after December?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "October",
+        "number": "one",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "Q: What month comes one months after October?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "five",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "Q: What month comes five months after December?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "July",
+        "number": "four",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "Q: What month comes four months after July?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "six",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "Q: What month comes six months after December?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "October",
+        "number": "four",
+        "result": "February",
+        "raw_output": " February",
+        "raw_input": "Q: What month comes four months after October?\nA:"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "seven",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "Q: What month comes seven months after December?\nA:"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "September",
+        "number": "three",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "Q: What month comes three months after September?\nA:"
+      }
+    ]
+  }
+]

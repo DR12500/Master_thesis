@@ -1,0 +1,66 @@
+{
+ "geometric": {
+  "pairs": 21,
+  "start_and_target_right": 1.0,
+  "passes_wrong_name": 0.0,
+  "energy": {
+   "mean": 0.5162380337715149,
+   "se": 0.036707084625959396,
+   "geodesic_mean": 0.821289598941803,
+   "geodesic_se": 0.05082428455352783
+  },
+  "isometry": {
+   "pearson_r": 0.9880437162308334,
+   "n_pairs": 3801,
+   "n_centroids": 7,
+   "n_interior_per_pair": 4,
+   "n_vertices": 91,
+   "n_excluded_same_geodesic": 294
+  }
+ },
+ "linear": {
+  "pairs": 21,
+  "start_and_target_right": 1.0,
+  "passes_wrong_name": 0.0,
+  "energy": {
+   "mean": 1.1971735954284668,
+   "se": 0.1067032516002655,
+   "geodesic_mean": 3.5299670696258545,
+   "geodesic_se": 0.349946528673172
+  },
+  "isometry": {
+   "pearson_r": 0.9125762079468428,
+   "n_pairs": 3801,
+   "n_centroids": 7,
+   "n_interior_per_pair": 4,
+   "n_vertices": 91,
+   "n_excluded_same_geodesic": 294
+  }
+ },
+ "paired_ttest_geometric_vs_linear.json": {
+  "test": "paired_t",
+  "metric": "distance_from_behavior_manifold",
+  "reduction": "mean",
+  "mode_a": "geometric",
+  "mode_b": "linear",
+  "n": 50,
+  "mean_a": 0.5162380337715149,
+  "mean_b": 1.1971734762191772,
+  "mean_diff": -0.6809354424476624,
+  "t_statistic": -5.742107975474763,
+  "p_value": 5.828239809281467e-07
+ },
+ "paired_ttest_geometric_vs_linear_geodesic.json": {
+  "test": "paired_t",
+  "metric": "distance_from_behavior_manifold",
+  "reduction": "geodesic",
+  "mode_a": "geometric",
+  "mode_b": "linear",
+  "n": 50,
+  "mean_a": 0.8212897777557373,
+  "mean_b": 3.5299670696258545,
+  "mean_diff": -2.708677291870117,
+  "t_statistic": -7.760628420974488,
+  "p_value": 4.445267249430947e-10
+ }
+}
