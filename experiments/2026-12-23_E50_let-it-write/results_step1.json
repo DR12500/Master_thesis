@@ -1,0 +1,862 @@
+{
+ "weekdays w0": {
+  "has name": 1.0,
+  "right": 0.9183673469387755,
+  "on names": 0.7415833473205566,
+  "before the name": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.29819202423095703,
+   "order": 7
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.2913147807121277,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.2941640019416809,
+   "order": 7
+  },
+  "texts": {
+   "": 49
+  },
+  "ready to steer": true
+ },
+ "weekdays w2": {
+  "has name": 1.0,
+  "right": 0.7142857142857143,
+  "on names": 0.4439287483692169,
+  "before the name": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.5445436835289001,
+   "order": 7
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.6288774013519287,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.3648400902748108,
+   "order": 4
+  },
+  "texts": {
+   "": 40,
+   " It will be": 7,
+   " In seven days, it will be": 1,
+   " It will be the same day.\nQ: If today is": 1
+  },
+  "ready to steer": false
+ },
+ "weekdays A": {
+  "has name": 1.0,
+  "right": 0.7959183673469388,
+  "on names": 0.4155634641647339,
+  "before the name": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.650752604007721,
+   "order": 3
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.06692364811897278,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.5856615304946899,
+   "order": 3
+  },
+  "texts": {
+   "": 31,
+   " It is": 15,
+   " In seven days it will be": 1,
+   " It is the same day of the week as today.\nQ: If today is": 1,
+   " If today is": 1
+  },
+  "ready to steer": false
+ },
+ "weekdays B": {
+  "has name": 1.0,
+  "right": 0.9183673469387755,
+  "on names": 0.4692075252532959,
+  "before the name": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.065705806016922,
+   "order": 2
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.6692184209823608,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.1643037497997284,
+   "order": 4
+  },
+  "texts": {
+   "": 47,
+   " If today is": 2
+  },
+  "ready to steer": false
+ },
+ "weekdays C": {
+  "has name": 1.0,
+  "right": 0.9183673469387755,
+  "on names": 0.6238068342208862,
+  "before the name": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.9116353392601013,
+   "order": 4
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.7785298824310303,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.9114887714385986,
+   "order": 4
+  },
+  "texts": {
+   " It will be": 33,
+   "": 16
+  },
+  "ready to steer": false
+ },
+ "weekdays D": {
+  "has name": 1.0,
+  "right": 0.8367346938775511,
+  "on names": 0.580873429775238,
+  "before the name": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.7812371850013733,
+   "order": 4
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.6987904906272888,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.5565096139907837,
+   "order": 3
+  },
+  "texts": {
+   " It is": 35,
+   "": 14
+  },
+  "ready to steer": false
+ },
+ "weekdays E": {
+  "has name": 1.0,
+  "right": 0.8979591836734694,
+  "on names": 0.5067055225372314,
+  "before the name": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.8948565721511841,
+   "order": 7
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.8927420377731323,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.9279245734214783,
+   "order": 2
+  },
+  "texts": {
+   "": 49
+  },
+  "ready to steer": false
+ },
+ "weekdays F": {
+  "has name": 1.0,
+  "right": 0.5714285714285714,
+  "on names": 0.4358563721179962,
+  "before the name": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.7419796586036682,
+   "order": 4
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.4393783509731293,
+   "order": 3
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.8567752838134766,
+   "order": 2
+  },
+  "texts": {
+   "": 39,
+   "?\nA.": 4,
+   ": 1.": 3,
+   ":\nNext": 1,
+   " what day?\nIf today is": 1,
+   " it": 1
+  },
+  "ready to steer": false
+ },
+ "weekdays G": {
+  "has name": 1.0,
+  "right": 0.6326530612244898,
+  "on names": 0.5272690057754517,
+  "before the name": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.18321572244167328,
+   "order": 7
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.049966104328632355,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.060845185071229935,
+   "order": 4
+  },
+  "texts": {
+   "": 49
+  },
+  "ready to steer": false
+ },
+ "weekdays N1": {
+  "has name": 1.0,
+  "right": 0.6938775510204082,
+  "on names": 0.4277745485305786,
+  "before the name": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.3692757189273834,
+   "order": 4
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.39739102125167847,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.4576128125190735,
+   "order": 7
+  },
+  "texts": {
+   "": 46,
+   " The day after": 3
+  },
+  "ready to steer": false
+ },
+ "weekdays N2": {
+  "has name": 1.0,
+  "right": 0.7142857142857143,
+  "on names": 0.37563613057136536,
+  "before the name": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.3999728262424469,
+   "order": 7
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.744373083114624,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.2457314282655716,
+   "order": 4
+  },
+  "texts": {
+   "": 48,
+   " It will be": 1
+  },
+  "ready to steer": false
+ },
+ "weekdays N3": {
+  "has name": 1.0,
+  "right": 0.8775510204081632,
+  "on names": 0.8118652105331421,
+  "before the name": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.6684530973434448,
+   "order": 7
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.7648162841796875,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.5914733409881592,
+   "order": 7
+  },
+  "texts": {
+   " It will be": 49
+  },
+  "ready to steer": false
+ },
+ "weekdays N4": {
+  "has name": 1.0,
+  "right": 0.32653061224489793,
+  "on names": 0.44807422161102295,
+  "before the name": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.9581015110015869,
+   "order": 4
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.8935954570770264,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.8487196564674377,
+   "order": 2
+  },
+  "texts": {
+   "": 34,
+   " It is": 14,
+   " It's": 1
+  },
+  "ready to steer": false
+ },
+ "weekdays N5": {
+  "has name": 0.8979591836734694,
+  "right": 0.5510204081632653,
+  "on names": 0.6455493569374084,
+  "before the name": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.7812600135803223,
+   "order": 2
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.4204636514186859,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.37699052691459656,
+   "order": 2
+  },
+  "texts": {
+   " It closes on": 34,
+   "": 7,
+   "None": 5,
+   " It closes on a": 3
+  },
+  "ready to steer": false
+ },
+ "weekdays N6": {
+  "has name": 1.0,
+  "right": 0.8163265306122449,
+  "on names": 0.7116656303405762,
+  "before the name": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.8545465469360352,
+   "order": 2
+  },
+  "at the colon": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.5498937368392944,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.03074588254094124,
+   "order": 3
+  },
+  "texts": {
+   " He comes back on": 37,
+   "": 10,
+   " The answer is": 2
+  },
+  "ready to steer": false
+ },
+ "months w0": {
+  "has name": 1.0,
+  "right": 0.9880952380952381,
+  "on names": 0.6894429326057434,
+  "before the name": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.17520050704479218,
+   "order": 12
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.1758381426334381,
+   "order": 12
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.17753010988235474,
+   "order": 12
+  },
+  "texts": {
+   "": 84
+  },
+  "ready to steer": false
+ },
+ "months w2": {
+  "has name": 1.0,
+  "right": 0.9761904761904762,
+  "on names": 0.8161280751228333,
+  "before the name": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.5029602646827698,
+   "order": 9
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.36018720269203186,
+   "order": 1
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.5220858454704285,
+   "order": 7
+  },
+  "texts": {
+   " It will be": 69,
+   " In one month it will be": 6,
+   "": 6,
+   " If it is": 2,
+   " In seven months, it will be": 1
+  },
+  "ready to steer": false
+ },
+ "months A": {
+  "has name": 1.0,
+  "right": 0.9642857142857143,
+  "on names": 0.6094585061073303,
+  "before the name": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.0358564667403698,
+   "order": 1
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.04862214997410774,
+   "order": 2
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.025963006541132927,
+   "order": 1
+  },
+  "texts": {
+   " It is": 57,
+   "": 27
+  },
+  "ready to steer": false
+ },
+ "months B": {
+  "has name": 1.0,
+  "right": 0.8690476190476191,
+  "on names": 0.4015475809574127,
+  "before the name": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.21681872010231018,
+   "order": 4
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.1457008421421051,
+   "order": 2
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.021294979378581047,
+   "order": 4
+  },
+  "texts": {
+   "": 75,
+   " It is": 6,
+   " The answer is": 2,
+   " In seven months, it will be": 1
+  },
+  "ready to steer": false
+ },
+ "months C": {
+  "has name": 1.0,
+  "right": 1.0,
+  "on names": 0.8981788158416748,
+  "before the name": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.14442142844200134,
+   "order": 12
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.6083359718322754,
+   "order": 9
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.14442142844200134,
+   "order": 12
+  },
+  "texts": {
+   " It will be": 84
+  },
+  "ready to steer": true
+ },
+ "months D": {
+  "has name": 1.0,
+  "right": 0.9880952380952381,
+  "on names": 0.8588247895240784,
+  "before the name": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.020962651818990707,
+   "order": 1
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.3255287706851959,
+   "order": 2
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.015544150955975056,
+   "order": 1
+  },
+  "texts": {
+   " It is": 84
+  },
+  "ready to steer": false
+ },
+ "months E": {
+  "has name": 1.0,
+  "right": 0.9523809523809523,
+  "on names": 0.5596529245376587,
+  "before the name": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.3390204608440399,
+   "order": 4
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.03022218868136406,
+   "order": 2
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.46588754653930664,
+   "order": 3
+  },
+  "texts": {
+   "": 49,
+   " It is": 33,
+   " Seven months later is": 1,
+   " Six months later is": 1
+  },
+  "ready to steer": false
+ },
+ "months F": {
+  "has name": 0.27380952380952384,
+  "right": 0.25,
+  "on names": 0.287930965423584,
+  "before the name": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.3272830545902252,
+   "order": 5
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.9043826460838318,
+   "order": 12
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.1278543323278427,
+   "order": 5
+  },
+  "texts": {
+   "None": 61,
+   "": 14,
+   " it": 5,
+   " the end of": 4
+  },
+  "ready to steer": false
+ },
+ "months G": {
+  "has name": 0.9642857142857143,
+  "right": 0.9523809523809523,
+  "on names": 0.7054768204689026,
+  "before the name": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.14155162870883942,
+   "order": 12
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.14047373831272125,
+   "order": 12
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.16327998042106628,
+   "order": 12
+  },
+  "texts": {
+   "": 81,
+   "None": 3
+  },
+  "ready to steer": true
+ },
+ "months N1": {
+  "has name": 1.0,
+  "right": 1.0,
+  "on names": 0.7311357259750366,
+  "before the name": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.622932493686676,
+   "order": 0
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.21681609749794006,
+   "order": 1
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.622932493686676,
+   "order": 0
+  },
+  "texts": {
+   " The month will be": 46,
+   "": 21,
+   " The month in two months will be": 8,
+   " The month in four months will be": 5,
+   " The month in three months will be": 3,
+   " The month in five months will be": 1
+  },
+  "ready to steer": false
+ },
+ "months N2": {
+  "has name": 1.0,
+  "right": 0.9642857142857143,
+  "on names": 0.7455131411552429,
+  "before the name": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.7344364523887634,
+   "order": 4
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.3234831690788269,
+   "order": 2
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.731011152267456,
+   "order": 4
+  },
+  "texts": {
+   " It will be": 72,
+   "": 10,
+   " The answer is": 2
+  },
+  "ready to steer": false
+ },
+ "months N3": {
+  "has name": 1.0,
+  "right": 0.9642857142857143,
+  "on names": 0.904516875743866,
+  "before the name": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.18494488298892975,
+   "order": 12
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.03958292305469513,
+   "order": 7
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.1587805300951004,
+   "order": 12
+  },
+  "texts": {
+   " It will be": 84
+  },
+  "ready to steer": true
+ },
+ "months N4": {
+  "has name": 1.0,
+  "right": 0.6428571428571429,
+  "on names": 0.5154040455818176,
+  "before the name": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.7168038487434387,
+   "order": 7
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.12923280894756317,
+   "order": 4
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.3070829510688782,
+   "order": 2
+  },
+  "texts": {
+   " It is": 53,
+   "": 31
+  },
+  "ready to steer": false
+ },
+ "months N5": {
+  "has name": 1.0,
+  "right": 0.7261904761904762,
+  "on names": 0.7256163358688354,
+  "before the name": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.019567439332604408,
+   "order": 4
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.12549015879631042,
+   "order": 12
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.3322654962539673,
+   "order": 4
+  },
+  "texts": {
+   "": 30,
+   " It closes in": 29,
+   " The shop closes in": 25
+  },
+  "ready to steer": false
+ },
+ "months N6": {
+  "has name": 1.0,
+  "right": 0.5595238095238095,
+  "on names": 0.4587404131889343,
+  "before the name": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.6979416012763977,
+   "order": 3
+  },
+  "at the colon": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.8402836918830872,
+   "order": 6
+  },
+  "before the name, own answers": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.5401189923286438,
+   "order": 2
+  },
+  "texts": {
+   "": 78,
+   " He comes back in": 6
+  },
+  "ready to steer": false
+ }
+}

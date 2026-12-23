@@ -1,0 +1,173 @@
+{
+ "weekdays B": {
+  "closed curve": false,
+  "order": [
+   "Friday",
+   "Thursday",
+   "Saturday",
+   "Wednesday",
+   "Sunday",
+   "Tuesday",
+   "Monday"
+  ],
+  "neighbours right": "2/6",
+  "coordinate range": [
+   -8.511221885681152,
+   5.648787498474121
+  ],
+  "paths": {
+   "geometric": {
+    "right start and target": 1.0,
+    "passes a wrong name": 0.7142857142857143
+   },
+   "linear": {
+    "right start and target": 1.0,
+    "passes a wrong name": 0.0
+   }
+  },
+  "all trips": {
+   "n": 50,
+   "curve": 1.5380781233310699,
+   "line": 0.7009801402688026,
+   "p": 6.654204919290358e-07
+  },
+  "trips between two names": {
+   "n": 21,
+   "curve": 1.706002679609117,
+   "line": 0.4752019253515062,
+   "p": 0.00012663849981413338
+  }
+ },
+ "months G": {
+  "closed curve": true,
+  "order": [
+   "December",
+   "January",
+   "February",
+   "March",
+   "April",
+   "May",
+   "June",
+   "July",
+   "August",
+   "September",
+   "October",
+   "November"
+  ],
+  "neighbours right": "12/12",
+  "coordinate range": [
+   -5.58171272277832,
+   3.2707765102386475
+  ],
+  "paths": {
+   "geometric": {
+    "right start and target": 1.0,
+    "passes a wrong name": 0.0
+   },
+   "linear": {
+    "right start and target": 1.0,
+    "passes a wrong name": 0.0
+   }
+  },
+  "all trips": {
+   "n": 50,
+   "curve": 0.1620591813325882,
+   "line": 1.2198294344544411,
+   "p": 3.49868083279639e-18
+  },
+  "trips between two names": {
+   "n": 50,
+   "curve": 0.1620591813325882,
+   "line": 1.2198294344544411,
+   "p": 3.49868083279639e-18
+  }
+ },
+ "months B": {
+  "closed curve": true,
+  "order": [
+   "December",
+   "February",
+   "October",
+   "April",
+   "August",
+   "June",
+   "July",
+   "May",
+   "September",
+   "March",
+   "January",
+   "November"
+  ],
+  "neighbours right": "2/12",
+  "coordinate range": [
+   -4.65843391418457,
+   5.465137958526611
+  ],
+  "paths": {
+   "geometric": {
+    "right start and target": 1.0,
+    "passes a wrong name": 0.8
+   },
+   "linear": {
+    "right start and target": 1.0,
+    "passes a wrong name": 0.0
+   }
+  },
+  "all trips": {
+   "n": 50,
+   "curve": 2.5786478197574616,
+   "line": 0.6737921798229217,
+   "p": 5.1310831486492495e-14
+  },
+  "trips between two names": {
+   "n": 50,
+   "curve": 2.5786478197574616,
+   "line": 0.6737921798229217,
+   "p": 5.1310831486492495e-14
+  }
+ },
+ "months w0, k-means groups (E49)": {
+  "closed curve": true,
+  "order": [
+   "January",
+   "February",
+   "March",
+   "April",
+   "May",
+   "June",
+   "July",
+   "August",
+   "September",
+   "October",
+   "November",
+   "December"
+  ],
+  "neighbours right": "12/12",
+  "coordinate range": [
+   -5.470113754272461,
+   2.7510480880737305
+  ],
+  "paths": {
+   "geometric": {
+    "right start and target": 1.0,
+    "passes a wrong name": 0.0
+   },
+   "linear": {
+    "right start and target": 1.0,
+    "passes a wrong name": 0.02
+   }
+  },
+  "all trips": {
+   "n": 50,
+   "curve": 0.569347408413887,
+   "line": 1.3803356903791428,
+   "p": 3.026864600246655e-12
+  },
+  "trips between two names": {
+   "n": 50,
+   "curve": 0.569347408413887,
+   "line": 1.3803356903791428,
+   "p": 3.026864600246655e-12
+  }
+ }
+}

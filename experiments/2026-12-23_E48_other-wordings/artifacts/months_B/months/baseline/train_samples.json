@@ -1,0 +1,340 @@
+{
+  "samples": [
+    {
+      "raw_input": "Q: If it is January now, what month is one months later?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: If it is January now, what month is two months later?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: If it is January now, what month is three months later?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: If it is January now, what month is four months later?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: If it is January now, what month is five months later?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: If it is January now, what month is six months later?\nA:",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: If it is January now, what month is seven months later?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: If it is February now, what month is one months later?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: If it is February now, what month is two months later?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: If it is February now, what month is three months later?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: If it is February now, what month is four months later?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: If it is February now, what month is five months later?\nA:",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: If it is February now, what month is six months later?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: If it is February now, what month is seven months later?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: If it is March now, what month is one months later?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: If it is March now, what month is two months later?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: If it is March now, what month is three months later?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: If it is March now, what month is four months later?\nA:",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: If it is March now, what month is five months later?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: If it is March now, what month is six months later?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: If it is March now, what month is seven months later?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: If it is April now, what month is one months later?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: If it is April now, what month is two months later?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: If it is April now, what month is three months later?\nA:",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: If it is April now, what month is four months later?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: If it is April now, what month is five months later?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: If it is April now, what month is six months later?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: If it is April now, what month is seven months later?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: If it is May now, what month is one months later?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: If it is May now, what month is two months later?\nA:",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: If it is May now, what month is three months later?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: If it is May now, what month is four months later?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: If it is May now, what month is five months later?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: If it is May now, what month is six months later?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: If it is May now, what month is seven months later?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: If it is June now, what month is one months later?\nA:",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: If it is June now, what month is two months later?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: If it is June now, what month is three months later?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: If it is June now, what month is four months later?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: If it is June now, what month is five months later?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: If it is June now, what month is six months later?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: If it is June now, what month is seven months later?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: If it is July now, what month is one months later?\nA:",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: If it is July now, what month is two months later?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: If it is July now, what month is three months later?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: If it is July now, what month is four months later?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: If it is July now, what month is five months later?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: If it is July now, what month is six months later?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: If it is July now, what month is seven months later?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: If it is August now, what month is one months later?\nA:",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: If it is August now, what month is two months later?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: If it is August now, what month is three months later?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: If it is August now, what month is four months later?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: If it is August now, what month is five months later?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: If it is August now, what month is six months later?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: If it is August now, what month is seven months later?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: If it is September now, what month is one months later?\nA:",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: If it is September now, what month is two months later?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: If it is September now, what month is three months later?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: If it is September now, what month is four months later?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: If it is September now, what month is five months later?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: If it is September now, what month is six months later?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: If it is September now, what month is seven months later?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: If it is October now, what month is one months later?\nA:",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: If it is October now, what month is two months later?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: If it is October now, what month is three months later?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: If it is October now, what month is four months later?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: If it is October now, what month is five months later?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: If it is October now, what month is six months later?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: If it is October now, what month is seven months later?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: If it is November now, what month is one months later?\nA:",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: If it is November now, what month is two months later?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: If it is November now, what month is three months later?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: If it is November now, what month is four months later?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: If it is November now, what month is five months later?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: If it is November now, what month is six months later?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: If it is November now, what month is seven months later?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: If it is December now, what month is one months later?\nA:",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: If it is December now, what month is two months later?\nA:",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: If it is December now, what month is three months later?\nA:",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: If it is December now, what month is four months later?\nA:",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: If it is December now, what month is five months later?\nA:",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: If it is December now, what month is six months later?\nA:",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: If it is December now, what month is seven months later?\nA:",
+      "raw_output": " July"
+    }
+  ]
+}

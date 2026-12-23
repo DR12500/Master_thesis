@@ -1,0 +1,340 @@
+{
+  "samples": [
+    {
+      "raw_input": "If it is January now, in one months it will be",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "If it is January now, in two months it will be",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "If it is January now, in three months it will be",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "If it is January now, in four months it will be",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "If it is January now, in five months it will be",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "If it is January now, in six months it will be",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "If it is January now, in seven months it will be",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "If it is February now, in one months it will be",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "If it is February now, in two months it will be",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "If it is February now, in three months it will be",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "If it is February now, in four months it will be",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "If it is February now, in five months it will be",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "If it is February now, in six months it will be",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "If it is February now, in seven months it will be",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "If it is March now, in one months it will be",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "If it is March now, in two months it will be",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "If it is March now, in three months it will be",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "If it is March now, in four months it will be",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "If it is March now, in five months it will be",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "If it is March now, in six months it will be",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "If it is March now, in seven months it will be",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "If it is April now, in one months it will be",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "If it is April now, in two months it will be",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "If it is April now, in three months it will be",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "If it is April now, in four months it will be",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "If it is April now, in five months it will be",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "If it is April now, in six months it will be",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "If it is April now, in seven months it will be",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "If it is May now, in one months it will be",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "If it is May now, in two months it will be",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "If it is May now, in three months it will be",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "If it is May now, in four months it will be",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "If it is May now, in five months it will be",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "If it is May now, in six months it will be",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "If it is May now, in seven months it will be",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "If it is June now, in one months it will be",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "If it is June now, in two months it will be",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "If it is June now, in three months it will be",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "If it is June now, in four months it will be",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "If it is June now, in five months it will be",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "If it is June now, in six months it will be",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "If it is June now, in seven months it will be",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "If it is July now, in one months it will be",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "If it is July now, in two months it will be",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "If it is July now, in three months it will be",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "If it is July now, in four months it will be",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "If it is July now, in five months it will be",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "If it is July now, in six months it will be",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "If it is July now, in seven months it will be",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "If it is August now, in one months it will be",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "If it is August now, in two months it will be",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "If it is August now, in three months it will be",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "If it is August now, in four months it will be",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "If it is August now, in five months it will be",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "If it is August now, in six months it will be",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "If it is August now, in seven months it will be",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "If it is September now, in one months it will be",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "If it is September now, in two months it will be",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "If it is September now, in three months it will be",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "If it is September now, in four months it will be",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "If it is September now, in five months it will be",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "If it is September now, in six months it will be",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "If it is September now, in seven months it will be",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "If it is October now, in one months it will be",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "If it is October now, in two months it will be",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "If it is October now, in three months it will be",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "If it is October now, in four months it will be",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "If it is October now, in five months it will be",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "If it is October now, in six months it will be",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "If it is October now, in seven months it will be",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "If it is November now, in one months it will be",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "If it is November now, in two months it will be",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "If it is November now, in three months it will be",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "If it is November now, in four months it will be",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "If it is November now, in five months it will be",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "If it is November now, in six months it will be",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "If it is November now, in seven months it will be",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "If it is December now, in one months it will be",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "If it is December now, in two months it will be",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "If it is December now, in three months it will be",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "If it is December now, in four months it will be",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "If it is December now, in five months it will be",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "If it is December now, in six months it will be",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "If it is December now, in seven months it will be",
+      "raw_output": " July"
+    }
+  ]
+}

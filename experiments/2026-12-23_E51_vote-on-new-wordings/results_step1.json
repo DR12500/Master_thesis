@@ -1,0 +1,175 @@
+{
+ "weekdays N1": {
+  "example": "Q: If today is Monday, what will the day be in two days?\nA:",
+  "n": 49,
+  "first is a name": 0.8979591836734694,
+  "first is right": 0.6326530612244898,
+  "on names": 0.4184100907676074,
+  "right among names": 0.673469387755102,
+  "a name within 12 words": 1.0,
+  "first name in the text is right": 0.6530612244897959,
+  "other first words": {
+   " The": 4,
+   " If": 1
+  },
+  "example answer": " Wednesday. Monday is the first day of the week, Tuesday"
+ },
+ "weekdays N2": {
+  "example": "Q: Suppose today is Monday. Which day will it be two days from now?\nA:",
+  "n": 49,
+  "first is a name": 0.9591836734693877,
+  "first is right": 0.6938775510204082,
+  "on names": 0.3680024892091751,
+  "right among names": 0.6938775510204082,
+  "a name within 12 words": 1.0,
+  "first name in the text is right": 0.7346938775510204,
+  "other first words": {
+   " It": 2
+  },
+  "example answer": " Wednesday.\nQ: Suppose today is Monday. Which day will"
+ },
+ "weekdays N3": {
+  "example": "Q: It is Monday today. What day will it be after two days?\nA:",
+  "n": 49,
+  "first is a name": 0.0,
+  "first is right": 0.0,
+  "on names": 0.1840258415560333,
+  "right among names": 0.40816326530612246,
+  "a name within 12 words": 1.0,
+  "first name in the text is right": 0.8775510204081632,
+  "other first words": {
+   " It": 49
+  },
+  "example answer": " It will be Wednesday.\nQ: It is Monday today."
+ },
+ "weekdays N4": {
+  "example": "Q: two days from Monday, what day is it?\nA:",
+  "n": 49,
+  "first is a name": 0.6938775510204082,
+  "first is right": 0.20408163265306123,
+  "on names": 0.3390803245865569,
+  "right among names": 0.22448979591836735,
+  "a name within 12 words": 1.0,
+  "first name in the text is right": 0.32653061224489793,
+  "other first words": {
+   " It": 15
+  },
+  "example answer": " Tuesday. Monday is the first day of the week, and"
+ },
+ "weekdays N5": {
+  "example": "Q: A shop opens on Monday and closes two days later. On which day does it close?\nA:",
+  "n": 49,
+  "first is a name": 0.12244897959183673,
+  "first is right": 0.02040816326530612,
+  "on names": 0.3305216921227319,
+  "right among names": 0.1836734693877551,
+  "a name within 12 words": 0.8979591836734694,
+  "first name in the text is right": 0.5306122448979592,
+  "other first words": {
+   " It": 39,
+   " The": 4
+  },
+  "example answer": " Tuesday.\nQ: A man is walking down the street when"
+ },
+ "weekdays N6": {
+  "example": "Q: Tom leaves on Monday and comes back two days later. On which day does he come back?\nA:",
+  "n": 49,
+  "first is a name": 0.30612244897959184,
+  "first is right": 0.061224489795918366,
+  "on names": 0.3053460400931689,
+  "right among names": 0.2857142857142857,
+  "a name within 12 words": 1.0,
+  "first name in the text is right": 0.7346938775510204,
+  "other first words": {
+   " He": 33,
+   " The": 1
+  },
+  "example answer": " He comes back on Wednesday.\nQ: Tom leaves on Monday"
+ },
+ "months N1": {
+  "example": "Q: If it is January now, what will the month be in two months?\nA:",
+  "n": 84,
+  "first is a name": 0.25,
+  "first is right": 0.25,
+  "on names": 0.2655082384035701,
+  "right among names": 0.8214285714285714,
+  "a name within 12 words": 1.0,
+  "first name in the text is right": 1.0,
+  "other first words": {
+   " The": 63
+  },
+  "example answer": " The month in two months will be March.\nQ: If"
+ },
+ "months N2": {
+  "example": "Q: Suppose it is January now. Which month will it be two months from now?\nA:",
+  "n": 84,
+  "first is a name": 0.11904761904761904,
+  "first is right": 0.11904761904761904,
+  "on names": 0.2631278288151537,
+  "right among names": 0.7023809523809523,
+  "a name within 12 words": 1.0,
+  "first name in the text is right": 0.9642857142857143,
+  "other first words": {
+   " It": 72,
+   " The": 2
+  },
+  "example answer": " It will be March.\nQ: Suppose it is January now"
+ },
+ "months N3": {
+  "example": "Q: It is January now. What month will it be after two months?\nA:",
+  "n": 84,
+  "first is a name": 0.0,
+  "first is right": 0.0,
+  "on names": 0.1657303807636102,
+  "right among names": 0.23809523809523808,
+  "a name within 12 words": 1.0,
+  "first name in the text is right": 0.9642857142857143,
+  "other first words": {
+   " It": 84
+  },
+  "example answer": " It will be March.\nQ: What is the name of"
+ },
+ "months N4": {
+  "example": "Q: two months from January, what month is it?\nA:",
+  "n": 84,
+  "first is a name": 0.36904761904761907,
+  "first is right": 0.2261904761904762,
+  "on names": 0.3007418094646363,
+  "right among names": 0.38095238095238093,
+  "a name within 12 words": 1.0,
+  "first name in the text is right": 0.6428571428571429,
+  "other first words": {
+   " It": 53
+  },
+  "example answer": " February\nQ: two months from March, what month is"
+ },
+ "months N5": {
+  "example": "Q: A shop opens in January and closes two months later. In which month does it close?\nA:",
+  "n": 84,
+  "first is a name": 0.38095238095238093,
+  "first is right": 0.17857142857142858,
+  "on names": 0.4476580101819265,
+  "right among names": 0.34523809523809523,
+  "a name within 12 words": 1.0,
+  "first name in the text is right": 0.7261904761904762,
+  "other first words": {
+   " It": 31,
+   " The": 21
+  },
+  "example answer": " It closes in March.\nQ: A shop opens in January"
+ },
+ "months N6": {
+  "example": "Q: Tom leaves in January and comes back two months later. In which month does he come back?\nA:",
+  "n": 84,
+  "first is a name": 0.9285714285714286,
+  "first is right": 0.4880952380952381,
+  "on names": 0.42408483156136106,
+  "right among names": 0.5119047619047619,
+  "a name within 12 words": 1.0,
+  "first name in the text is right": 0.5595238095238095,
+  "other first words": {
+   " He": 6
+  },
+  "example answer": " February\nExplanation: To figure out the answer, you need"
+ }
+}

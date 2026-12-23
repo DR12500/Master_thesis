@@ -1,0 +1,662 @@
+{
+ "weekdays w2": {
+  "text": "",
+  "kept, of": [
+   40,
+   49
+  ],
+  "numbers left out": [
+   0,
+   0,
+   0,
+   1,
+   5,
+   0,
+   3
+  ],
+  "all": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.5445436835289001,
+   "order": 7
+  },
+  "same text only": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.8421455025672913,
+   "order": 7
+  },
+  "random questions left out: circle and order right": 0.205,
+  "random: median order": 4.0
+ },
+ "weekdays A": {
+  "text": "",
+  "kept, of": [
+   31,
+   49
+  ],
+  "numbers left out": [
+   0,
+   0,
+   0,
+   4,
+   7,
+   5,
+   2
+  ],
+  "all": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.650752604007721,
+   "order": 3
+  },
+  "same text only": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.8104603290557861,
+   "order": 4
+  },
+  "random questions left out: circle and order right": 0.02,
+  "random: median order": 3.0
+ },
+ "weekdays B": {
+  "text": "",
+  "kept, of": [
+   47,
+   49
+  ],
+  "numbers left out": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0
+  ],
+  "all": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.065705806016922,
+   "order": 2
+  },
+  "same text only": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.73835289478302,
+   "order": 7
+  },
+  "random questions left out: circle and order right": 0.02,
+  "random: median order": 2.0
+ },
+ "weekdays C": {
+  "text": " It will be",
+  "kept, of": [
+   33,
+   49
+  ],
+  "numbers left out": [
+   7,
+   6,
+   2,
+   0,
+   0,
+   1,
+   0
+  ],
+  "all": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.9116353392601013,
+   "order": 4
+  },
+  "same text only": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.17334362864494324,
+   "order": 7
+  },
+  "random questions left out: circle and order right": 0.04,
+  "random: median order": 3.0
+ },
+ "weekdays D": {
+  "text": " It is",
+  "kept, of": [
+   35,
+   49
+  ],
+  "numbers left out": [
+   7,
+   6,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "all": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.7812371850013733,
+   "order": 4
+  },
+  "same text only": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.14536750316619873,
+   "order": 7
+  },
+  "random questions left out: circle and order right": 0.025,
+  "random: median order": 2.0
+ },
+ "weekdays F": {
+  "text": "",
+  "kept, of": [
+   39,
+   49
+  ],
+  "numbers left out": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   3,
+   5
+  ],
+  "all": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.7419796586036682,
+   "order": 4
+  },
+  "same text only": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.6549593806266785,
+   "order": 7
+  },
+  "random questions left out: circle and order right": 0.0,
+  "random: median order": 2.0
+ },
+ "weekdays N1": {
+  "text": "",
+  "kept, of": [
+   46,
+   49
+  ],
+  "numbers left out": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "all": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.3692757189273834,
+   "order": 4
+  },
+  "same text only": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.6972036361694336,
+   "order": 4
+  },
+  "random questions left out: circle and order right": 0.385,
+  "random: median order": 4.0
+ },
+ "weekdays N2": {
+  "text": "",
+  "kept, of": [
+   48,
+   49
+  ],
+  "numbers left out": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "all": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.3999728262424469,
+   "order": 7
+  },
+  "same text only": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.8210023641586304,
+   "order": 4
+  },
+  "random questions left out: circle and order right": 0.71,
+  "random: median order": 7.0
+ },
+ "weekdays N4": {
+  "text": "",
+  "kept, of": [
+   34,
+   49
+  ],
+  "numbers left out": [
+   0,
+   0,
+   4,
+   3,
+   5,
+   3,
+   0
+  ],
+  "all": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.9581015110015869,
+   "order": 4
+  },
+  "same text only": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.8024357557296753,
+   "order": 4
+  },
+  "random questions left out: circle and order right": 0.005,
+  "random: median order": 2.0
+ },
+ "weekdays N5": {
+  "text": " It closes on",
+  "kept, of": [
+   34,
+   49
+  ],
+  "numbers left out": [
+   0,
+   1,
+   3,
+   2,
+   1,
+   4,
+   4
+  ],
+  "all": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.7812600135803223,
+   "order": 2
+  },
+  "same text only": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.16812554001808167,
+   "order": 7
+  },
+  "random questions left out: circle and order right": 0.0,
+  "random: median order": 2.0
+ },
+ "weekdays N6": {
+  "text": " He comes back on",
+  "kept, of": [
+   37,
+   49
+  ],
+  "numbers left out": [
+   2,
+   0,
+   0,
+   1,
+   0,
+   5,
+   4
+  ],
+  "all": {
+   "names": 7,
+   "circle": false,
+   "difference": 0.8545465469360352,
+   "order": 2
+  },
+  "same text only": {
+   "names": 7,
+   "circle": true,
+   "difference": 0.17433543503284454,
+   "order": 7
+  },
+  "random questions left out: circle and order right": 0.01,
+  "random: median order": 2.0
+ },
+ "months w2": {
+  "text": " It will be",
+  "kept, of": [
+   69,
+   84
+  ],
+  "numbers left out": [
+   12,
+   0,
+   2,
+   0,
+   0,
+   0,
+   1
+  ],
+  "all": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.5029602646827698,
+   "order": 9
+  },
+  "same text only": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.12673230469226837,
+   "order": 9
+  },
+  "random questions left out: circle and order right": 0.09,
+  "random: median order": 7.0
+ },
+ "months A": {
+  "text": " It is",
+  "kept, of": [
+   57,
+   84
+  ],
+  "numbers left out": [
+   10,
+   4,
+   6,
+   1,
+   0,
+   3,
+   3
+  ],
+  "all": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.0358564667403698,
+   "order": 1
+  },
+  "same text only": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.039048682898283005,
+   "order": 2
+  },
+  "random questions left out: circle and order right": 0.0,
+  "random: median order": 1.0
+ },
+ "months B": {
+  "text": "",
+  "kept, of": [
+   75,
+   84
+  ],
+  "numbers left out": [
+   0,
+   1,
+   1,
+   1,
+   4,
+   1,
+   1
+  ],
+  "all": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.21681872010231018,
+   "order": 4
+  },
+  "same text only": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.10603531450033188,
+   "order": 2
+  },
+  "random questions left out: circle and order right": 0.0,
+  "random: median order": 4.0
+ },
+ "months E": {
+  "text": "",
+  "kept, of": [
+   49,
+   84
+  ],
+  "numbers left out": [
+   0,
+   2,
+   5,
+   4,
+   9,
+   8,
+   7
+  ],
+  "all": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.3390204608440399,
+   "order": 4
+  },
+  "same text only": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.19073939323425293,
+   "order": 2
+  },
+  "random questions left out: circle and order right": 0.0,
+  "random: median order": 4.0
+ },
+ "months F": {
+  "text": "None",
+  "kept, of": [
+   61,
+   84
+  ],
+  "numbers left out": [
+   8,
+   1,
+   2,
+   0,
+   1,
+   10,
+   1
+  ],
+  "all": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.3272830545902252,
+   "order": 5
+  },
+  "same text only": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.5941851735115051,
+   "order": 12
+  },
+  "random questions left out: circle and order right": 0.0,
+  "random: median order": 3.0
+ },
+ "months G": {
+  "text": "",
+  "kept, of": [
+   81,
+   84
+  ],
+  "numbers left out": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "all": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.14155162870883942,
+   "order": 12
+  },
+  "same text only": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.13986636698246002,
+   "order": 12
+  },
+  "random questions left out: circle and order right": 1.0,
+  "random: median order": 12.0
+ },
+ "months N1": {
+  "text": " The month will be",
+  "kept, of": [
+   46,
+   84
+  ],
+  "numbers left out": [
+   9,
+   8,
+   6,
+   5,
+   1,
+   7,
+   2
+  ],
+  "all": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.622932493686676,
+   "order": 0
+  },
+  "same text only": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.20691555738449097,
+   "order": 0
+  },
+  "random questions left out: circle and order right": 0.0,
+  "random: median order": 1.0
+ },
+ "months N2": {
+  "text": " It will be",
+  "kept, of": [
+   72,
+   84
+  ],
+  "numbers left out": [
+   9,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "all": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.7344364523887634,
+   "order": 4
+  },
+  "same text only": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.10516774654388428,
+   "order": 2
+  },
+  "random questions left out: circle and order right": 0.0,
+  "random: median order": 3.0
+ },
+ "months N4": {
+  "text": " It is",
+  "kept, of": [
+   53,
+   84
+  ],
+  "numbers left out": [
+   11,
+   4,
+   2,
+   0,
+   5,
+   5,
+   4
+  ],
+  "all": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.7168038487434387,
+   "order": 7
+  },
+  "same text only": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.3545295000076294,
+   "order": 1
+  },
+  "random questions left out: circle and order right": 0.0,
+  "random: median order": 3.0
+ },
+ "months N5": {
+  "text": "",
+  "kept, of": [
+   30,
+   84
+  ],
+  "numbers left out": [
+   8,
+   8,
+   5,
+   6,
+   8,
+   8,
+   11
+  ],
+  "all": {
+   "names": 12,
+   "circle": true,
+   "difference": 0.019567439332604408,
+   "order": 4
+  },
+  "same text only": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.59475177526474,
+   "order": 2
+  },
+  "random questions left out: circle and order right": 0.0,
+  "random: median order": 3.0
+ },
+ "months N6": {
+  "text": "",
+  "kept, of": [
+   78,
+   84
+  ],
+  "numbers left out": [
+   0,
+   4,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "all": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.6979416012763977,
+   "order": 3
+  },
+  "same text only": {
+   "names": 12,
+   "circle": false,
+   "difference": 0.5184796452522278,
+   "order": 3
+  },
+  "random questions left out: circle and order right": 0.0,
+  "random: median order": 2.0
+ }
+}

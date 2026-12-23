@@ -1,0 +1,782 @@
+{
+ "weekdays": {
+  "w0": {
+   "n": 49,
+   "model right": 0.9183673469387755,
+   "PCA first": {
+    "7": {
+     "pure": 0.6530612244897959,
+     "pure, random groups": 0.3342857142857143,
+     "ARI answer": 0.4207650273224044,
+     "ARI answer x passed": 0.5611240742619458,
+     "ARI start": -0.0018214936247723133,
+     "ARI number": -0.01639344262295082,
+     "ARI wording": 0.0,
+     "right group": 0.6122448979591837,
+     "right group, wording 0": 0.6122448979591837,
+     "different names": 6,
+     "order": null
+    },
+    "10": {
+     "pure": 0.6938775510204082,
+     "pure, random groups": 0.37826530612244896,
+     "ARI answer": 0.36633663366336633,
+     "ARI answer x passed": 0.5149924545633489,
+     "ARI start": 0.014301430143014302,
+     "ARI number": 0.005500550055005501,
+     "ARI wording": 0.0
+    },
+    "14": {
+     "pure": 0.8367346938775511,
+     "pure, random groups": 0.4314285714285714,
+     "ARI answer": 0.4209245742092457,
+     "ARI answer x passed": 0.5985434683659536,
+     "ARI start": -0.0170316301703163,
+     "ARI number": -0.0267639902676399,
+     "ARI wording": 0.0
+    },
+    "21": {
+     "pure": 0.9591836734693877,
+     "pure, random groups": 0.5203061224489796,
+     "ARI answer": 0.34472934472934474,
+     "ARI answer x passed": 0.5207890156642816,
+     "ARI start": -0.042735042735042736,
+     "ARI number": -0.03133903133903134,
+     "ARI wording": 0.0
+    },
+    "28": {
+     "pure": 1.0,
+     "pure, random groups": 0.6316326530612245,
+     "ARI answer": 0.2545454545454545,
+     "ARI answer x passed": 0.3979460847240051,
+     "ARI start": -0.03636363636363636,
+     "ARI number": -0.03636363636363636,
+     "ARI wording": 0.0
+    }
+   },
+   "k-means first": {
+    "7": {
+     "pure": 0.6326530612244898,
+     "pure, random groups": 0.3307142857142857,
+     "ARI answer": 0.429097605893186,
+     "ARI answer x passed": 0.5720020586721565,
+     "ARI start": -0.01289134438305709,
+     "ARI number": -0.027624309392265192,
+     "ARI wording": 0.0,
+     "right group": 0.5714285714285714,
+     "right group, wording 0": 0.5714285714285714,
+     "different names": 5,
+     "order": null
+    },
+    "10": {
+     "pure": 0.7551020408163265,
+     "pure, random groups": 0.37816326530612243,
+     "ARI answer": 0.45376344086021503,
+     "ARI answer x passed": 0.6210446054136485,
+     "ARI start": -0.01935483870967742,
+     "ARI number": -0.03655913978494624,
+     "ARI wording": 0.0
+    },
+    "14": {
+     "pure": 0.9183673469387755,
+     "pure, random groups": 0.43510204081632653,
+     "ARI answer": 0.5137844611528822,
+     "ARI answer x passed": 0.7269700332963374,
+     "ARI start": -0.047619047619047616,
+     "ARI number": -0.047619047619047616,
+     "ARI wording": 0.0
+    },
+    "21": {
+     "pure": 0.9387755102040817,
+     "pure, random groups": 0.528265306122449,
+     "ARI answer": 0.3388888888888889,
+     "ARI answer x passed": 0.5085438335809807,
+     "ARI start": -0.027777777777777776,
+     "ARI number": -0.027777777777777776,
+     "ARI wording": 0.0
+    },
+    "28": {
+     "pure": 1.0,
+     "pure, random groups": 0.6353061224489795,
+     "ARI answer": 0.2545454545454545,
+     "ARI answer x passed": 0.3979460847240051,
+     "ARI start": -0.03636363636363636,
+     "ARI number": -0.03636363636363636,
+     "ARI wording": 0.0
+    }
+   }
+  },
+  "w0+w1": {
+   "n": 98,
+   "model right": 0.9081632653061225,
+   "PCA first": {
+    "7": {
+     "pure": 0.6326530612244898,
+     "pure, random groups": 0.2735714285714285,
+     "ARI answer": 0.44429420346582216,
+     "ARI answer x passed": 0.5808765174451075,
+     "ARI start": 0.07152261324413764,
+     "ARI number": 0.03700672526064833,
+     "ARI wording": -0.0176529448520255,
+     "right group": 0.5918367346938775,
+     "right group, wording 0": 0.5918367346938775,
+     "different names": 5,
+     "order": null
+    },
+    "10": {
+     "pure": 0.6836734693877551,
+     "pure, random groups": 0.30887755102040815,
+     "ARI answer": 0.42884884988836386,
+     "ARI answer x passed": 0.5789036890247761,
+     "ARI start": 0.0903889090814684,
+     "ARI number": 0.07024248403343891,
+     "ARI wording": -0.018239076236714342
+    },
+    "14": {
+     "pure": 0.7448979591836735,
+     "pure, random groups": 0.34540816326530616,
+     "ARI answer": 0.34611262834030493,
+     "ARI answer x passed": 0.48709036846697734,
+     "ARI start": 0.1046772911121098,
+     "ARI number": 0.10914831587559488,
+     "ARI wording": -0.018836215951263918
+    },
+    "21": {
+     "pure": 0.9489795918367347,
+     "pure, random groups": 0.3995408163265306,
+     "ARI answer": 0.3947931854303766,
+     "ARI answer x passed": 0.5671633451767496,
+     "ARI start": 0.07881152224455215,
+     "ARI number": 0.07881152224455215,
+     "ARI wording": -0.019505487286836643
+    },
+    "28": {
+     "pure": 1.0,
+     "pure, random groups": 0.44566326530612244,
+     "ARI answer": 0.345898739774486,
+     "ARI answer x passed": 0.507560107248033,
+     "ARI start": 0.07782445279681627,
+     "ARI number": 0.07782445279681627,
+     "ARI wording": -0.02016706600728012
+    }
+   },
+   "k-means first": {
+    "7": {
+     "pure": 0.6326530612244898,
+     "pure, random groups": 0.2764795918367347,
+     "ARI answer": 0.46500373625591573,
+     "ARI answer x passed": 0.6048264307339585,
+     "ARI start": 0.05081308045404405,
+     "ARI number": 0.03700672526064833,
+     "ARI wording": -0.0176529448520255,
+     "right group": 0.5714285714285714,
+     "right group, wording 0": 0.5714285714285714,
+     "different names": 5,
+     "order": null
+    },
+    "10": {
+     "pure": 0.7551020408163265,
+     "pure, random groups": 0.30862244897959185,
+     "ARI answer": 0.48689974378047773,
+     "ARI answer x passed": 0.64891921005386,
+     "ARI start": 0.061988594098685845,
+     "ARI number": 0.04595421109182577,
+     "ARI wording": -0.0186321549005629
+    },
+    "14": {
+     "pure": 0.8571428571428571,
+     "pure, random groups": 0.34780612244897957,
+     "ARI answer": 0.4850847935359609,
+     "ARI answer x passed": 0.6670681038116457,
+     "ARI start": 0.06586179358293795,
+     "ARI number": 0.07497533706017757,
+     "ARI wording": -0.019363338337571617
+    },
+    "21": {
+     "pure": 0.9489795918367347,
+     "pure, random groups": 0.39785714285714285,
+     "ARI answer": 0.41227507688281095,
+     "ARI answer x passed": 0.5901922508731215,
+     "ARI start": 0.06700255185500228,
+     "ARI number": 0.07715762612052607,
+     "ARI wording": -0.01948762864024524
+    },
+    "28": {
+     "pure": 1.0,
+     "pure, random groups": 0.4415816326530612,
+     "ARI answer": 0.345898739774486,
+     "ARI answer x passed": 0.507560107248033,
+     "ARI start": 0.07782445279681627,
+     "ARI number": 0.07782445279681627,
+     "ARI wording": -0.02016706600728012
+    }
+   }
+  },
+  "four good wordings": {
+   "n": 196,
+   "model right": 0.9183673469387755,
+   "PCA first": {
+    "7": {
+     "pure": 0.6326530612244898,
+     "pure, random groups": 0.23635204081632655,
+     "ARI answer": 0.4810713365954159,
+     "ARI answer x passed": 0.6192039450510743,
+     "ARI start": 0.07932011331444759,
+     "ARI number": 0.06592840587174865,
+     "ARI wording": -0.020044156681799014,
+     "right group": 0.5714285714285714,
+     "right group, wording 0": 0.5714285714285714,
+     "different names": 5,
+     "order": null
+    },
+    "10": {
+     "pure": 0.7755102040816326,
+     "pure, random groups": 0.25630102040816327,
+     "ARI answer": 0.5407401028191006,
+     "ARI answer x passed": 0.7087424734545619,
+     "ARI start": 0.0812368246646023,
+     "ARI number": 0.08902501581976328,
+     "ARI wording": -0.021974718068071695
+    },
+    "14": {
+     "pure": 0.8775510204081632,
+     "pure, random groups": 0.28494897959183674,
+     "ARI answer": 0.501076630778974,
+     "ARI answer x passed": 0.6795554367337585,
+     "ARI start": 0.09710787418197171,
+     "ARI number": 0.1014988389275913,
+     "ARI wording": -0.023939652718474237
+    },
+    "21": {
+     "pure": 1.0,
+     "pure, random groups": 0.31910714285714287,
+     "ARI answer": 0.4849607520781717,
+     "ARI answer x passed": 0.6757837829961166,
+     "ARI start": 0.0972514877162109,
+     "ARI number": 0.0972514877162109,
+     "ARI wording": -0.02670706890661438
+    },
+    "28": {
+     "pure": 0.9948979591836735,
+     "pure, random groups": 0.3469387755102041,
+     "ARI answer": 0.36086969359934645,
+     "ARI answer x passed": 0.5192786447264558,
+     "ARI start": 0.12799338576167088,
+     "ARI number": 0.12799338576167088,
+     "ARI wording": -0.027551942186088526
+    }
+   },
+   "k-means first": {
+    "7": {
+     "pure": 0.6326530612244898,
+     "pure, random groups": 0.23553571428571426,
+     "ARI answer": 0.4810713365954159,
+     "ARI answer x passed": 0.6192039450510743,
+     "ARI start": 0.07932011331444759,
+     "ARI number": 0.06592840587174865,
+     "ARI wording": -0.020044156681799014,
+     "right group": 0.5714285714285714,
+     "right group, wording 0": 0.5714285714285714,
+     "different names": 5,
+     "order": null
+    },
+    "10": {
+     "pure": 0.7908163265306123,
+     "pure, random groups": 0.2581377551020408,
+     "ARI answer": 0.5577997194059877,
+     "ARI answer x passed": 0.7309892829589116,
+     "ARI start": 0.08979008391349233,
+     "ARI number": 0.08979008391349233,
+     "ARI wording": -0.02286124352862781
+    },
+    "14": {
+     "pure": 0.8724489795918368,
+     "pure, random groups": 0.28255102040816327,
+     "ARI answer": 0.5424255604869871,
+     "ARI answer x passed": 0.7319599575685722,
+     "ARI start": 0.09885009902746164,
+     "ARI number": 0.10324193527953615,
+     "ARI wording": -0.024961069499839155
+    },
+    "21": {
+     "pure": 0.9693877551020408,
+     "pure, random groups": 0.31910714285714287,
+     "ARI answer": 0.45731296076652944,
+     "ARI answer x passed": 0.6400281609574725,
+     "ARI start": 0.09693248680201866,
+     "ARI number": 0.11628177399474407,
+     "ARI wording": -0.0264023455522317
+    },
+    "28": {
+     "pure": 0.9693877551020408,
+     "pure, random groups": 0.35048469387755105,
+     "ARI answer": 0.3476638450812106,
+     "ARI answer x passed": 0.5009903638552222,
+     "ARI start": 0.12553763968811987,
+     "ARI number": 0.138303513561286,
+     "ARI wording": -0.027707148127145566
+    }
+   }
+  },
+  "four, mixed (not subtracted)": {
+   "n": 196,
+   "model right": 0.9183673469387755,
+   "PCA first": {
+    "7": {
+     "pure": 0.5816326530612245,
+     "pure, random groups": 0.23367346938775507,
+     "ARI answer": 0.38950120366876906,
+     "ARI answer x passed": 0.5045527633828338,
+     "ARI start": 0.0778494896511197,
+     "ARI number": 0.0778494896511197,
+     "ARI wording": 0.0428142447677522,
+     "right group": 0.5714285714285714,
+     "right group, wording 0": 0.5714285714285714,
+     "different names": 5,
+     "order": null
+    },
+    "10": {
+     "pure": 0.6173469387755102,
+     "pure, random groups": 0.25854591836734697,
+     "ARI answer": 0.38626100442457695,
+     "ARI answer x passed": 0.5235602094240838,
+     "ARI start": 0.04529489577156411,
+     "ARI number": 0.038376742842372545,
+     "ARI wording": 0.08226358752982035
+    },
+    "14": {
+     "pure": 0.6938775510204082,
+     "pure, random groups": 0.28176020408163266,
+     "ARI answer": 0.34704196864992415,
+     "ARI answer x passed": 0.4843040674351292,
+     "ARI start": 0.04247429630878139,
+     "ARI number": 0.04247429630878139,
+     "ARI wording": 0.08275744390410375
+    },
+    "21": {
+     "pure": 0.8163265306122449,
+     "pure, random groups": 0.32086734693877544,
+     "ARI answer": 0.33101664931876423,
+     "ARI answer x passed": 0.47310118883500657,
+     "ARI start": 0.01670066233202485,
+     "ARI number": 0.02276853852868005,
+     "ARI wording": 0.07468689163364906
+    },
+    "28": {
+     "pure": 0.8367346938775511,
+     "pure, random groups": 0.35176020408163267,
+     "ARI answer": 0.28084726736177495,
+     "ARI answer x passed": 0.4098708254118006,
+     "ARI start": 0.03231420069902989,
+     "ARI number": 0.03358872924601832,
+     "ARI wording": 0.05638677402942422
+    }
+   },
+   "k-means first": {
+    "7": {
+     "pure": 0.5612244897959183,
+     "pure, random groups": 0.23510204081632652,
+     "ARI answer": 0.3624006860952443,
+     "ARI answer x passed": 0.48319065078316537,
+     "ARI start": 0.07462903930484312,
+     "ARI number": 0.06958041392255539,
+     "ARI wording": 0.07227177171573933,
+     "right group": 0.5204081632653061,
+     "right group, wording 0": 0.5102040816326531,
+     "different names": 5,
+     "order": null
+    },
+    "10": {
+     "pure": 0.6275510204081632,
+     "pure, random groups": 0.25857142857142856,
+     "ARI answer": 0.3663196752129611,
+     "ARI answer x passed": 0.4992717106512454,
+     "ARI start": 0.05429321220913672,
+     "ARI number": 0.043431531534952966,
+     "ARI wording": 0.07617085587448869
+    },
+    "14": {
+     "pure": 0.7551020408163265,
+     "pure, random groups": 0.2858418367346939,
+     "ARI answer": 0.37335283015659804,
+     "ARI answer x passed": 0.5185086154146763,
+     "ARI start": 0.05284545933722136,
+     "ARI number": 0.05063506367639808,
+     "ARI wording": 0.06261958204113337
+    },
+    "21": {
+     "pure": 0.8163265306122449,
+     "pure, random groups": 0.3195663265306123,
+     "ARI answer": 0.32006405750278155,
+     "ARI answer x passed": 0.45833253782109934,
+     "ARI start": 0.03199150865660803,
+     "ARI number": 0.036833064099400854,
+     "ARI wording": 0.06455186214166392
+    },
+    "28": {
+     "pure": 0.8316326530612245,
+     "pure, random groups": 0.34994897959183674,
+     "ARI answer": 0.2476072008569158,
+     "ARI answer x passed": 0.364966456528335,
+     "ARI start": 0.04226332390528514,
+     "ARI number": 0.05124711852191898,
+     "ARI wording": 0.04558691858954966
+    }
+   }
+  }
+ },
+ "months": {
+  "w0": {
+   "n": 84,
+   "model right": 0.9880952380952381,
+   "PCA first": {
+    "12": {
+     "pure": 0.7738095238095238,
+     "pure, random groups": 0.2766666666666666,
+     "ARI answer": 0.6601652646467654,
+     "ARI answer x passed": 0.6965557052145469,
+     "ARI start": -0.015384997146331174,
+     "ARI number": -0.018654884634266077,
+     "ARI wording": 0.0,
+     "right group": 0.75,
+     "right group, wording 0": 0.75,
+     "different names": 10,
+     "order": null
+    },
+    "18": {
+     "pure": 0.9523809523809523,
+     "pure, random groups": 0.33279761904761906,
+     "ARI answer": 0.7505259993988578,
+     "ARI answer x passed": 0.8573196726947673,
+     "ARI start": -0.05278028253681996,
+     "ARI number": -0.06123366013071895,
+     "ARI wording": 0.0
+    },
+    "24": {
+     "pure": 0.9880952380952381,
+     "pure, random groups": 0.38375,
+     "ARI answer": 0.6530883035891992,
+     "ARI answer x passed": 0.755926432274873,
+     "ARI start": -0.04624162409606581,
+     "ARI number": -0.05821592186014349,
+     "ARI wording": 0.0
+    },
+    "36": {
+     "pure": 1.0,
+     "pure, random groups": 0.4948214285714285,
+     "ARI answer": 0.47678018575851394,
+     "ARI answer x passed": 0.580964153275649,
+     "ARI start": -0.03715170278637771,
+     "ARI number": -0.04206500956022945,
+     "ARI wording": 0.0
+    }
+   },
+   "k-means first": {
+    "12": {
+     "pure": 0.7976190476190477,
+     "pure, random groups": 0.2813095238095238,
+     "ARI answer": 0.6807530745483071,
+     "ARI answer x passed": 0.7619815193147527,
+     "ARI start": -0.029151272837694215,
+     "ARI number": -0.04193049624503019,
+     "ARI wording": 0.0,
+     "right group": 0.7976190476190477,
+     "right group, wording 0": 0.7976190476190477,
+     "different names": 11,
+     "order": null
+    },
+    "18": {
+     "pure": 0.9523809523809523,
+     "pure, random groups": 0.3316666666666667,
+     "ARI answer": 0.7524925449561733,
+     "ARI answer x passed": 0.8712616473453818,
+     "ARI start": -0.0425314015482394,
+     "ARI number": -0.0642548927380928,
+     "ARI wording": 0.0
+    },
+    "24": {
+     "pure": 0.9761904761904762,
+     "pure, random groups": 0.3758928571428571,
+     "ARI answer": 0.6108846310640033,
+     "ARI answer x passed": 0.709096702246296,
+     "ARI start": -0.0432803370023101,
+     "ARI number": -0.05054088380852275,
+     "ARI wording": 0.0
+    },
+    "36": {
+     "pure": 0.9880952380952381,
+     "pure, random groups": 0.4898809523809524,
+     "ARI answer": 0.44152113101988355,
+     "ARI answer x passed": 0.5324793313346052,
+     "ARI start": -0.029107129356619035,
+     "ARI number": -0.03595953971789161,
+     "ARI wording": 0.0
+    }
+   }
+  },
+  "w0+w1": {
+   "n": 168,
+   "model right": 0.9464285714285714,
+   "PCA first": {
+    "12": {
+     "pure": 0.8452380952380952,
+     "pure, random groups": 0.21767857142857147,
+     "ARI answer": 0.7483103732485576,
+     "ARI answer x passed": 0.8439778890820855,
+     "ARI start": 0.04829859884610856,
+     "ARI number": 0.004597098409368992,
+     "ARI wording": -0.011079077429983526,
+     "right group": 0.8452380952380952,
+     "right group, wording 0": 0.8452380952380952,
+     "different names": 11,
+     "order": null
+    },
+    "18": {
+     "pure": 0.9642857142857143,
+     "pure, random groups": 0.25419642857142855,
+     "ARI answer": 0.7870861608060867,
+     "ARI answer x passed": 0.8888865965556547,
+     "ARI start": 0.036164233326478855,
+     "ARI number": -0.005512075671003985,
+     "ARI wording": -0.0113741309758819
+    },
+    "24": {
+     "pure": 0.9880952380952381,
+     "pure, random groups": 0.28482142857142856,
+     "ARI answer": 0.6563943121027845,
+     "ARI answer x passed": 0.7510449855309695,
+     "ARI start": 0.05572066511209669,
+     "ARI number": 0.008339891458765573,
+     "ARI wording": -0.011554719235774646
+    },
+    "36": {
+     "pure": 1.0,
+     "pure, random groups": 0.33392857142857146,
+     "ARI answer": 0.5020820135985472,
+     "ARI answer x passed": 0.5970922786196763,
+     "ARI start": 0.07328012162675789,
+     "ARI number": 0.026078245566535808,
+     "ARI wording": -0.011426020211039658
+    }
+   },
+   "k-means first": {
+    "12": {
+     "pure": 0.8452380952380952,
+     "pure, random groups": 0.21761904761904763,
+     "ARI answer": 0.7575728249298365,
+     "ARI answer x passed": 0.853812087951134,
+     "ARI start": 0.05233013381663338,
+     "ARI number": -0.005780687012418014,
+     "ARI wording": -0.010927977114399686,
+     "right group": 0.8333333333333334,
+     "right group, wording 0": 0.8333333333333334,
+     "different names": 11,
+     "order": null
+    },
+    "18": {
+     "pure": 0.9642857142857143,
+     "pure, random groups": 0.2560119047619047,
+     "ARI answer": 0.8023507325633595,
+     "ARI answer x passed": 0.9052489534295309,
+     "ARI start": 0.034471969418710634,
+     "ARI number": -0.01043787457345224,
+     "ARI wording": -0.01136024224197419
+    },
+    "24": {
+     "pure": 0.9702380952380952,
+     "pure, random groups": 0.2852083333333333,
+     "ARI answer": 0.6452573938751391,
+     "ARI answer x passed": 0.7379733834487883,
+     "ARI start": 0.053808182947822025,
+     "ARI number": 0.01200070412294599,
+     "ARI wording": -0.011407017101082757
+    },
+    "36": {
+     "pure": 1.0,
+     "pure, random groups": 0.3388392857142857,
+     "ARI answer": 0.495040351479837,
+     "ARI answer x passed": 0.5925332100344449,
+     "ARI start": 0.07577511736491901,
+     "ARI number": 0.02791836158728694,
+     "ARI wording": -0.011575483191852344
+    }
+   }
+  },
+  "four good wordings": {
+   "n": 336,
+   "model right": 0.9255952380952381,
+   "PCA first": {
+    "12": {
+     "pure": 0.8779761904761905,
+     "pure, random groups": 0.17691964285714284,
+     "ARI answer": 0.8013182815872704,
+     "ARI answer x passed": 0.8408864241150295,
+     "ARI start": 0.044569506323209926,
+     "ARI number": -0.0032222149867533797,
+     "ARI wording": -0.013835904434965424,
+     "right group": 0.8779761904761905,
+     "right group, wording 0": 0.8928571428571429,
+     "different names": 12,
+     "order": 12
+    },
+    "18": {
+     "pure": 0.9583333333333334,
+     "pure, random groups": 0.1983779761904762,
+     "ARI answer": 0.8023690806156147,
+     "ARI answer x passed": 0.907222393884254,
+     "ARI start": 0.06709999922429634,
+     "ARI number": 0.018829795484787935,
+     "ARI wording": -0.014838844988998103
+    },
+    "24": {
+     "pure": 0.9702380952380952,
+     "pure, random groups": 0.22145833333333337,
+     "ARI answer": 0.6613154026617236,
+     "ARI answer x passed": 0.7435235569637691,
+     "ARI start": 0.08764373017826886,
+     "ARI number": 0.03962118665849463,
+     "ARI wording": -0.015214584106651902
+    },
+    "36": {
+     "pure": 1.0,
+     "pure, random groups": 0.2538392857142857,
+     "ARI answer": 0.5426522647897284,
+     "ARI answer x passed": 0.639806704922984,
+     "ARI start": 0.11101686144655573,
+     "ARI number": 0.049784979922892714,
+     "ARI wording": -0.015465745327079778
+    }
+   },
+   "k-means first": {
+    "12": {
+     "pure": 0.8452380952380952,
+     "pure, random groups": 0.1754464285714286,
+     "ARI answer": 0.7620818055079127,
+     "ARI answer x passed": 0.8558212970001754,
+     "ARI start": 0.05974729536727112,
+     "ARI number": 0.010461165345712982,
+     "ARI wording": -0.013910092925966327,
+     "right group": 0.8184523809523809,
+     "right group, wording 0": 0.8214285714285714,
+     "different names": 11,
+     "order": null
+    },
+    "18": {
+     "pure": 0.9613095238095238,
+     "pure, random groups": 0.2003422619047619,
+     "ARI answer": 0.8012521656246915,
+     "ARI answer x passed": 0.9144869966986634,
+     "ARI start": 0.07733983353966102,
+     "ARI number": 0.016546674433204386,
+     "ARI wording": -0.014995108296092793
+    },
+    "24": {
+     "pure": 0.9851190476190477,
+     "pure, random groups": 0.2190029761904762,
+     "ARI answer": 0.6925279092786768,
+     "ARI answer x passed": 0.7965376138360593,
+     "ARI start": 0.08562416023261696,
+     "ARI number": 0.029565470963182548,
+     "ARI wording": -0.015067887089076526
+    },
+    "36": {
+     "pure": 1.0,
+     "pure, random groups": 0.2564434523809524,
+     "ARI answer": 0.5148790042396351,
+     "ARI answer x passed": 0.6090672510614984,
+     "ARI start": 0.10903716981702098,
+     "ARI number": 0.04930678243279632,
+     "ARI wording": -0.011268675102690346
+    }
+   }
+  },
+  "four, mixed (not subtracted)": {
+   "n": 336,
+   "model right": 0.9255952380952381,
+   "PCA first": {
+    "12": {
+     "pure": 0.4791666666666667,
+     "pure, random groups": 0.17415178571428572,
+     "ARI answer": 0.3282653941824458,
+     "ARI answer x passed": 0.31296211000945434,
+     "ARI start": 0.008732743580358074,
+     "ARI number": -0.020612144264549118,
+     "ARI wording": 0.2791488969715114,
+     "right group": 0.4583333333333333,
+     "right group, wording 0": 0.5833333333333334,
+     "different names": 11,
+     "order": null
+    },
+    "18": {
+     "pure": 0.5386904761904762,
+     "pure, random groups": 0.1982440476190476,
+     "ARI answer": 0.317831499738996,
+     "ARI answer x passed": 0.3341346596665746,
+     "ARI start": 0.012354190674112668,
+     "ARI number": -0.011505968907134016,
+     "ARI wording": 0.1964396491115206
+    },
+    "24": {
+     "pure": 0.7142857142857143,
+     "pure, random groups": 0.2206547619047619,
+     "ARI answer": 0.4174953545464866,
+     "ARI answer x passed": 0.4529388449195126,
+     "ARI start": 0.0062094939114382035,
+     "ARI number": -0.014205077273075182,
+     "ARI wording": 0.12327147513931483
+    },
+    "36": {
+     "pure": 0.8511904761904762,
+     "pure, random groups": 0.25986607142857143,
+     "ARI answer": 0.37289199553836605,
+     "ARI answer x passed": 0.4271963650494724,
+     "ARI start": -0.0011123413661146878,
+     "ARI number": -0.01265235916194927,
+     "ARI wording": 0.0878572705460586
+    }
+   },
+   "k-means first": {
+    "12": {
+     "pure": 0.5,
+     "pure, random groups": 0.17556547619047622,
+     "ARI answer": 0.3358206184304849,
+     "ARI answer x passed": 0.3350298864950685,
+     "ARI start": 0.012639694447612973,
+     "ARI number": -0.01662232697728089,
+     "ARI wording": 0.24398126538739098,
+     "right group": 0.47619047619047616,
+     "right group, wording 0": 0.5833333333333334,
+     "different names": 10,
+     "order": null
+    },
+    "18": {
+     "pure": 0.6517857142857143,
+     "pure, random groups": 0.2002827380952381,
+     "ARI answer": 0.4476591311250393,
+     "ARI answer x passed": 0.48615558514756435,
+     "ARI start": 0.024954935586829614,
+     "ARI number": -0.0009717945415588521,
+     "ARI wording": 0.1289552651169216
+    },
+    "24": {
+     "pure": 0.7172619047619048,
+     "pure, random groups": 0.22105654761904758,
+     "ARI answer": 0.42298457707915027,
+     "ARI answer x passed": 0.47941755684191684,
+     "ARI start": 0.012849591740932987,
+     "ARI number": -0.00902807963941786,
+     "ARI wording": 0.10911281662350136
+    },
+    "36": {
+     "pure": 0.8363095238095238,
+     "pure, random groups": 0.25793154761904763,
+     "ARI answer": 0.3672263243280648,
+     "ARI answer x passed": 0.43393300775294547,
+     "ARI start": 0.003188280250859221,
+     "ARI number": -0.01052371484148924,
+     "ARI wording": 0.08434173553006649
+    }
+   }
+  }
+ }
+}

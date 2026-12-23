@@ -1,0 +1,1514 @@
+[
+  {
+    "input": {
+      "entity": "January",
+      "number": "one",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "If it is January now, in one months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "one",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "If it is November now, in one months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "January",
+      "number": "two",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "If it is January now, in two months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "six",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "If it is January now, in six months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "January",
+      "number": "three",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "If it is January now, in three months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "two",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "If it is May now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "January",
+      "number": "four",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "If it is January now, in four months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "two",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "If it is April now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "January",
+      "number": "five",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "If it is January now, in five months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "one",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "If it is December now, in one months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "January",
+      "number": "six",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "If it is January now, in six months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "six",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "If it is November now, in six months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "January",
+      "number": "seven",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "If it is January now, in seven months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "September",
+        "number": "one",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "If it is September now, in one months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "one",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "If it is February now, in one months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "October",
+        "number": "four",
+        "result": "February",
+        "raw_output": " February",
+        "raw_input": "If it is October now, in four months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "two",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "If it is February now, in two months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "one",
+        "result": "February",
+        "raw_output": " February",
+        "raw_input": "If it is January now, in one months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "three",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "If it is February now, in three months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "two",
+        "result": "April",
+        "raw_output": " April",
+        "raw_input": "If it is February now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "four",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "If it is February now, in four months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "five",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "If it is April now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "five",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "If it is February now, in five months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "October",
+        "number": "one",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "If it is October now, in one months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "six",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "If it is February now, in six months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "September",
+        "number": "two",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "If it is September now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "February",
+      "number": "seven",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "If it is February now, in seven months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "six",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "If it is December now, in six months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "one",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "If it is March now, in one months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "five",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "If it is December now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "two",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "If it is March now, in two months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "July",
+        "number": "two",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "If it is July now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "three",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "If it is March now, in three months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "August",
+        "number": "five",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "If it is August now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "four",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "If it is March now, in four months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "seven",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "If it is May now, in seven months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "five",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "If it is March now, in five months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "seven",
+        "result": "August",
+        "raw_output": " August",
+        "raw_input": "If it is January now, in seven months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "six",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "If it is March now, in six months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "March",
+        "number": "six",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "If it is March now, in six months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "March",
+      "number": "seven",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "If it is March now, in seven months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "July",
+        "number": "three",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "If it is July now, in three months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "one",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "If it is April now, in one months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "two",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "If it is May now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "two",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "If it is April now, in two months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "seven",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "If it is April now, in seven months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "three",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "If it is April now, in three months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "one",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "If it is June now, in one months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "four",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "If it is April now, in four months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "four",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "If it is February now, in four months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "five",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "If it is April now, in five months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "three",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "If it is February now, in three months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "six",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "If it is April now, in six months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "five",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "If it is June now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "April",
+      "number": "seven",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "If it is April now, in seven months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "seven",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "If it is May now, in seven months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "one",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "If it is May now, in one months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "six",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "If it is January now, in six months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "two",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "If it is May now, in two months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "August",
+        "number": "five",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "If it is August now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "three",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "If it is May now, in three months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "four",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "If it is February now, in four months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "four",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "If it is May now, in four months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "five",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "If it is February now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "five",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "If it is May now, in five months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "seven",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "If it is May now, in seven months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "six",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "If it is May now, in six months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "five",
+        "result": "April",
+        "raw_output": " April",
+        "raw_input": "If it is November now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "May",
+      "number": "seven",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "If it is May now, in seven months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "five",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "If it is June now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "one",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "If it is June now, in one months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "six",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "If it is April now, in six months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "two",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "If it is June now, in two months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "one",
+        "result": "March",
+        "raw_output": " March",
+        "raw_input": "If it is February now, in one months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "three",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "If it is June now, in three months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "two",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "If it is November now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "four",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "If it is June now, in four months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "one",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "If it is May now, in one months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "five",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "If it is June now, in five months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "seven",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "If it is April now, in seven months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "six",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "If it is June now, in six months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "four",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "If it is February now, in four months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "June",
+      "number": "seven",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "If it is June now, in seven months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "four",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "If it is May now, in four months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "one",
+      "result": "August",
+      "raw_output": " August",
+      "raw_input": "If it is July now, in one months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "seven",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "If it is November now, in seven months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "two",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "If it is July now, in two months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "two",
+        "result": "August",
+        "raw_output": " August",
+        "raw_input": "If it is June now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "three",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "If it is July now, in three months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "three",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "If it is June now, in three months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "four",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "If it is July now, in four months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "six",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "If it is April now, in six months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "five",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "If it is July now, in five months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "six",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "If it is May now, in six months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "six",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "If it is July now, in six months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "six",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "If it is November now, in six months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "July",
+      "number": "seven",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "If it is July now, in seven months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "five",
+        "result": "July",
+        "raw_output": " July",
+        "raw_input": "If it is February now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "one",
+      "result": "September",
+      "raw_output": " September",
+      "raw_input": "If it is August now, in one months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "two",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "If it is November now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "two",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "If it is August now, in two months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "September",
+        "number": "six",
+        "result": "March",
+        "raw_output": " March",
+        "raw_input": "If it is September now, in six months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "three",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "If it is August now, in three months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "two",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "If it is April now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "four",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "If it is August now, in four months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "August",
+        "number": "four",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "If it is August now, in four months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "five",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "If it is August now, in five months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "six",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "If it is May now, in six months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "six",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "If it is August now, in six months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "five",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "If it is December now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "August",
+      "number": "seven",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "If it is August now, in seven months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "six",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "If it is April now, in six months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "one",
+      "result": "October",
+      "raw_output": " October",
+      "raw_input": "If it is September now, in one months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "seven",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "If it is June now, in seven months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "two",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "If it is September now, in two months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "two",
+        "result": "March",
+        "raw_output": " March",
+        "raw_input": "If it is January now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "three",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "If it is September now, in three months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "seven",
+        "result": "August",
+        "raw_output": " August",
+        "raw_input": "If it is January now, in seven months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "four",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "If it is September now, in four months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "June",
+        "number": "four",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "If it is June now, in four months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "five",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "If it is September now, in five months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "May",
+        "number": "one",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "If it is May now, in one months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "six",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "If it is September now, in six months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "five",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "If it is April now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "September",
+      "number": "seven",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "If it is September now, in seven months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "three",
+        "result": "March",
+        "raw_output": " March",
+        "raw_input": "If it is December now, in three months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "one",
+      "result": "November",
+      "raw_output": " November",
+      "raw_input": "If it is October now, in one months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "six",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "If it is April now, in six months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "two",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "If it is October now, in two months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "August",
+        "number": "four",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "If it is August now, in four months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "three",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "If it is October now, in three months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "four",
+        "result": "March",
+        "raw_output": " March",
+        "raw_input": "If it is November now, in four months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "four",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "If it is October now, in four months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "March",
+        "number": "three",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "If it is March now, in three months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "five",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "If it is October now, in five months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "March",
+        "number": "two",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "If it is March now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "six",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "If it is October now, in six months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "five",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "If it is December now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "October",
+      "number": "seven",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "If it is October now, in seven months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "September",
+        "number": "three",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "If it is September now, in three months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "one",
+      "result": "December",
+      "raw_output": " December",
+      "raw_input": "If it is November now, in one months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "December",
+        "number": "five",
+        "result": "May",
+        "raw_output": " May",
+        "raw_input": "If it is December now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "two",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "If it is November now, in two months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "July",
+        "number": "five",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "If it is July now, in five months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "three",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "If it is November now, in three months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "July",
+        "number": "three",
+        "result": "October",
+        "raw_output": " October",
+        "raw_input": "If it is July now, in three months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "four",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "If it is November now, in four months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "April",
+        "number": "two",
+        "result": "June",
+        "raw_output": " June",
+        "raw_input": "If it is April now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "five",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "If it is November now, in five months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "September",
+        "number": "four",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "If it is September now, in four months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "six",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "If it is November now, in six months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "seven",
+        "result": "September",
+        "raw_output": " September",
+        "raw_input": "If it is February now, in seven months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "November",
+      "number": "seven",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "If it is November now, in seven months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "January",
+        "number": "seven",
+        "result": "August",
+        "raw_output": " August",
+        "raw_input": "If it is January now, in seven months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "one",
+      "result": "January",
+      "raw_output": " January",
+      "raw_input": "If it is December now, in one months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "February",
+        "number": "two",
+        "result": "April",
+        "raw_output": " April",
+        "raw_input": "If it is February now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "two",
+      "result": "February",
+      "raw_output": " February",
+      "raw_input": "If it is December now, in two months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "two",
+        "result": "January",
+        "raw_output": " January",
+        "raw_input": "If it is November now, in two months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "three",
+      "result": "March",
+      "raw_output": " March",
+      "raw_input": "If it is December now, in three months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "November",
+        "number": "four",
+        "result": "March",
+        "raw_output": " March",
+        "raw_input": "If it is November now, in four months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "four",
+      "result": "April",
+      "raw_output": " April",
+      "raw_input": "If it is December now, in four months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "October",
+        "number": "one",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "If it is October now, in one months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "five",
+      "result": "May",
+      "raw_output": " May",
+      "raw_input": "If it is December now, in five months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "July",
+        "number": "four",
+        "result": "November",
+        "raw_output": " November",
+        "raw_input": "If it is July now, in four months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "six",
+      "result": "June",
+      "raw_output": " June",
+      "raw_input": "If it is December now, in six months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "October",
+        "number": "four",
+        "result": "February",
+        "raw_output": " February",
+        "raw_input": "If it is October now, in four months it will be"
+      }
+    ]
+  },
+  {
+    "input": {
+      "entity": "December",
+      "number": "seven",
+      "result": "July",
+      "raw_output": " July",
+      "raw_input": "If it is December now, in seven months it will be"
+    },
+    "counterfactual_inputs": [
+      {
+        "entity": "September",
+        "number": "three",
+        "result": "December",
+        "raw_output": " December",
+        "raw_input": "If it is September now, in three months it will be"
+      }
+    ]
+  }
+]

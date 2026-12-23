@@ -1,0 +1,6492 @@
+{
+ "weekdays": {
+  "w0": {
+   "model right": 0.9183673469387755,
+   "PCA 10 first": {
+    "n": 49,
+    "right group": 0.6122448979591837,
+    "right group, same questions of wording 0": 0.6122448979591837,
+    "random groups: mean, 95 %": [
+     0.3221224489795918,
+     0.3673469387755102
+    ],
+    "centre distance: mean, max": [
+     0.7340744137763977,
+     1.673446774482727
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     10,
+     10,
+     5,
+     9,
+     7,
+     3,
+     5
+    ],
+    "ARI": {
+     "result": 0.4207650273224044,
+     "own": 0.4993054968415204,
+     "entity": -0.0018214936247723133,
+     "number": -0.01639344262295082,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 49,
+    "right group": 0.6530612244897959,
+    "right group, same questions of wording 0": 0.6530612244897959,
+    "random groups: mean, 95 %": [
+     0.32432653061224487,
+     0.3877551020408163
+    ],
+    "centre distance: mean, max": [
+     0.5753450393676758,
+     0.9191293120384216
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     5,
+     6,
+     7,
+     7,
+     8,
+     5,
+     11
+    ],
+    "ARI": {
+     "result": 0.4044943820224719,
+     "own": 0.31821225724844365,
+     "entity": 0.0149812734082397,
+     "number": -0.06741573033707865,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 49,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.32187755102040816,
+     0.3683673469387746
+    ],
+    "centre distance: mean, max": [
+     0.7307245135307312,
+     0.9162424802780151
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 7,
+    "group sizes": [
+     7,
+     10,
+     10,
+     7,
+     5,
+     5,
+     5
+    ],
+    "ARI": {
+     "result": 0.36312849162011174,
+     "own": 0.40887392221440994,
+     "entity": 0.01303538175046555,
+     "number": 0.00558659217877095,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 49,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.3240408163265306,
+     0.3877551020408163
+    ],
+    "centre distance: mean, max": [
+     0.6991453766822815,
+     0.9640130996704102
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     9,
+     9,
+     5,
+     8,
+     7,
+     6,
+     5
+    ],
+    "ARI": {
+     "result": 0.3522727272727273,
+     "own": 0.41403429602888087,
+     "entity": 0.01893939393939394,
+     "number": 0.026515151515151516,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 49,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.31955102040816324,
+     0.3683673469387746
+    ],
+    "centre distance: mean, max": [
+     0.7929587364196777,
+     1.673446774482727
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     6,
+     10,
+     7,
+     9,
+     5,
+     9,
+     3
+    ],
+    "ARI": {
+     "result": 0.429097605893186,
+     "own": 0.5370982900245328,
+     "entity": -0.01289134438305709,
+     "number": -0.027624309392265192,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 49,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.31934693877551024,
+     0.3877551020408163
+    ],
+    "centre distance: mean, max": [
+     0.7906328439712524,
+     1.6984368562698364
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     3,
+     9,
+     9,
+     5,
+     6,
+     7,
+     10
+    ],
+    "ARI": {
+     "result": 0.429097605893186,
+     "own": 0.5083912072353566,
+     "entity": -0.01289134438305709,
+     "number": -0.027624309392265192,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 49,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.3218367346938775,
+     0.3877551020408163
+    ],
+    "centre distance: mean, max": [
+     0.7906328439712524,
+     1.6984368562698364
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     3,
+     9,
+     9,
+     5,
+     6,
+     7,
+     10
+    ],
+    "ARI": {
+     "result": 0.429097605893186,
+     "own": 0.5083912072353566,
+     "entity": -0.01289134438305709,
+     "number": -0.027624309392265192,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 49,
+    "right group": 0.6122448979591837,
+    "right group, same questions of wording 0": 0.6122448979591837,
+    "random groups: mean, 95 %": [
+     0.32024489795918365,
+     0.3673469387755102
+    ],
+    "centre distance: mean, max": [
+     0.7340744137763977,
+     1.673446774482727
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     10,
+     9,
+     10,
+     7,
+     5,
+     5,
+     3
+    ],
+    "ARI": {
+     "result": 0.4207650273224044,
+     "own": 0.4993054968415204,
+     "entity": -0.0018214936247723133,
+     "number": -0.01639344262295082,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.7847273070836385,
+   "single starts, right group: mean, sd": [
+    0.5530612244897959,
+    0.040762585458549175
+   ],
+   "best number of groups (silhouette)": 16,
+   "silhouette": {
+    "2": 0.16847173869609833,
+    "3": 0.22631944715976715,
+    "4": 0.24101121723651886,
+    "5": 0.27326351404190063,
+    "6": 0.2884739339351654,
+    "7": 0.3124935030937195,
+    "8": 0.31643810868263245,
+    "9": 0.3242693543434143,
+    "10": 0.3244989812374115,
+    "11": 0.309326708316803,
+    "12": 0.32318127155303955,
+    "13": 0.28802335262298584,
+    "14": 0.29628702998161316,
+    "15": 0.3178718090057373,
+    "16": 0.330844521522522
+   },
+   "untrained models, right group": [
+    0.14285714285714285,
+    0.1836734693877551,
+    0.14285714285714285,
+    0.1836734693877551,
+    0.14285714285714285
+   ]
+  },
+  "w1": {
+   "model right": 0.8979591836734694,
+   "PCA 10 first": {
+    "n": 49,
+    "right group": 0.5918367346938775,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.3239591836734694,
+     0.3683673469387746
+    ],
+    "centre distance: mean, max": [
+     0.7594677805900574,
+     1.129741907119751
+    ],
+    "different names (own answer)": 7,
+    "order, names from own answer": 5,
+    "order, names from matching": 5,
+    "group sizes": [
+     9,
+     6,
+     9,
+     7,
+     9,
+     6,
+     3
+    ],
+    "ARI": {
+     "result": 0.34823091247672255,
+     "own": 0.3146853146853147,
+     "entity": 0.035381750465549346,
+     "number": 0.00558659217877095,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 49,
+    "right group": 0.5306122448979592,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.3208979591836734,
+     0.3673469387755102
+    ],
+    "centre distance: mean, max": [
+     0.7598704099655151,
+     1.0259993076324463
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     7,
+     8,
+     5,
+     10,
+     11,
+     3,
+     5
+    ],
+    "ARI": {
+     "result": 0.3079710144927536,
+     "own": 0.31871015203531144,
+     "entity": 0.018115942028985508,
+     "number": -0.05434782608695652,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 49,
+    "right group": 0.5306122448979592,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.3229795918367347,
+     0.3877551020408163
+    ],
+    "centre distance: mean, max": [
+     0.8226698637008667,
+     1.7112640142440796
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     5,
+     5,
+     8,
+     10,
+     6,
+     7,
+     8
+    ],
+    "ARI": {
+     "result": 0.3125590179414542,
+     "own": 0.36893346535918486,
+     "entity": 0.010387157695939566,
+     "number": 0.01794145420207743,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 49,
+    "right group": 0.5306122448979592,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.3251020408163265,
+     0.3673469387755102
+    ],
+    "centre distance: mean, max": [
+     0.8004530668258667,
+     1.0699976682662964
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     6,
+     5,
+     8,
+     6,
+     7,
+     9,
+     8
+    ],
+    "ARI": {
+     "result": 0.27411652340019105,
+     "own": 0.2554028647297114,
+     "entity": 0.03724928366762178,
+     "number": 0.029608404966571154,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 49,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.3230204081632653,
+     0.3877551020408163
+    ],
+    "centre distance: mean, max": [
+     0.7913854718208313,
+     1.1346930265426636
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     6,
+     7,
+     8,
+     6,
+     8,
+     9,
+     5
+    ],
+    "ARI": {
+     "result": 0.3428844317096466,
+     "own": 0.3313821642470878,
+     "entity": 0.021967526265520534,
+     "number": 0.0066857688634192934,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 49,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.3241224489795918,
+     0.3877551020408163
+    ],
+    "centre distance: mean, max": [
+     0.7913854718208313,
+     1.1346930265426636
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     6,
+     7,
+     8,
+     6,
+     8,
+     9,
+     5
+    ],
+    "ARI": {
+     "result": 0.3428844317096466,
+     "own": 0.3313821642470878,
+     "entity": 0.021967526265520534,
+     "number": 0.0066857688634192934,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 49,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.32448979591836735,
+     0.3673469387755102
+    ],
+    "centre distance: mean, max": [
+     0.7913854718208313,
+     1.1346930265426636
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     6,
+     7,
+     8,
+     6,
+     8,
+     9,
+     5
+    ],
+    "ARI": {
+     "result": 0.3428844317096466,
+     "own": 0.3313821642470878,
+     "entity": 0.021967526265520534,
+     "number": 0.0066857688634192934,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 49,
+    "right group": 0.46938775510204084,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.3242040816326531,
+     0.3877551020408163
+    ],
+    "centre distance: mean, max": [
+     0.9417603611946106,
+     1.9408997297286987
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     11,
+     6,
+     9,
+     7,
+     7,
+     6,
+     3
+    ],
+    "ARI": {
+     "result": 0.2596685082872928,
+     "own": 0.22692322071707188,
+     "entity": 0.06077348066298342,
+     "number": 0.03130755064456722,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.8277422491491828,
+   "single starts, right group: mean, sd": [
+    0.5163265306122449,
+    0.053832289030762835
+   ],
+   "best number of groups (silhouette)": 13,
+   "silhouette": {
+    "2": 0.17275568842887878,
+    "3": 0.21391326189041138,
+    "4": 0.2254171222448349,
+    "5": 0.24378350377082825,
+    "6": 0.23545610904693604,
+    "7": 0.25100377202033997,
+    "8": 0.2510574460029602,
+    "9": 0.25776949524879456,
+    "10": 0.256618857383728,
+    "11": 0.2545935809612274,
+    "12": 0.24805128574371338,
+    "13": 0.2713407874107361,
+    "14": 0.23358279466629028,
+    "15": 0.23058731853961945,
+    "16": 0.23669356107711792
+   },
+   "untrained models, right group": [
+    0.14285714285714285,
+    0.16326530612244897,
+    0.16326530612244897,
+    0.16326530612244897,
+    0.14285714285714285
+   ]
+  },
+  "w2": {
+   "model right": 0.673469387755102,
+   "PCA 10 first": {
+    "n": 49,
+    "right group": 0.3877551020408163,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.32551020408163267,
+     0.3877551020408163
+    ],
+    "centre distance: mean, max": [
+     1.119569182395935,
+     1.8870952129364014
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     6,
+     4,
+     8,
+     7,
+     8,
+     9,
+     7
+    ],
+    "ARI": {
+     "result": 0.14150047483380818,
+     "own": 0.16793888738689508,
+     "entity": -0.002849002849002849,
+     "number": 0.3162393162393162,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 49,
+    "right group": 0.40816326530612246,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.323795918367347,
+     0.3877551020408163
+    ],
+    "centre distance: mean, max": [
+     1.0120190382003784,
+     1.629569411277771
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     6,
+     10,
+     4,
+     5,
+     7,
+     6,
+     11
+    ],
+    "ARI": {
+     "result": 0.1258034894398531,
+     "own": 0.07819962263517108,
+     "entity": 0.04499540863177227,
+     "number": 0.1184573002754821,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 49,
+    "right group": 0.46938775510204084,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.3180816326530612,
+     0.3673469387755102
+    ],
+    "centre distance: mean, max": [
+     0.9395221471786499,
+     1.1986788511276245
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     2,
+     11,
+     7,
+     7,
+     10,
+     9,
+     3
+    ],
+    "ARI": {
+     "result": 0.1710758377425044,
+     "own": 0.20033376317985285,
+     "entity": 0.029982363315696647,
+     "number": 0.12874779541446207,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 49,
+    "right group": 0.3877551020408163,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.31759183673469393,
+     0.3673469387755102
+    ],
+    "centre distance: mean, max": [
+     1.0747499465942383,
+     1.583425760269165
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     6,
+     10,
+     5,
+     6,
+     3,
+     5,
+     14
+    ],
+    "ARI": {
+     "result": 0.09956709956709957,
+     "own": 0.10862010985315547,
+     "entity": 0.01645021645021645,
+     "number": 0.21731601731601732,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 49,
+    "right group": 0.40816326530612246,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.31857142857142856,
+     0.3683673469387746
+    ],
+    "centre distance: mean, max": [
+     1.0307708978652954,
+     1.4976656436920166
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     5,
+     7,
+     4,
+     9,
+     9,
+     11,
+     4
+    ],
+    "ARI": {
+     "result": 0.11475409836065574,
+     "own": 0.23147087286844126,
+     "entity": 0.03460837887067395,
+     "number": 0.2459016393442623,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 49,
+    "right group": 0.40816326530612246,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.3200408163265306,
+     0.3673469387755102
+    ],
+    "centre distance: mean, max": [
+     1.0090774297714233,
+     1.4976656436920166
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     6,
+     7,
+     6,
+     5,
+     11,
+     9,
+     5
+    ],
+    "ARI": {
+     "result": 0.10986964618249534,
+     "own": 0.27757583992934065,
+     "entity": 0.00558659217877095,
+     "number": 0.30353817504655495,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 49,
+    "right group": 0.42857142857142855,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.3230612244897959,
+     0.3683673469387746
+    ],
+    "centre distance: mean, max": [
+     0.9868747591972351,
+     1.4618122577667236
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     7,
+     5,
+     7,
+     6,
+     11,
+     4,
+     9
+    ],
+    "ARI": {
+     "result": 0.15185185185185185,
+     "own": 0.12172521080398611,
+     "entity": 0.04814814814814815,
+     "number": 0.21851851851851853,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 49,
+    "right group": 0.3469387755102041,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.3177551020408163,
+     0.3673469387755102
+    ],
+    "centre distance: mean, max": [
+     1.0916966199874878,
+     1.7120614051818848
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     11,
+     8,
+     7,
+     9,
+     5,
+     7,
+     2
+    ],
+    "ARI": {
+     "result": 0.14130434782608695,
+     "own": 0.2413617435988305,
+     "entity": -0.018115942028985508,
+     "number": 0.31521739130434784,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.4089249592974493,
+   "single starts, right group: mean, sd": [
+    0.39897959183673465,
+    0.045622029818607836
+   ],
+   "best number of groups (silhouette)": 14,
+   "silhouette": {
+    "2": 0.1483723521232605,
+    "3": 0.17076420783996582,
+    "4": 0.1793348491191864,
+    "5": 0.18233300745487213,
+    "6": 0.17853474617004395,
+    "7": 0.2032027393579483,
+    "8": 0.20992349088191986,
+    "9": 0.21584339439868927,
+    "10": 0.22314880788326263,
+    "11": 0.20909447968006134,
+    "12": 0.22427082061767578,
+    "13": 0.2081804871559143,
+    "14": 0.22711016237735748,
+    "15": 0.20654939115047455,
+    "16": 0.208830788731575
+   },
+   "untrained models, right group": [
+    0.14285714285714285,
+    0.16326530612244897,
+    0.14285714285714285,
+    0.14285714285714285,
+    0.1836734693877551
+   ]
+  },
+  "w0, more numbers": {
+   "model right": 0.6938775510204082,
+   "PCA 10 first": {
+    "n": 98,
+    "right group": 0.40816326530612246,
+    "right group, same questions of wording 0": 0.4489795918367347,
+    "random groups: mean, 95 %": [
+     0.26257142857142857,
+     0.29591836734693877
+    ],
+    "centre distance: mean, max": [
+     1.2964246273040771,
+     2.161686897277832
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     24,
+     13,
+     16,
+     14,
+     11,
+     15,
+     5
+    ],
+    "ARI": {
+     "result": 0.1846736975099584,
+     "own": 0.16651372320013347,
+     "entity": -0.009370558197483636,
+     "number": 0.06297187695756816,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 98,
+    "right group": 0.35714285714285715,
+    "right group, same questions of wording 0": 0.2857142857142857,
+    "random groups: mean, 95 %": [
+     0.2648163265306122,
+     0.29591836734693877
+    ],
+    "centre distance: mean, max": [
+     1.2288258075714111,
+     1.4417225122451782
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     9,
+     15,
+     12,
+     14,
+     24,
+     13,
+     11
+    ],
+    "ARI": {
+     "result": 0.11822906434732913,
+     "own": 0.07425309791518844,
+     "entity": 0.01082278141910596,
+     "number": 0.1166194576416553,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 98,
+    "right group": 0.3877551020408163,
+    "right group, same questions of wording 0": 0.42857142857142855,
+    "random groups: mean, 95 %": [
+     0.26467346938775504,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     1.289400339126587,
+     2.1029598712921143
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     16,
+     20,
+     16,
+     12,
+     13,
+     6,
+     15
+    ],
+    "ARI": {
+     "result": 0.1886316775163646,
+     "own": 0.17749063426955494,
+     "entity": -0.008751789524864266,
+     "number": 0.0489326690131188,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 98,
+    "right group": 0.3979591836734694,
+    "right group, same questions of wording 0": 0.42857142857142855,
+    "random groups: mean, 95 %": [
+     0.2646938775510204,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     1.3473985195159912,
+     1.9226971864700317
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     9,
+     14,
+     15,
+     21,
+     16,
+     7,
+     16
+    ],
+    "ARI": {
+     "result": 0.19414155520939644,
+     "own": 0.17596144477381329,
+     "entity": -0.01774363932606399,
+     "number": 0.06926240186693552,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 98,
+    "right group": 0.41836734693877553,
+    "right group, same questions of wording 0": 0.4489795918367347,
+    "random groups: mean, 95 %": [
+     0.2647551020408163,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     1.2792421579360962,
+     2.0440735816955566
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     6,
+     13,
+     20,
+     15,
+     15,
+     15,
+     14
+    ],
+    "ARI": {
+     "result": 0.2149438161650468,
+     "own": 0.1892384280733741,
+     "entity": -0.016367380857751922,
+     "number": 0.05654375710529035,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 98,
+    "right group": 0.41836734693877553,
+    "right group, same questions of wording 0": 0.46938775510204084,
+    "random groups: mean, 95 %": [
+     0.266,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     1.3167003393173218,
+     2.0440735816955566
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     6,
+     15,
+     20,
+     14,
+     15,
+     15,
+     13
+    ],
+    "ARI": {
+     "result": 0.22545796148426492,
+     "own": 0.19920680805607852,
+     "entity": -0.018119738410954944,
+     "number": 0.05431599738180816,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 98,
+    "right group": 0.3979591836734694,
+    "right group, same questions of wording 0": 0.42857142857142855,
+    "random groups: mean, 95 %": [
+     0.2640204081632653,
+     0.29591836734693877
+    ],
+    "centre distance: mean, max": [
+     1.3060861825942993,
+     2.2450950145721436
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     13,
+     15,
+     21,
+     14,
+     16,
+     14,
+     5
+    ],
+    "ARI": {
+     "result": 0.20904116447909588,
+     "own": 0.1752579426240012,
+     "entity": -0.01124780944887522,
+     "number": 0.05350338636183757,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 98,
+    "right group": 0.37755102040816324,
+    "right group, same questions of wording 0": 0.40816326530612246,
+    "random groups: mean, 95 %": [
+     0.2619183673469388,
+     0.29591836734693877
+    ],
+    "centre distance: mean, max": [
+     1.4180490970611572,
+     2.5317940711975098
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     24,
+     17,
+     19,
+     11,
+     15,
+     3,
+     9
+    ],
+    "ARI": {
+     "result": 0.17065748310047651,
+     "own": 0.16353609158331633,
+     "entity": -0.011252141742888562,
+     "number": 0.07685181286057186,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.8985235805281363,
+   "single starts, right group: mean, sd": [
+    0.40102040816326523,
+    0.025016708943066315
+   ],
+   "best number of groups (silhouette)": 15,
+   "silhouette": {
+    "2": 0.18471921980381012,
+    "3": 0.21516583859920502,
+    "4": 0.23907800018787384,
+    "5": 0.26716387271881104,
+    "6": 0.2696261405944824,
+    "7": 0.2883288860321045,
+    "8": 0.2760946750640869,
+    "9": 0.2972419261932373,
+    "10": 0.31298166513442993,
+    "11": 0.3073396384716034,
+    "12": 0.3106936514377594,
+    "13": 0.3167400062084198,
+    "14": 0.31669023633003235,
+    "15": 0.3179759085178375,
+    "16": 0.3155870735645294
+   },
+   "untrained models, right group": [
+    0.14285714285714285,
+    0.16326530612244897,
+    0.17346938775510204,
+    0.15306122448979592,
+    0.16326530612244897
+   ]
+  },
+  "w0+w1, mixed": {
+   "model right": 0.9081632653061225,
+   "PCA 10 first": {
+    "n": 98,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.2653265306122449,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     0.8172963857650757,
+     1.729166030883789
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     10,
+     6,
+     17,
+     14,
+     13,
+     20,
+     18
+    ],
+    "ARI": {
+     "result": 0.45551817378655507,
+     "own": 0.49339634395329224,
+     "entity": 0.053865443479657674,
+     "number": 0.036552825794015545,
+     "template": -0.017251323999790256
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 98,
+    "right group": 0.5510204081632653,
+    "right group, same questions of wording 0": 0.5510204081632653,
+    "random groups: mean, 95 %": [
+     0.26522448979591845,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     0.6877228617668152,
+     0.9288533329963684
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     8,
+     16,
+     23,
+     13,
+     10,
+     18,
+     10
+    ],
+    "ARI": {
+     "result": 0.3350346303880549,
+     "own": 0.324680804730855,
+     "entity": 0.07419660153382102,
+     "number": 0.01241917364729193,
+     "template": -0.017189097550531753
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 98,
+    "right group": 0.5816326530612245,
+    "right group, same questions of wording 0": 0.5918367346938775,
+    "random groups: mean, 95 %": [
+     0.26348979591836735,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     0.7333438992500305,
+     1.5685155391693115
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     13,
+     9,
+     20,
+     20,
+     17,
+     9,
+     10
+    ],
+    "ARI": {
+     "result": 0.4245835931237196,
+     "own": 0.48835703499260225,
+     "entity": 0.061708381580119355,
+     "number": 0.04442860960185268,
+     "template": -0.016814139957615083
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 98,
+    "right group": 0.5816326530612245,
+    "right group, same questions of wording 0": 0.5918367346938775,
+    "random groups: mean, 95 %": [
+     0.2666326530612245,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     0.716363787651062,
+     1.0359164476394653
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     18,
+     13,
+     15,
+     12,
+     9,
+     17,
+     14
+    ],
+    "ARI": {
+     "result": 0.38420608418039703,
+     "own": 0.4030433020552388,
+     "entity": 0.08342813107775861,
+     "number": 0.07630912627059558,
+     "template": -0.014474955093549641
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 98,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.2659183673469388,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     0.8211843371391296,
+     1.7741061449050903
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     18,
+     10,
+     20,
+     18,
+     14,
+     12,
+     6
+    ],
+    "ARI": {
+     "result": 0.46500373625591573,
+     "own": 0.47875175382278173,
+     "entity": 0.05081308045404405,
+     "number": 0.03700672526064833,
+     "template": -0.0176529448520255
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 98,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.26548979591836736,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     0.8127432465553284,
+     1.729166030883789
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     6,
+     18,
+     10,
+     16,
+     14,
+     20,
+     14
+    ],
+    "ARI": {
+     "result": 0.44841028575515895,
+     "own": 0.4830222481647758,
+     "entity": 0.052930867994706914,
+     "number": 0.03905439719609456,
+     "template": -0.015993078405411428
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 98,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.2636530612244898,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     0.8211844563484192,
+     1.7741061449050903
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     10,
+     18,
+     20,
+     6,
+     14,
+     18,
+     12
+    ],
+    "ARI": {
+     "result": 0.46500373625591573,
+     "own": 0.47875175382278173,
+     "entity": 0.05081308045404405,
+     "number": 0.03700672526064833,
+     "template": -0.0176529448520255
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 98,
+    "right group": 0.6122448979591837,
+    "right group, same questions of wording 0": 0.6122448979591837,
+    "random groups: mean, 95 %": [
+     0.265,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     0.7490957379341125,
+     1.729166030883789
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     20,
+     19,
+     19,
+     14,
+     10,
+     10,
+     6
+    ],
+    "ARI": {
+     "result": 0.45549318364073776,
+     "own": 0.46071396560137834,
+     "entity": 0.05886655445596905,
+     "number": 0.04518977413925289,
+     "template": -0.01716243140270544
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.7310905132907586,
+   "single starts, right group: mean, sd": [
+    0.5612244897959183,
+    0.03487976988427393
+   ],
+   "best number of groups (silhouette)": 9,
+   "silhouette": {
+    "2": 0.17049407958984375,
+    "3": 0.22147978842258453,
+    "4": 0.23053622245788574,
+    "5": 0.2528870701789856,
+    "6": 0.2664744257926941,
+    "7": 0.2685089111328125,
+    "8": 0.281395822763443,
+    "9": 0.28247779607772827,
+    "10": 0.2817169427871704,
+    "11": 0.2713777422904968,
+    "12": 0.2577357292175293,
+    "13": 0.2612880766391754,
+    "14": 0.23939679563045502,
+    "15": 0.26514559984207153,
+    "16": 0.24716778099536896
+   },
+   "untrained models, right group": [
+    0.14285714285714285,
+    0.15306122448979592,
+    0.16326530612244897,
+    0.17346938775510204,
+    0.17346938775510204
+   ]
+  },
+  "w0+w1, wording subtracted": {
+   "model right": 0.9081632653061225,
+   "PCA 10 first": {
+    "n": 98,
+    "right group": 0.5918367346938775,
+    "right group, same questions of wording 0": 0.5918367346938775,
+    "random groups: mean, 95 %": [
+     0.2651224489795918,
+     0.29591836734693877
+    ],
+    "centre distance: mean, max": [
+     0.7630329132080078,
+     1.729166030883789
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     18,
+     18,
+     14,
+     20,
+     10,
+     12,
+     6
+    ],
+    "ARI": {
+     "result": 0.44429420346582216,
+     "own": 0.4651020452485829,
+     "entity": 0.07152261324413764,
+     "number": 0.03700672526064833,
+     "template": -0.0176529448520255
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 98,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": 0.5918367346938775,
+    "random groups: mean, 95 %": [
+     0.26536734693877556,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     0.6761477589607239,
+     0.9345176815986633
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     11,
+     13,
+     15,
+     10,
+     8,
+     22,
+     19
+    ],
+    "ARI": {
+     "result": 0.351101305910401,
+     "own": 0.345667095224343,
+     "entity": 0.0732484076433121,
+     "number": 0.007668220474682418,
+     "template": -0.015957563019702258
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 98,
+    "right group": 0.5816326530612245,
+    "right group, same questions of wording 0": 0.5918367346938775,
+    "random groups: mean, 95 %": [
+     0.26638775510204077,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     0.7295088171958923,
+     1.5729053020477295
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     10,
+     9,
+     20,
+     17,
+     11,
+     20,
+     11
+    ],
+    "ARI": {
+     "result": 0.41965960030718125,
+     "own": 0.490513452674456,
+     "entity": 0.0593288446770132,
+     "number": 0.0489346882646045,
+     "template": -0.016831912467063722
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 98,
+    "right group": 0.5510204081632653,
+    "right group, same questions of wording 0": 0.5510204081632653,
+    "random groups: mean, 95 %": [
+     0.26542857142857146,
+     0.30612244897959184
+    ],
+    "centre distance: mean, max": [
+     0.7251276969909668,
+     0.9940472841262817
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     10,
+     16,
+     16,
+     18,
+     12,
+     16,
+     10
+    ],
+    "ARI": {
+     "result": 0.3680550472146988,
+     "own": 0.3729895053447447,
+     "entity": 0.09113534880316229,
+     "number": 0.09113534880316229,
+     "template": -0.017848636222592248
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 98,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.2627551020408163,
+     0.29591836734693877
+    ],
+    "centre distance: mean, max": [
+     0.8168854117393494,
+     1.729166030883789
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     17,
+     18,
+     10,
+     20,
+     13,
+     14,
+     6
+    ],
+    "ARI": {
+     "result": 0.45551817378655507,
+     "own": 0.49339634395329224,
+     "entity": 0.053865443479657674,
+     "number": 0.036552825794015545,
+     "template": -0.017251323999790256
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 98,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.26446938775510204,
+     0.29591836734693877
+    ],
+    "centre distance: mean, max": [
+     0.8168854117393494,
+     1.729166030883789
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     14,
+     20,
+     13,
+     17,
+     18,
+     10,
+     6
+    ],
+    "ARI": {
+     "result": 0.45551817378655507,
+     "own": 0.49339634395329224,
+     "entity": 0.053865443479657674,
+     "number": 0.036552825794015545,
+     "template": -0.017251323999790256
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 98,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.2630408163265306,
+     0.29591836734693877
+    ],
+    "centre distance: mean, max": [
+     0.8211843371391296,
+     1.7741061449050903
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     10,
+     18,
+     20,
+     18,
+     6,
+     14,
+     12
+    ],
+    "ARI": {
+     "result": 0.46500373625591573,
+     "own": 0.47875175382278173,
+     "entity": 0.05081308045404405,
+     "number": 0.03700672526064833,
+     "template": -0.0176529448520255
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 98,
+    "right group": 0.6122448979591837,
+    "right group, same questions of wording 0": 0.6122448979591837,
+    "random groups: mean, 95 %": [
+     0.26346938775510204,
+     0.29591836734693877
+    ],
+    "centre distance: mean, max": [
+     0.7517399191856384,
+     1.729166030883789
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     20,
+     20,
+     14,
+     18,
+     10,
+     10,
+     6
+    ],
+    "ARI": {
+     "result": 0.4566879205270018,
+     "own": 0.47033612804647756,
+     "entity": 0.06030929650896537,
+     "number": 0.04664106809455032,
+     "template": -0.017581803008655455
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.7689930984683321,
+   "single starts, right group: mean, sd": [
+    0.5734693877551021,
+    0.03665703690470546
+   ],
+   "best number of groups (silhouette)": 16,
+   "silhouette": {
+    "2": 0.1889265924692154,
+    "3": 0.24061229825019836,
+    "4": 0.2640986740589142,
+    "5": 0.29553303122520447,
+    "6": 0.31556054949760437,
+    "7": 0.3221285343170166,
+    "8": 0.34226447343826294,
+    "9": 0.3569050133228302,
+    "10": 0.36201080679893494,
+    "11": 0.3678090274333954,
+    "12": 0.37645506858825684,
+    "13": 0.37656310200691223,
+    "14": 0.3735611140727997,
+    "15": 0.37199297547340393,
+    "16": 0.376567542552948
+   },
+   "untrained models, right group": [
+    0.14285714285714285,
+    0.1836734693877551,
+    0.16326530612244897,
+    0.1836734693877551,
+    0.14285714285714285
+   ]
+  },
+  "w0+w1, more numbers, wording subtracted": {
+   "model right": 0.6632653061224489,
+   "PCA 10 first": {
+    "n": 196,
+    "right group": 0.3877551020408163,
+    "right group, same questions of wording 0": 0.40816326530612246,
+    "random groups: mean, 95 %": [
+     0.22638775510204082,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.3931595087051392,
+     2.391533613204956
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     28,
+     34,
+     22,
+     26,
+     31,
+     46,
+     9
+    ],
+    "ARI": {
+     "result": 0.19154897327689563,
+     "own": 0.1871413762905929,
+     "entity": 0.02535244413207949,
+     "number": 0.08968947071590928,
+     "template": -0.008554958498972101
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 196,
+    "right group": 0.3112244897959184,
+    "right group, same questions of wording 0": 0.3469387755102041,
+    "random groups: mean, 95 %": [
+     0.2284081632653061,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.3045679330825806,
+     1.5618093013763428
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     22,
+     27,
+     33,
+     31,
+     36,
+     27,
+     20
+    ],
+    "ARI": {
+     "result": 0.10224811660444043,
+     "own": 0.10659041687952385,
+     "entity": 0.05086164516429056,
+     "number": 0.1515837104072398,
+     "template": -0.0077644234912864355
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 196,
+    "right group": 0.34183673469387754,
+    "right group, same questions of wording 0": 0.32653061224489793,
+    "random groups: mean, 95 %": [
+     0.22748979591836735,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.366782307624817,
+     2.1472818851470947
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     24,
+     37,
+     30,
+     33,
+     23,
+     31,
+     18
+    ],
+    "ARI": {
+     "result": 0.16273779846724548,
+     "own": 0.18459860567559422,
+     "entity": 0.03293636886617162,
+     "number": 0.0983368962643574,
+     "template": -0.008168295765134025
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 196,
+    "right group": 0.37755102040816324,
+    "right group, same questions of wording 0": 0.40816326530612246,
+    "random groups: mean, 95 %": [
+     0.22674489795918368,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.42291259765625,
+     1.9487718343734741
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     14,
+     32,
+     33,
+     27,
+     28,
+     41,
+     21
+    ],
+    "ARI": {
+     "result": 0.19815806270923705,
+     "own": 0.18751466244358947,
+     "entity": 0.019500566649732307,
+     "number": 0.08839779005524862,
+     "template": -0.008325146077873727
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 196,
+    "right group": 0.413265306122449,
+    "right group, same questions of wording 0": 0.46938775510204084,
+    "random groups: mean, 95 %": [
+     0.2265714285714286,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.3646081686019897,
+     1.9487718343734741
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     25,
+     46,
+     33,
+     14,
+     26,
+     30,
+     22
+    ],
+    "ARI": {
+     "result": 0.2078252605467051,
+     "own": 0.18997160005260058,
+     "entity": 0.020199416890836167,
+     "number": 0.09704678107849116,
+     "template": -0.008601675630111789
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 196,
+    "right group": 0.4030612244897959,
+    "right group, same questions of wording 0": 0.4489795918367347,
+    "random groups: mean, 95 %": [
+     0.22812244897959186,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.3681813478469849,
+     1.9487718343734741
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     33,
+     43,
+     28,
+     25,
+     25,
+     28,
+     14
+    ],
+    "ARI": {
+     "result": 0.21345718228447938,
+     "own": 0.19316292380899733,
+     "entity": 0.02052360246830005,
+     "number": 0.09082867454532588,
+     "template": -0.008533040890943838
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 196,
+    "right group": 0.39285714285714285,
+    "right group, same questions of wording 0": 0.4489795918367347,
+    "random groups: mean, 95 %": [
+     0.22621428571428573,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.4158897399902344,
+     2.346388578414917
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     23,
+     48,
+     29,
+     30,
+     28,
+     28,
+     10
+    ],
+    "ARI": {
+     "result": 0.20589611903041033,
+     "own": 0.1925505312842976,
+     "entity": 0.01839074604150017,
+     "number": 0.09217757537365817,
+     "template": -0.008139202334473173
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 196,
+    "right group": 0.3826530612244898,
+    "right group, same questions of wording 0": 0.4489795918367347,
+    "random groups: mean, 95 %": [
+     0.2265204081632653,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.4087151288986206,
+     2.110145330429077
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 0,
+    "group sizes": [
+     40,
+     34,
+     41,
+     28,
+     20,
+     22,
+     11
+    ],
+    "ARI": {
+     "result": 0.19914247915969333,
+     "own": 0.19089804017247,
+     "entity": 0.022601571590238928,
+     "number": 0.09776177000257268,
+     "template": -0.00856364973056819
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.8822387746160861,
+   "single starts, right group: mean, sd": [
+    0.39362244897959175,
+    0.028969293263952672
+   ],
+   "best number of groups (silhouette)": 14,
+   "silhouette": {
+    "2": 0.20283402502536774,
+    "3": 0.2258857935667038,
+    "4": 0.2534291446208954,
+    "5": 0.2852267324924469,
+    "6": 0.2901431620121002,
+    "7": 0.30129748582839966,
+    "8": 0.301336407661438,
+    "9": 0.3152896761894226,
+    "10": 0.3113682270050049,
+    "11": 0.3129976987838745,
+    "12": 0.32697463035583496,
+    "13": 0.3273487389087677,
+    "14": 0.33513784408569336,
+    "15": 0.3271283507347107,
+    "16": 0.3265340328216553
+   },
+   "untrained models, right group": [
+    0.14285714285714285,
+    0.1683673469387755,
+    0.16326530612244897,
+    0.15306122448979592,
+    0.16326530612244897
+   ]
+  },
+  "w0+w1+w2, wording subtracted": {
+   "model right": 0.8299319727891157,
+   "PCA 10 first": {
+    "n": 147,
+    "right group": 0.564625850340136,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.2408843537414966,
+     0.272108843537415
+    ],
+    "centre distance: mean, max": [
+     0.8319047689437866,
+     1.831351399421692
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     18,
+     14,
+     27,
+     30,
+     22,
+     27,
+     9
+    ],
+    "ARI": {
+     "result": 0.46371510474996663,
+     "own": 0.40224938373258823,
+     "entity": 0.07218962877721495,
+     "number": 0.056438603881759426,
+     "template": -0.01994349677315695
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 147,
+    "right group": 0.5510204081632653,
+    "right group, same questions of wording 0": 0.5306122448979592,
+    "random groups: mean, 95 %": [
+     0.24100680272108843,
+     0.2653061224489796
+    ],
+    "centre distance: mean, max": [
+     0.7000514268875122,
+     0.9825161099433899
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     19,
+     14,
+     16,
+     25,
+     18,
+     26,
+     29
+    ],
+    "ARI": {
+     "result": 0.33485717888895894,
+     "own": 0.25826333357326875,
+     "entity": 0.057138953696113666,
+     "number": 0.024917502154402336,
+     "template": -0.0014021180071049633
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 147,
+    "right group": 0.5306122448979592,
+    "right group, same questions of wording 0": 0.5510204081632653,
+    "random groups: mean, 95 %": [
+     0.24276190476190476,
+     0.272108843537415
+    ],
+    "centre distance: mean, max": [
+     0.7841948866844177,
+     1.5783915519714355
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     15,
+     26,
+     30,
+     22,
+     18,
+     13,
+     23
+    ],
+    "ARI": {
+     "result": 0.3710651661868621,
+     "own": 0.3885232565145154,
+     "entity": 0.08372677309604816,
+     "number": 0.08831196021983774,
+     "template": -0.018899556967991275
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 147,
+    "right group": 0.564625850340136,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.24164625850340138,
+     0.272108843537415
+    ],
+    "centre distance: mean, max": [
+     0.7163385152816772,
+     1.00230073928833
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     17,
+     22,
+     14,
+     23,
+     25,
+     27,
+     19
+    ],
+    "ARI": {
+     "result": 0.3724351529229578,
+     "own": 0.36006687880912575,
+     "entity": 0.09988385598141696,
+     "number": 0.09988385598141696,
+     "template": -0.015790772267456205
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 147,
+    "right group": 0.5578231292517006,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.2401496598639456,
+     0.272108843537415
+    ],
+    "centre distance: mean, max": [
+     0.8350731134414673,
+     1.831351399421692
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     28,
+     27,
+     14,
+     9,
+     29,
+     22,
+     18
+    ],
+    "ARI": {
+     "result": 0.45141558895491085,
+     "own": 0.41952885611501356,
+     "entity": 0.07543639615930259,
+     "number": 0.05967678927565434,
+     "template": -0.01962543606500298
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 147,
+    "right group": 0.5986394557823129,
+    "right group, same questions of wording 0": 0.6122448979591837,
+    "random groups: mean, 95 %": [
+     0.23906122448979591,
+     0.2653061224489796
+    ],
+    "centre distance: mean, max": [
+     0.7635838389396667,
+     1.7287299633026123
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     15,
+     28,
+     14,
+     29,
+     9,
+     31,
+     21
+    ],
+    "ARI": {
+     "result": 0.44137853990951237,
+     "own": 0.39979370306939765,
+     "entity": 0.0855214717695866,
+     "number": 0.06772861836259032,
+     "template": -0.01945173588064799
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 147,
+    "right group": 0.5578231292517006,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.24021768707482993,
+     0.272108843537415
+    ],
+    "centre distance: mean, max": [
+     0.8331094980239868,
+     1.831351399421692
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     18,
+     28,
+     27,
+     29,
+     20,
+     16,
+     9
+    ],
+    "ARI": {
+     "result": 0.4390754569082883,
+     "own": 0.41036158957729707,
+     "entity": 0.0799331655596353,
+     "number": 0.059604356615371924,
+     "template": -0.01869340536337862
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 147,
+    "right group": 0.5374149659863946,
+    "right group, same questions of wording 0": 0.5510204081632653,
+    "random groups: mean, 95 %": [
+     0.24006802721088433,
+     0.2653061224489796
+    ],
+    "centre distance: mean, max": [
+     0.8612356781959534,
+     1.8879281282424927
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     31,
+     30,
+     28,
+     21,
+     14,
+     15,
+     8
+    ],
+    "ARI": {
+     "result": 0.35642224533694195,
+     "own": 0.35653643984493405,
+     "entity": 0.10208739383779526,
+     "number": 0.09840138149722792,
+     "template": -0.019371121114455426
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.9553976241053759,
+   "single starts, right group: mean, sd": [
+    0.5476190476190476,
+    0.034298839831539134
+   ],
+   "best number of groups (silhouette)": 15,
+   "silhouette": {
+    "2": 0.18031930923461914,
+    "3": 0.23062486946582794,
+    "4": 0.24683153629302979,
+    "5": 0.25889068841934204,
+    "6": 0.27349400520324707,
+    "7": 0.29209446907043457,
+    "8": 0.30145514011383057,
+    "9": 0.3016592562198639,
+    "10": 0.2948031723499298,
+    "11": 0.30321767926216125,
+    "12": 0.30344727635383606,
+    "13": 0.30401116609573364,
+    "14": 0.314385324716568,
+    "15": 0.3300812542438507,
+    "16": 0.3129112720489502
+   },
+   "untrained models, right group": [
+    0.14285714285714285,
+    0.1564625850340136,
+    0.1564625850340136,
+    0.14285714285714285,
+    0.16326530612244897
+   ]
+  },
+  "all four, mixed": {
+   "model right": 0.6632653061224489,
+   "PCA 10 first": {
+    "n": 196,
+    "right group": 0.30612244897959184,
+    "right group, same questions of wording 0": 0.46938775510204084,
+    "random groups: mean, 95 %": [
+     0.22465306122448975,
+     0.24489795918367346
+    ],
+    "centre distance: mean, max": [
+     1.6134051084518433,
+     2.190067768096924
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     49,
+     26,
+     49,
+     21,
+     21,
+     12,
+     18
+    ],
+    "ARI": {
+     "result": 0.07092440870907327,
+     "own": 0.11732416850490998,
+     "entity": 0.009858407403566352,
+     "number": -0.0012445019247076335,
+     "template": 0.6242665973005
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 196,
+    "right group": 0.2755102040816326,
+    "right group, same questions of wording 0": 0.32653061224489793,
+    "random groups: mean, 95 %": [
+     0.22654081632653061,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.552262544631958,
+     2.180100202560425
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     23,
+     49,
+     25,
+     33,
+     20,
+     22,
+     24
+    ],
+    "ARI": {
+     "result": 0.0690027925412125,
+     "own": 0.09400674225100238,
+     "entity": 0.009194795835639003,
+     "number": -0.0025158608619558083,
+     "template": 0.522222387548916
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 196,
+    "right group": 0.3010204081632653,
+    "right group, same questions of wording 0": 0.40816326530612246,
+    "random groups: mean, 95 %": [
+     0.22585714285714287,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.544486403465271,
+     2.141744375228882
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     22,
+     49,
+     29,
+     41,
+     20,
+     17,
+     18
+    ],
+    "ARI": {
+     "result": 0.08541605133006969,
+     "own": 0.10066757486523768,
+     "entity": 0.0004524687827961314,
+     "number": -0.0028153613151759285,
+     "template": 0.5283212879722663
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 196,
+    "right group": 0.30612244897959184,
+    "right group, same questions of wording 0": 0.40816326530612246,
+    "random groups: mean, 95 %": [
+     0.22679591836734692,
+     0.25510204081632654
+    ],
+    "centre distance: mean, max": [
+     1.5732859373092651,
+     2.180100202560425
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     49,
+     31,
+     24,
+     24,
+     22,
+     21,
+     25
+    ],
+    "ARI": {
+     "result": 0.09806123502684841,
+     "own": 0.12105132285968938,
+     "entity": 0.008286864931846345,
+     "number": 0.007447852127220157,
+     "template": 0.5156266301026872
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 196,
+    "right group": 0.30612244897959184,
+    "right group, same questions of wording 0": 0.46938775510204084,
+    "random groups: mean, 95 %": [
+     0.2245714285714286,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.6210715770721436,
+     2.190067768096924
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     26,
+     49,
+     49,
+     22,
+     12,
+     20,
+     18
+    ],
+    "ARI": {
+     "result": 0.082357139153799,
+     "own": 0.1130792205631911,
+     "entity": 0.0030620118393724707,
+     "number": 0.00147610929308394,
+     "template": 0.6241399158520402
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 196,
+    "right group": 0.30612244897959184,
+    "right group, same questions of wording 0": 0.46938775510204084,
+    "random groups: mean, 95 %": [
+     0.2250204081632653,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.6210715770721436,
+     2.190067768096924
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     49,
+     20,
+     12,
+     26,
+     18,
+     49,
+     22
+    ],
+    "ARI": {
+     "result": 0.082357139153799,
+     "own": 0.1130792205631911,
+     "entity": 0.0030620118393724707,
+     "number": 0.00147610929308394,
+     "template": 0.6241399158520402
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 196,
+    "right group": 0.30612244897959184,
+    "right group, same questions of wording 0": 0.46938775510204084,
+    "random groups: mean, 95 %": [
+     0.2249387755102041,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.621071457862854,
+     2.190067768096924
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     22,
+     49,
+     12,
+     26,
+     49,
+     20,
+     18
+    ],
+    "ARI": {
+     "result": 0.082357139153799,
+     "own": 0.1130792205631911,
+     "entity": 0.0030620118393724707,
+     "number": 0.00147610929308394,
+     "template": 0.6241399158520402
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 196,
+    "right group": 0.32653061224489793,
+    "right group, same questions of wording 0": 0.5102040816326531,
+    "random groups: mean, 95 %": [
+     0.22477551020408162,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     1.6054686307907104,
+     2.1315107345581055
+    ],
+    "different names (own answer)": 4,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     30,
+     21,
+     49,
+     49,
+     12,
+     18,
+     17
+    ],
+    "ARI": {
+     "result": 0.07806174780144082,
+     "own": 0.11162548758466082,
+     "entity": 0.0054743971790467754,
+     "number": 0.0054743971790467754,
+     "template": 0.6253386362326359
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.9487399975215326,
+   "single starts, right group: mean, sd": [
+    0.3091836734693877,
+    0.018163325649497276
+   ],
+   "best number of groups (silhouette)": 8,
+   "silhouette": {
+    "2": 0.3221161961555481,
+    "3": 0.34976726770401,
+    "4": 0.3647330105304718,
+    "5": 0.38485008478164673,
+    "6": 0.3868279457092285,
+    "7": 0.39730018377304077,
+    "8": 0.4034065008163452,
+    "9": 0.37721776962280273,
+    "10": 0.37996137142181396,
+    "11": 0.3766924738883972,
+    "12": 0.3749045431613922,
+    "13": 0.370737224817276,
+    "14": 0.36339908838272095,
+    "15": 0.36205631494522095,
+    "16": 0.3565210700035095
+   },
+   "untrained models, right group": [
+    0.14285714285714285,
+    0.14285714285714285,
+    0.14285714285714285,
+    0.15306122448979592,
+    0.14795918367346939
+   ]
+  },
+  "all four, wording subtracted": {
+   "model right": 0.6632653061224489,
+   "PCA 10 first": {
+    "n": 196,
+    "right group": 0.4387755102040816,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.22536734693877553,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     0.8995509743690491,
+     1.2299314737319946
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     26,
+     29,
+     59,
+     18,
+     14,
+     22,
+     28
+    ],
+    "ARI": {
+     "result": 0.20235272521454467,
+     "own": 0.22231181632479488,
+     "entity": 0.03848801456303254,
+     "number": 0.03212433647947867,
+     "template": 0.26907441585543856
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 196,
+    "right group": 0.4336734693877551,
+    "right group, same questions of wording 0": 0.5510204081632653,
+    "random groups: mean, 95 %": [
+     0.2239591836734694,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     0.853621780872345,
+     1.1764380931854248
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     24,
+     64,
+     12,
+     33,
+     29,
+     19,
+     15
+    ],
+    "ARI": {
+     "result": 0.1695271515458394,
+     "own": 0.18645294702116524,
+     "entity": 0.023716020089141147,
+     "number": 0.009938590345201156,
+     "template": 0.24640617325928443
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 196,
+    "right group": 0.4336734693877551,
+    "right group, same questions of wording 0": 0.5918367346938775,
+    "random groups: mean, 95 %": [
+     0.2271326530612245,
+     0.25510204081632654
+    ],
+    "centre distance: mean, max": [
+     0.8357750773429871,
+     1.2531988620758057
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 7,
+    "group sizes": [
+     27,
+     56,
+     21,
+     29,
+     27,
+     20,
+     16
+    ],
+    "ARI": {
+     "result": 0.19419980927806138,
+     "own": 0.23415010426604713,
+     "entity": 0.034174130376520014,
+     "number": 0.034174130376520014,
+     "template": 0.27380673841834346
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 196,
+    "right group": 0.42346938775510207,
+    "right group, same questions of wording 0": 0.5306122448979592,
+    "random groups: mean, 95 %": [
+     0.22576530612244897,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     0.969824492931366,
+     1.2161481380462646
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     61,
+     27,
+     19,
+     18,
+     24,
+     23,
+     24
+    ],
+    "ARI": {
+     "result": 0.17291488582244474,
+     "own": 0.13864308541848475,
+     "entity": 0.046312126022713396,
+     "number": 0.07647453901575284,
+     "template": 0.19586014120822187
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 196,
+    "right group": 0.4387755102040816,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.2254591836734694,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     0.9094730019569397,
+     1.2299314737319946
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     25,
+     18,
+     22,
+     60,
+     28,
+     13,
+     30
+    ],
+    "ARI": {
+     "result": 0.19383059188043925,
+     "own": 0.21224069865525763,
+     "entity": 0.04140277334791392,
+     "number": 0.03587430324569797,
+     "template": 0.2675990339905562
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 196,
+    "right group": 0.45918367346938777,
+    "right group, same questions of wording 0": 0.5918367346938775,
+    "random groups: mean, 95 %": [
+     0.22483673469387755,
+     0.24489795918367346
+    ],
+    "centre distance: mean, max": [
+     0.9342178702354431,
+     1.3997431993484497
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     25,
+     67,
+     28,
+     12,
+     20,
+     23,
+     21
+    ],
+    "ARI": {
+     "result": 0.18399372302863867,
+     "own": 0.23582559947885365,
+     "entity": 0.02794774655557052,
+     "number": 0.03974634477670494,
+     "template": 0.2383434080937047
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 196,
+    "right group": 0.4642857142857143,
+    "right group, same questions of wording 0": 0.5918367346938775,
+    "random groups: mean, 95 %": [
+     0.2221938775510204,
+     0.24489795918367346
+    ],
+    "centre distance: mean, max": [
+     0.9088068008422852,
+     1.2161481380462646
+    ],
+    "different names (own answer)": 6,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     29,
+     74,
+     14,
+     18,
+     24,
+     25,
+     12
+    ],
+    "ARI": {
+     "result": 0.17173393834749945,
+     "own": 0.19729038296843412,
+     "entity": 0.026430444223866364,
+     "number": 0.04847898437695496,
+     "template": 0.20504697974305702
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 196,
+    "right group": 0.4336734693877551,
+    "right group, same questions of wording 0": 0.5714285714285714,
+    "random groups: mean, 95 %": [
+     0.2224183673469388,
+     0.24489795918367346
+    ],
+    "centre distance: mean, max": [
+     0.923279345035553,
+     1.3091791868209839
+    ],
+    "different names (own answer)": 5,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     31,
+     28,
+     70,
+     15,
+     28,
+     14,
+     10
+    ],
+    "ARI": {
+     "result": 0.17329881510633552,
+     "own": 0.20367247865542712,
+     "entity": 0.034200147370620174,
+     "number": 0.049981790411875476,
+     "template": 0.22440805993068957
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.7726285127427179,
+   "single starts, right group: mean, sd": [
+    0.4433673469387755,
+    0.02719465591976243
+   ],
+   "best number of groups (silhouette)": 16,
+   "silhouette": {
+    "2": 0.16281947493553162,
+    "3": 0.1734384000301361,
+    "4": 0.22048339247703552,
+    "5": 0.2005113810300827,
+    "6": 0.23820951581001282,
+    "7": 0.24230119585990906,
+    "8": 0.26637646555900574,
+    "9": 0.27551189064979553,
+    "10": 0.30659377574920654,
+    "11": 0.30913540720939636,
+    "12": 0.3182365596294403,
+    "13": 0.3248836100101471,
+    "14": 0.31485316157341003,
+    "15": 0.33185628056526184,
+    "16": 0.3333261013031006
+   },
+   "untrained models, right group": [
+    0.16326530612244897,
+    0.14795918367346939,
+    0.15816326530612246,
+    0.14795918367346939,
+    0.15816326530612246
+   ]
+  },
+  "outputs, w0": {
+   "n": 49,
+   "right group": 0.9387755102040817,
+   "right group, same questions of wording 0": 0.9387755102040817,
+   "random groups: mean, 95 %": [
+    0.3186530612244898,
+    0.3673469387755102
+   ],
+   "centre distance: mean, max": [
+    0.07912414520978928,
+    0.43131935596466064
+   ],
+   "different names (own answer)": 7,
+   "order, names from own answer": 7,
+   "order, names from matching": 7,
+   "group sizes": [
+    7,
+    10,
+    7,
+    7,
+    7,
+    7,
+    4
+   ],
+   "ARI": {
+    "result": 0.875,
+    "own": 0.9520908543922985,
+    "entity": -0.125,
+    "number": -0.125,
+    "template": 0.0
+   },
+   "good enough": true,
+   "agrees with own answer": 0.9795918367346939
+  },
+  "outputs, w1": {
+   "n": 49,
+   "right group": 0.9183673469387755,
+   "right group, same questions of wording 0": 0.9183673469387755,
+   "random groups: mean, 95 %": [
+    0.3246122448979592,
+    0.3877551020408163
+   ],
+   "centre distance: mean, max": [
+    0.08478110283613205,
+    0.27753153443336487
+   ],
+   "different names (own answer)": 7,
+   "order, names from own answer": 7,
+   "order, names from matching": 7,
+   "group sizes": [
+    7,
+    7,
+    7,
+    8,
+    5,
+    8,
+    7
+   ],
+   "ARI": {
+    "result": 0.8188824662813102,
+    "own": 0.9578527583375689,
+    "entity": -0.12138728323699421,
+    "number": -0.12909441233140656,
+    "template": 0.0
+   },
+   "good enough": true,
+   "agrees with own answer": 0.9795918367346939
+  }
+ },
+ "months": {
+  "w0": {
+   "model right": 0.9880952380952381,
+   "PCA 10 first": {
+    "n": 84,
+    "right group": 0.75,
+    "right group, same questions of wording 0": 0.75,
+    "random groups: mean, 95 %": [
+     0.2681190476190476,
+     0.30952380952380953
+    ],
+    "centre distance: mean, max": [
+     0.28634190559387207,
+     1.094122052192688
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 9,
+    "group sizes": [
+     5,
+     6,
+     7,
+     9,
+     7,
+     7,
+     7,
+     7,
+     12,
+     5,
+     5,
+     7
+    ],
+    "ARI": {
+     "result": 0.6601652646467654,
+     "own": 0.6586985062795709,
+     "entity": -0.015384997146331174,
+     "number": -0.018654884634266077,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 84,
+    "right group": 0.6071428571428571,
+    "right group, same questions of wording 0": 0.6071428571428571,
+    "random groups: mean, 95 %": [
+     0.26383333333333336,
+     0.2976190476190476
+    ],
+    "centre distance: mean, max": [
+     0.5440084338188171,
+     1.5562714338302612
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 7,
+    "group sizes": [
+     7,
+     14,
+     7,
+     5,
+     5,
+     7,
+     2,
+     4,
+     6,
+     4,
+     15,
+     8
+    ],
+    "ARI": {
+     "result": 0.5413749133129013,
+     "own": 0.5216677711250265,
+     "entity": 0.006621775799199123,
+     "number": -0.04913152209047141,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 84,
+    "right group": 0.9285714285714286,
+    "right group, same questions of wording 0": 0.9285714285714286,
+    "random groups: mean, 95 %": [
+     0.2679047619047619,
+     0.30952380952380953
+    ],
+    "centre distance: mean, max": [
+     0.12880830466747284,
+     0.3996519446372986
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 8,
+    "order, names from matching": 8,
+    "group sizes": [
+     7,
+     10,
+     8,
+     6,
+     7,
+     7,
+     5,
+     7,
+     4,
+     7,
+     8,
+     8
+    ],
+    "ARI": {
+     "result": 0.851677531398656,
+     "own": 0.8248301985214679,
+     "entity": -0.059147768744808836,
+     "number": -0.08867934912219552,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 84,
+    "right group": 0.7976190476190477,
+    "right group, same questions of wording 0": 0.7976190476190477,
+    "random groups: mean, 95 %": [
+     0.2687619047619047,
+     0.2976190476190476
+    ],
+    "centre distance: mean, max": [
+     0.2635834813117981,
+     0.7200506329536438
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 7,
+    "order, names from matching": 7,
+    "group sizes": [
+     6,
+     8,
+     8,
+     7,
+     7,
+     6,
+     10,
+     8,
+     7,
+     5,
+     7,
+     5
+    ],
+    "ARI": {
+     "result": 0.6666498269721387,
+     "own": 0.6442212213738625,
+     "entity": -0.03359519058324282,
+     "number": -0.03923587490117487,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 84,
+    "right group": 0.8333333333333334,
+    "right group, same questions of wording 0": 0.8333333333333334,
+    "random groups: mean, 95 %": [
+     0.268,
+     0.2976190476190476
+    ],
+    "centre distance: mean, max": [
+     0.2170596867799759,
+     0.733795166015625
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     6,
+     7,
+     8,
+     7,
+     5,
+     7,
+     6,
+     7,
+     7,
+     9,
+     11,
+     4
+    ],
+    "ARI": {
+     "result": 0.7142643316868732,
+     "own": 0.6878933306770357,
+     "entity": -0.006286484059272564,
+     "number": -0.04173963806187974,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 84,
+    "right group": 0.7976190476190477,
+    "right group, same questions of wording 0": 0.7976190476190477,
+    "random groups: mean, 95 %": [
+     0.26642857142857146,
+     0.2976190476190476
+    ],
+    "centre distance: mean, max": [
+     0.2563699185848236,
+     0.7100788354873657
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 8,
+    "group sizes": [
+     7,
+     10,
+     6,
+     8,
+     7,
+     7,
+     6,
+     5,
+     9,
+     7,
+     8,
+     4
+    ],
+    "ARI": {
+     "result": 0.6731873698994307,
+     "own": 0.6509050332077982,
+     "entity": -0.0137436360444411,
+     "number": -0.034594475866234695,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 84,
+    "right group": 0.7976190476190477,
+    "right group, same questions of wording 0": 0.7976190476190477,
+    "random groups: mean, 95 %": [
+     0.267,
+     0.2976190476190476
+    ],
+    "centre distance: mean, max": [
+     0.26003554463386536,
+     0.7781159281730652
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     9,
+     7,
+     8,
+     5,
+     7,
+     8,
+     7,
+     5,
+     6,
+     7,
+     6,
+     9
+    ],
+    "ARI": {
+     "result": 0.6807530745483071,
+     "own": 0.6582595485223591,
+     "entity": -0.029151272837694215,
+     "number": -0.04193049624503019,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 84,
+    "right group": 0.8095238095238095,
+    "right group, same questions of wording 0": 0.8095238095238095,
+    "random groups: mean, 95 %": [
+     0.2673809523809524,
+     0.30952380952380953
+    ],
+    "centre distance: mean, max": [
+     0.259549081325531,
+     0.6617361903190613
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 10,
+    "order, names from matching": 10,
+    "group sizes": [
+     11,
+     10,
+     7,
+     10,
+     7,
+     5,
+     7,
+     7,
+     6,
+     4,
+     5,
+     5
+    ],
+    "ARI": {
+     "result": 0.6500637317384057,
+     "own": 0.6730017863406119,
+     "entity": -0.005049514658299834,
+     "number": -0.03626456897484935,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.7145540135125247,
+   "single starts, right group: mean, sd": [
+    0.8023809523809525,
+    0.030995728274416896
+   ],
+   "best number of groups (silhouette)": 16,
+   "silhouette": {
+    "2": 0.16782380640506744,
+    "3": 0.19068874418735504,
+    "4": 0.21426525712013245,
+    "5": 0.24962906539440155,
+    "6": 0.2899206876754761,
+    "7": 0.3137342035770416,
+    "8": 0.35932454466819763,
+    "9": 0.3740566372871399,
+    "10": 0.38283947110176086,
+    "11": 0.4154558777809143,
+    "12": 0.42377179861068726,
+    "13": 0.4304982125759125,
+    "14": 0.4458646774291992,
+    "15": 0.45321083068847656,
+    "16": 0.4639306664466858
+   },
+   "untrained models, right group": [
+    0.16666666666666666,
+    0.16666666666666666,
+    0.14285714285714285,
+    0.14285714285714285,
+    0.14285714285714285
+   ]
+  },
+  "w1": {
+   "model right": 0.9047619047619048,
+   "PCA 10 first": {
+    "n": 84,
+    "right group": 0.7976190476190477,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.2706190476190476,
+     0.30952380952380953
+    ],
+    "centre distance: mean, max": [
+     0.2227078229188919,
+     0.714188814163208
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     8,
+     7,
+     8,
+     7,
+     7,
+     7,
+     7,
+     5,
+     8,
+     6,
+     7,
+     7
+    ],
+    "ARI": {
+     "result": 0.6772741225826256,
+     "own": 0.605130541034929,
+     "entity": -0.031873529110815514,
+     "number": -0.0243875319669397,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 84,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.2659047619047619,
+     0.30952380952380953
+    ],
+    "centre distance: mean, max": [
+     0.5108547210693359,
+     0.849314272403717
+    ],
+    "different names (own answer)": 9,
+    "order, names from own answer": null,
+    "order, names from matching": 12,
+    "group sizes": [
+     8,
+     3,
+     5,
+     8,
+     7,
+     10,
+     13,
+     7,
+     7,
+     4,
+     7,
+     5
+    ],
+    "ARI": {
+     "result": 0.4260468689973108,
+     "own": 0.39223877352787345,
+     "entity": -0.0044179792547061085,
+     "number": -0.043448840770682715,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 84,
+    "right group": 0.5952380952380952,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.2683809523809524,
+     0.29821428571428515
+    ],
+    "centre distance: mean, max": [
+     0.5070999264717102,
+     1.3788918256759644
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 7,
+    "group sizes": [
+     8,
+     6,
+     9,
+     8,
+     7,
+     4,
+     13,
+     8,
+     4,
+     7,
+     4,
+     6
+    ],
+    "ARI": {
+     "result": 0.4622376946136737,
+     "own": 0.49142782895321724,
+     "entity": 0.004738419882023015,
+     "number": -0.027220374146009942,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 84,
+    "right group": 0.6904761904761905,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.2661428571428571,
+     0.2976190476190476
+    ],
+    "centre distance: mean, max": [
+     0.43806877732276917,
+     1.2999086380004883
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 7,
+    "group sizes": [
+     6,
+     14,
+     5,
+     6,
+     7,
+     9,
+     6,
+     6,
+     8,
+     7,
+     6,
+     4
+    ],
+    "ARI": {
+     "result": 0.5746059375302195,
+     "own": 0.5271868097299441,
+     "entity": -0.019340489314379653,
+     "number": -0.03612690918195801,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 84,
+    "right group": 0.7976190476190477,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.2696666666666666,
+     0.30952380952380953
+    ],
+    "centre distance: mean, max": [
+     0.26471415162086487,
+     0.8506380319595337
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     4,
+     7,
+     11,
+     7,
+     9,
+     6,
+     7,
+     7,
+     7,
+     7,
+     5,
+     7
+    ],
+    "ARI": {
+     "result": 0.7033862301636886,
+     "own": 0.6079497479270667,
+     "entity": -0.014294639510183681,
+     "number": -0.03835266185736463,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 84,
+    "right group": 0.8095238095238095,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.2694047619047619,
+     0.30952380952380953
+    ],
+    "centre distance: mean, max": [
+     0.2658000886440277,
+     0.8946088552474976
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 9,
+    "group sizes": [
+     7,
+     6,
+     6,
+     8,
+     8,
+     7,
+     8,
+     7,
+     4,
+     9,
+     6,
+     8
+    ],
+    "ARI": {
+     "result": 0.6807530745483071,
+     "own": 0.6342618424252829,
+     "entity": -0.03755250771800192,
+     "number": -0.04193049624503019,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 84,
+    "right group": 0.8333333333333334,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.2702619047619047,
+     0.29821428571428515
+    ],
+    "centre distance: mean, max": [
+     0.22510932385921478,
+     0.7292038798332214
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     8,
+     7,
+     6,
+     7,
+     7,
+     7,
+     6,
+     8,
+     8,
+     6,
+     6,
+     8
+    ],
+    "ARI": {
+     "result": 0.7367236263174051,
+     "own": 0.6639408859871736,
+     "entity": -0.03611992223472833,
+     "number": -0.06437863681850191,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 84,
+    "right group": 0.7976190476190477,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.26740476190476187,
+     0.2976190476190476
+    ],
+    "centre distance: mean, max": [
+     0.2547830045223236,
+     0.7057347893714905
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     9,
+     8,
+     11,
+     8,
+     7,
+     7,
+     6,
+     7,
+     7,
+     4,
+     6,
+     4
+    ],
+    "ARI": {
+     "result": 0.6684036824735106,
+     "own": 0.6147498710675606,
+     "entity": -0.031861832799821334,
+     "number": -0.045819014891179836,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.7892076238390093,
+   "single starts, right group: mean, sd": [
+    0.7523809523809524,
+    0.032222818946616896
+   ],
+   "best number of groups (silhouette)": 14,
+   "silhouette": {
+    "2": 0.17402811348438263,
+    "3": 0.19523568451404572,
+    "4": 0.2195531129837036,
+    "5": 0.25929024815559387,
+    "6": 0.2731108069419861,
+    "7": 0.31968680024147034,
+    "8": 0.34375348687171936,
+    "9": 0.3405761122703552,
+    "10": 0.35344642400741577,
+    "11": 0.3624642789363861,
+    "12": 0.3654279410839081,
+    "13": 0.37477219104766846,
+    "14": 0.38416391611099243,
+    "15": 0.3807975649833679,
+    "16": 0.3661693334579468
+   },
+   "untrained models, right group": [
+    0.15476190476190477,
+    0.16666666666666666,
+    0.14285714285714285,
+    0.14285714285714285,
+    0.14285714285714285
+   ]
+  },
+  "w2": {
+   "model right": 0.7738095238095238,
+   "PCA 10 first": {
+    "n": 84,
+    "right group": 0.5833333333333334,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.2675238095238095,
+     0.30952380952380953
+    ],
+    "centre distance: mean, max": [
+     0.5313594937324524,
+     1.4335304498672485
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     9,
+     6,
+     10,
+     8,
+     5,
+     7,
+     9,
+     6,
+     6,
+     5,
+     8,
+     5
+    ],
+    "ARI": {
+     "result": 0.4129951268274397,
+     "own": 0.47708750392932187,
+     "entity": -0.02259152817693365,
+     "number": 0.06775636928134417,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 84,
+    "right group": 0.34523809523809523,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.26557142857142857,
+     0.29821428571428515
+    ],
+    "centre distance: mean, max": [
+     0.7269629836082458,
+     1.560799479484558
+    ],
+    "different names (own answer)": 9,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     10,
+     5,
+     12,
+     3,
+     3,
+     7,
+     5,
+     6,
+     9,
+     7,
+     8,
+     9
+    ],
+    "ARI": {
+     "result": 0.11816223977027997,
+     "own": 0.15511749638044325,
+     "entity": -0.020866235941612826,
+     "number": 0.0414001421464108,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 84,
+    "right group": 0.39285714285714285,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.2649047619047619,
+     0.2976190476190476
+    ],
+    "centre distance: mean, max": [
+     0.7429539561271667,
+     1.560799479484558
+    ],
+    "different names (own answer)": 9,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     6,
+     14,
+     7,
+     9,
+     11,
+     3,
+     10,
+     5,
+     6,
+     7,
+     3,
+     3
+    ],
+    "ARI": {
+     "result": 0.2481261783234469,
+     "own": 0.2849680664634951,
+     "entity": -0.030486963719133675,
+     "number": 0.07720282626766417,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 84,
+    "right group": 0.4523809523809524,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.2683571428571429,
+     0.30952380952380953
+    ],
+    "centre distance: mean, max": [
+     0.6306822299957275,
+     1.1163265705108643
+    ],
+    "different names (own answer)": 8,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     8,
+     7,
+     8,
+     6,
+     9,
+     8,
+     7,
+     6,
+     9,
+     7,
+     6,
+     3
+    ],
+    "ARI": {
+     "result": 0.25686554811526596,
+     "own": 0.240122024491205,
+     "entity": -0.022070072480124395,
+     "number": 0.12644372448886204,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 84,
+    "right group": 0.6309523809523809,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.2695,
+     0.30952380952380953
+    ],
+    "centre distance: mean, max": [
+     0.4715956449508667,
+     1.1352936029434204
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     7,
+     10,
+     9,
+     6,
+     8,
+     7,
+     6,
+     7,
+     6,
+     5,
+     6,
+     7
+    ],
+    "ARI": {
+     "result": 0.45699563009927,
+     "own": 0.5263845411144483,
+     "entity": -0.029402106645785447,
+     "number": 0.04622258177204949,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 84,
+    "right group": 0.5714285714285714,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.26964285714285713,
+     0.30952380952380953
+    ],
+    "centre distance: mean, max": [
+     0.522636353969574,
+     1.1370203495025635
+    ],
+    "different names (own answer)": 9,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     7,
+     7,
+     6,
+     7,
+     4,
+     9,
+     8,
+     7,
+     9,
+     6,
+     6,
+     8
+    ],
+    "ARI": {
+     "result": 0.4066786228497815,
+     "own": 0.40215753550512323,
+     "entity": -0.05875369420798707,
+     "number": 0.05537884498703782,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 84,
+    "right group": 0.6904761904761905,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.2684285714285714,
+     0.30952380952380953
+    ],
+    "centre distance: mean, max": [
+     0.3745485246181488,
+     1.0982508659362793
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     7,
+     6,
+     7,
+     8,
+     7,
+     7,
+     7,
+     7,
+     5,
+     6,
+     9,
+     8
+    ],
+    "ARI": {
+     "result": 0.5557424682673192,
+     "own": 0.6066827656586272,
+     "entity": -0.06621807615843402,
+     "number": -0.0036609718216108274,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 84,
+    "right group": 0.5119047619047619,
+    "right group, same questions of wording 0": null,
+    "random groups: mean, 95 %": [
+     0.2671428571428571,
+     0.30952380952380953
+    ],
+    "centre distance: mean, max": [
+     0.5283887386322021,
+     1.2434563636779785
+    ],
+    "different names (own answer)": 9,
+    "order, names from own answer": null,
+    "order, names from matching": 0,
+    "group sizes": [
+     12,
+     9,
+     7,
+     7,
+     8,
+     7,
+     6,
+     6,
+     6,
+     5,
+     5,
+     6
+    ],
+    "ARI": {
+     "result": 0.29355567135660937,
+     "own": 0.3122971759994476,
+     "entity": -0.023623414973076254,
+     "number": 0.20771286750668194,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.5915287949606611,
+   "single starts, right group: mean, sd": [
+    0.4851190476190476,
+    0.04030166561203084
+   ],
+   "best number of groups (silhouette)": 13,
+   "silhouette": {
+    "2": 0.1440696269273758,
+    "3": 0.16929388046264648,
+    "4": 0.15864819288253784,
+    "5": 0.15423639118671417,
+    "6": 0.1554042249917984,
+    "7": 0.15384399890899658,
+    "8": 0.1373399943113327,
+    "9": 0.1653108298778534,
+    "10": 0.16050100326538086,
+    "11": 0.16046302020549774,
+    "12": 0.16020174324512482,
+    "13": 0.1747581958770752,
+    "14": 0.1713760942220688,
+    "15": 0.17273961007595062,
+    "16": 0.16773736476898193
+   },
+   "untrained models, right group": [
+    0.15476190476190477,
+    0.16666666666666666,
+    0.15476190476190477,
+    0.16666666666666666,
+    0.17857142857142858
+   ]
+  },
+  "w0, more numbers": {
+   "model right": 0.8939393939393939,
+   "PCA 10 first": {
+    "n": 132,
+    "right group": 0.7272727272727273,
+    "right group, same questions of wording 0": 0.7738095238095238,
+    "random groups: mean, 95 %": [
+     0.22440909090909092,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     0.37458017468452454,
+     0.9247503876686096
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 0,
+    "group sizes": [
+     14,
+     14,
+     10,
+     9,
+     13,
+     14,
+     9,
+     8,
+     8,
+     13,
+     13,
+     7
+    ],
+    "ARI": {
+     "result": 0.5861168435085925,
+     "own": 0.5635911952917587,
+     "entity": -0.03909393623950667,
+     "number": -0.018120864064367546,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 132,
+    "right group": 0.6515151515151515,
+    "right group, same questions of wording 0": 0.7023809523809523,
+    "random groups: mean, 95 %": [
+     0.22487878787878787,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     0.36139026284217834,
+     0.6788434386253357
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 1,
+    "order, names from matching": 1,
+    "group sizes": [
+     5,
+     6,
+     12,
+     12,
+     17,
+     10,
+     19,
+     12,
+     10,
+     10,
+     8,
+     11
+    ],
+    "ARI": {
+     "result": 0.42804210327574815,
+     "own": 0.4534522878392164,
+     "entity": -0.03416171056357972,
+     "number": -0.03086538570409538,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 132,
+    "right group": 0.7272727272727273,
+    "right group, same questions of wording 0": 0.7261904761904762,
+    "random groups: mean, 95 %": [
+     0.2256060606060606,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     0.3451330363750458,
+     0.6723336577415466
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     15,
+     13,
+     14,
+     11,
+     8,
+     11,
+     11,
+     13,
+     9,
+     11,
+     7,
+     9
+    ],
+    "ARI": {
+     "result": 0.5533990684465336,
+     "own": 0.5230958722916275,
+     "entity": -0.04474149697336932,
+     "number": -0.034071130957613265,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 132,
+    "right group": 0.7424242424242424,
+    "right group, same questions of wording 0": 0.7976190476190477,
+    "random groups: mean, 95 %": [
+     0.2259848484848485,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     0.3615821599960327,
+     0.7363629341125488
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     14,
+     12,
+     11,
+     13,
+     13,
+     13,
+     9,
+     10,
+     13,
+     7,
+     8,
+     9
+    ],
+    "ARI": {
+     "result": 0.5982827353572524,
+     "own": 0.5914243851051212,
+     "entity": -0.03803741183685986,
+     "number": -0.027595763169637615,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 132,
+    "right group": 0.7196969696969697,
+    "right group, same questions of wording 0": 0.7619047619047619,
+    "random groups: mean, 95 %": [
+     0.2255,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     0.3746741712093353,
+     0.9594740867614746
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 0,
+    "group sizes": [
+     13,
+     13,
+     13,
+     8,
+     14,
+     7,
+     10,
+     9,
+     9,
+     14,
+     9,
+     13
+    ],
+    "ARI": {
+     "result": 0.5839136064892864,
+     "own": 0.5613365239214287,
+     "entity": -0.043416648342251216,
+     "number": -0.01600280751008949,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 132,
+    "right group": 0.7272727272727273,
+    "right group, same questions of wording 0": 0.7738095238095238,
+    "random groups: mean, 95 %": [
+     0.22498484848484845,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     0.3726640045642853,
+     0.9172999262809753
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 0,
+    "group sizes": [
+     8,
+     9,
+     13,
+     14,
+     14,
+     15,
+     8,
+     12,
+     9,
+     13,
+     7,
+     10
+    ],
+    "ARI": {
+     "result": 0.5803043290595953,
+     "own": 0.5578567059623266,
+     "entity": -0.03769157350160797,
+     "number": -0.012251576575265091,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 132,
+    "right group": 0.7196969696969697,
+    "right group, same questions of wording 0": 0.7261904761904762,
+    "random groups: mean, 95 %": [
+     0.22665151515151516,
+     0.25757575757575757
+    ],
+    "centre distance: mean, max": [
+     0.3579300343990326,
+     0.8933901786804199
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     13,
+     8,
+     12,
+     11,
+     13,
+     9,
+     9,
+     7,
+     14,
+     13,
+     13,
+     10
+    ],
+    "ARI": {
+     "result": 0.5757865685372585,
+     "own": 0.5818670607800948,
+     "entity": -0.04607175712971481,
+     "number": -0.01221259306230771,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 132,
+    "right group": 0.696969696969697,
+    "right group, same questions of wording 0": 0.7261904761904762,
+    "random groups: mean, 95 %": [
+     0.22654545454545452,
+     0.25
+    ],
+    "centre distance: mean, max": [
+     0.41553473472595215,
+     1.1291536092758179
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     17,
+     17,
+     9,
+     11,
+     14,
+     9,
+     8,
+     13,
+     9,
+     10,
+     8,
+     7
+    ],
+    "ARI": {
+     "result": 0.5655448199897034,
+     "own": 0.5590901266153399,
+     "entity": -0.02418495504232367,
+     "number": -0.01347566574839302,
+     "template": 0.0
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.9319840863801615,
+   "single starts, right group: mean, sd": [
+    0.6727272727272726,
+    0.03650623290397153
+   ],
+   "best number of groups (silhouette)": 16,
+   "silhouette": {
+    "2": 0.16120119392871857,
+    "3": 0.17813943326473236,
+    "4": 0.2010754495859146,
+    "5": 0.23851139843463898,
+    "6": 0.25510668754577637,
+    "7": 0.2767333686351776,
+    "8": 0.30189600586891174,
+    "9": 0.3224073350429535,
+    "10": 0.3379441499710083,
+    "11": 0.3635181784629822,
+    "12": 0.3696034550666809,
+    "13": 0.39197662472724915,
+    "14": 0.3979707658290863,
+    "15": 0.4106399118900299,
+    "16": 0.4158361554145813
+   },
+   "untrained models, right group": [
+    0.11363636363636363,
+    0.12121212121212122,
+    0.12121212121212122,
+    0.09848484848484848,
+    0.12121212121212122
+   ]
+  },
+  "w0+w1, mixed": {
+   "model right": 0.9464285714285714,
+   "PCA 10 first": {
+    "n": 168,
+    "right group": 0.8452380952380952,
+    "right group, same questions of wording 0": 0.8452380952380952,
+    "random groups: mean, 95 %": [
+     0.20740476190476193,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.21502013504505157,
+     0.7452024221420288
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     14,
+     21,
+     12,
+     15,
+     11,
+     15,
+     14,
+     14,
+     14,
+     16,
+     10,
+     12
+    ],
+    "ARI": {
+     "result": 0.7503824370876394,
+     "own": 0.6979876030254488,
+     "entity": 0.05028317860687803,
+     "number": -0.00033036296457291894,
+     "template": -0.010775144578106499
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 168,
+    "right group": 0.6428571428571429,
+    "right group, same questions of wording 0": 0.6547619047619048,
+    "random groups: mean, 95 %": [
+     0.20610714285714288,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.4432015120983124,
+     1.1480488777160645
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 9,
+    "group sizes": [
+     28,
+     13,
+     20,
+     20,
+     14,
+     10,
+     11,
+     8,
+     6,
+     15,
+     11,
+     12
+    ],
+    "ARI": {
+     "result": 0.5270391673514105,
+     "own": 0.474111093352253,
+     "entity": 0.060482059709668586,
+     "number": -0.012184540941892964,
+     "template": -0.010636399512705685
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 168,
+    "right group": 0.8511904761904762,
+    "right group, same questions of wording 0": 0.8690476190476191,
+    "random groups: mean, 95 %": [
+     0.20733333333333337,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.21874117851257324,
+     0.6676867604255676
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 8,
+    "order, names from matching": 8,
+    "group sizes": [
+     11,
+     15,
+     14,
+     22,
+     6,
+     14,
+     14,
+     12,
+     15,
+     19,
+     12,
+     14
+    ],
+    "ARI": {
+     "result": 0.7546246075612262,
+     "own": 0.7002271167551078,
+     "entity": 0.030958899392186236,
+     "number": -0.020993933557188368,
+     "template": -0.009592433131817877
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 168,
+    "right group": 0.7797619047619048,
+    "right group, same questions of wording 0": 0.7738095238095238,
+    "random groups: mean, 95 %": [
+     0.20767857142857143,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.28853747248649597,
+     0.7144887447357178
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 9,
+    "order, names from matching": 9,
+    "group sizes": [
+     12,
+     16,
+     10,
+     12,
+     14,
+     16,
+     16,
+     14,
+     12,
+     19,
+     17,
+     10
+    ],
+    "ARI": {
+     "result": 0.6496070689650141,
+     "own": 0.5995847314704791,
+     "entity": 0.04336394489335563,
+     "number": 0.014810275932649749,
+     "template": -0.00977124073649826
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 168,
+    "right group": 0.8452380952380952,
+    "right group, same questions of wording 0": 0.8452380952380952,
+    "random groups: mean, 95 %": [
+     0.20913095238095242,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.21620778739452362,
+     0.7452024221420288
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     16,
+     12,
+     14,
+     20,
+     15,
+     12,
+     12,
+     14,
+     10,
+     14,
+     14,
+     15
+    ],
+    "ARI": {
+     "result": 0.7489648988633667,
+     "own": 0.6963837209076106,
+     "entity": 0.05409190936235426,
+     "number": 0.001298443828143552,
+     "template": -0.010926242287320531
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 168,
+    "right group": 0.8511904761904762,
+    "right group, same questions of wording 0": 0.8571428571428571,
+    "random groups: mean, 95 %": [
+     0.20789285714285716,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.2106419801712036,
+     0.6991748213768005
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 10,
+    "order, names from matching": 10,
+    "group sizes": [
+     14,
+     16,
+     14,
+     16,
+     18,
+     14,
+     14,
+     14,
+     15,
+     12,
+     10,
+     11
+    ],
+    "ARI": {
+     "result": 0.7491143430851142,
+     "own": 0.6963605883489639,
+     "entity": 0.044081459856589726,
+     "number": -8.296164333916248e-05,
+     "template": -0.010646595328986489
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 168,
+    "right group": 0.8333333333333334,
+    "right group, same questions of wording 0": 0.8333333333333334,
+    "random groups: mean, 95 %": [
+     0.2076904761904762,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.21440674364566803,
+     0.7449936866760254
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 12,
+    "order, names from matching": 10,
+    "group sizes": [
+     14,
+     16,
+     14,
+     14,
+     12,
+     16,
+     14,
+     18,
+     14,
+     12,
+     14,
+     10
+    ],
+    "ARI": {
+     "result": 0.7443777228305664,
+     "own": 0.6749337275479821,
+     "entity": 0.04829859884610856,
+     "number": 0.010435238594651284,
+     "template": -0.011079077429983526
+    },
+    "good enough": true
+   },
+   "Ward, PCA 10": {
+    "n": 168,
+    "right group": 0.7797619047619048,
+    "right group, same questions of wording 0": 0.7857142857142857,
+    "random groups: mean, 95 %": [
+     0.20733333333333337,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.2661694586277008,
+     0.6706728339195251
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 12,
+    "group sizes": [
+     21,
+     16,
+     14,
+     20,
+     14,
+     11,
+     14,
+     14,
+     14,
+     10,
+     10,
+     10
+    ],
+    "ARI": {
+     "result": 0.6786506610814445,
+     "own": 0.6319510254836386,
+     "entity": 0.05040547674891599,
+     "number": 0.010482971642051815,
+     "template": -0.01032013172153491
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.9439951893451926,
+   "single starts, right group: mean, sd": [
+    0.7598214285714285,
+    0.04263006361320973
+   ],
+   "best number of groups (silhouette)": 14,
+   "silhouette": {
+    "2": 0.16378624737262726,
+    "3": 0.18527501821517944,
+    "4": 0.20856773853302002,
+    "5": 0.23518116772174835,
+    "6": 0.263237327337265,
+    "7": 0.27876269817352295,
+    "8": 0.31264013051986694,
+    "9": 0.3153775632381439,
+    "10": 0.32269611954689026,
+    "11": 0.32462018728256226,
+    "12": 0.33923983573913574,
+    "13": 0.3462866246700287,
+    "14": 0.3514265716075897,
+    "15": 0.33462780714035034,
+    "16": 0.3468121588230133
+   },
+   "untrained models, right group": [
+    0.14285714285714285,
+    0.125,
+    0.09523809523809523,
+    0.09523809523809523,
+    0.09523809523809523
+   ]
+  },
+  "w0+w1, wording subtracted": {
+   "model right": 0.9464285714285714,
+   "PCA 10 first": {
+    "n": 168,
+    "right group": 0.8452380952380952,
+    "right group, same questions of wording 0": 0.8452380952380952,
+    "random groups: mean, 95 %": [
+     0.20864285714285716,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.20858146250247955,
+     0.7426778674125671
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     10,
+     14,
+     16,
+     14,
+     14,
+     12,
+     12,
+     14,
+     14,
+     16,
+     14,
+     18
+    ],
+    "ARI": {
+     "result": 0.7483103732485576,
+     "own": 0.6808084192188016,
+     "entity": 0.04829859884610856,
+     "number": 0.004597098409368992,
+     "template": -0.011079077429983526
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 168,
+    "right group": 0.6785714285714286,
+    "right group, same questions of wording 0": 0.6904761904761905,
+    "random groups: mean, 95 %": [
+     0.20620238095238097,
+     0.22648809523809496
+    ],
+    "centre distance: mean, max": [
+     0.40240636467933655,
+     1.1627165079116821
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 9,
+    "group sizes": [
+     20,
+     12,
+     12,
+     28,
+     14,
+     8,
+     10,
+     20,
+     14,
+     14,
+     6,
+     10
+    ],
+    "ARI": {
+     "result": 0.5590577923856478,
+     "own": 0.5333533445344082,
+     "entity": 0.061396877567789644,
+     "number": -0.011487923914403704,
+     "template": -0.010349856728607951
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 168,
+    "right group": 0.8571428571428571,
+    "right group, same questions of wording 0": 0.8690476190476191,
+    "random groups: mean, 95 %": [
+     0.20729761904761904,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.21321286261081696,
+     0.6676867604255676
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 8,
+    "order, names from matching": 8,
+    "group sizes": [
+     16,
+     21,
+     11,
+     15,
+     14,
+     6,
+     14,
+     21,
+     13,
+     12,
+     14,
+     11
+    ],
+    "ARI": {
+     "result": 0.755037443063383,
+     "own": 0.7265167384870602,
+     "entity": 0.031132498977785784,
+     "number": -0.020400153558767325,
+     "template": -0.010587630661572478
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 168,
+    "right group": 0.7916666666666666,
+    "right group, same questions of wording 0": 0.7976190476190477,
+    "random groups: mean, 95 %": [
+     0.2079166666666667,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.2767787277698517,
+     0.6875936985015869
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 9,
+    "order, names from matching": 9,
+    "group sizes": [
+     14,
+     19,
+     16,
+     15,
+     12,
+     10,
+     12,
+     14,
+     14,
+     15,
+     10,
+     17
+    ],
+    "ARI": {
+     "result": 0.6806267106463612,
+     "own": 0.6498304096600344,
+     "entity": 0.03406671813226659,
+     "number": 0.005883172039267562,
+     "template": -0.010492030587169314
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 168,
+    "right group": 0.8452380952380952,
+    "right group, same questions of wording 0": 0.8452380952380952,
+    "random groups: mean, 95 %": [
+     0.2083214285714286,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.2099289894104004,
+     0.7426778674125671
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     10,
+     14,
+     16,
+     14,
+     14,
+     12,
+     14,
+     12,
+     14,
+     16,
+     12,
+     20
+    ],
+    "ARI": {
+     "result": 0.7515142994388012,
+     "own": 0.6823811702658755,
+     "entity": 0.05888486637845184,
+     "number": 0.0033802915065819852,
+     "template": -0.01106866692064538
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 168,
+    "right group": 0.8452380952380952,
+    "right group, same questions of wording 0": 0.8452380952380952,
+    "random groups: mean, 95 %": [
+     0.20905952380952383,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.2099289745092392,
+     0.7426778674125671
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     12,
+     12,
+     14,
+     10,
+     16,
+     14,
+     16,
+     14,
+     14,
+     14,
+     20,
+     12
+    ],
+    "ARI": {
+     "result": 0.7515142994388012,
+     "own": 0.6823811702658755,
+     "entity": 0.05888486637845184,
+     "number": 0.0033802915065819852,
+     "template": -0.01106866692064538
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 168,
+    "right group": 0.8333333333333334,
+    "right group, same questions of wording 0": 0.8333333333333334,
+    "random groups: mean, 95 %": [
+     0.2090714285714286,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.1968022584915161,
+     0.6934901475906372
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     17,
+     14,
+     14,
+     11,
+     20,
+     14,
+     12,
+     14,
+     14,
+     14,
+     12,
+     12
+    ],
+    "ARI": {
+     "result": 0.7575728249298365,
+     "own": 0.7019870340437712,
+     "entity": 0.05233013381663338,
+     "number": -0.005780687012418014,
+     "template": -0.010927977114399686
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 168,
+    "right group": 0.8333333333333334,
+    "right group, same questions of wording 0": 0.8333333333333334,
+    "random groups: mean, 95 %": [
+     0.20763095238095242,
+     0.23214285714285715
+    ],
+    "centre distance: mean, max": [
+     0.2377403974533081,
+     0.6734081506729126
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 10,
+    "order, names from matching": 10,
+    "group sizes": [
+     20,
+     18,
+     14,
+     20,
+     14,
+     14,
+     14,
+     10,
+     14,
+     8,
+     12,
+     10
+    ],
+    "ARI": {
+     "result": 0.7232808616404308,
+     "own": 0.6593076464843244,
+     "entity": 0.05069962257203351,
+     "number": 0.0018602407978366088,
+     "template": -0.011030496887162204
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.8763337079476735,
+   "single starts, right group: mean, sd": [
+    0.8074404761904763,
+    0.040751450522113736
+   ],
+   "best number of groups (silhouette)": 16,
+   "silhouette": {
+    "2": 0.180252805352211,
+    "3": 0.20663602650165558,
+    "4": 0.2380685806274414,
+    "5": 0.27806809544563293,
+    "6": 0.3038090169429779,
+    "7": 0.3334697484970093,
+    "8": 0.3767845034599304,
+    "9": 0.39044737815856934,
+    "10": 0.4078330099582672,
+    "11": 0.4197912812232971,
+    "12": 0.43740108609199524,
+    "13": 0.44482430815696716,
+    "14": 0.4576479494571686,
+    "15": 0.4644166827201843,
+    "16": 0.4705217480659485
+   },
+   "untrained models, right group": [
+    0.16666666666666666,
+    0.13690476190476192,
+    0.125,
+    0.13095238095238096,
+    0.10119047619047619
+   ]
+  },
+  "w0+w1, more numbers, wording subtracted": {
+   "model right": 0.8257575757575758,
+   "PCA 10 first": {
+    "n": 264,
+    "right group": 0.7083333333333334,
+    "right group, same questions of wording 0": 0.7619047619047619,
+    "random groups: mean, 95 %": [
+     0.17963636363636365,
+     0.19696969696969696
+    ],
+    "centre distance: mean, max": [
+     0.381130188703537,
+     0.9896520376205444
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     24,
+     19,
+     26,
+     27,
+     19,
+     27,
+     26,
+     14,
+     26,
+     18,
+     18,
+     20
+    ],
+    "ARI": {
+     "result": 0.5918176107903756,
+     "own": 0.5612562685007206,
+     "entity": -0.008518563528307606,
+     "number": 0.009590817087611019,
+     "template": -0.00676426677519262
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 264,
+    "right group": 0.6893939393939394,
+    "right group, same questions of wording 0": 0.7857142857142857,
+    "random groups: mean, 95 %": [
+     0.17938636363636362,
+     0.19696969696969696
+    ],
+    "centre distance: mean, max": [
+     0.3338744640350342,
+     0.611487865447998
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 1,
+    "order, names from matching": 1,
+    "group sizes": [
+     17,
+     25,
+     22,
+     21,
+     25,
+     15,
+     15,
+     38,
+     24,
+     13,
+     27,
+     22
+    ],
+    "ARI": {
+     "result": 0.4784336899459286,
+     "own": 0.45287090049470147,
+     "entity": -0.008512056958810459,
+     "number": -0.004565977829854788,
+     "template": -0.0010688178970744186
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 264,
+    "right group": 0.8257575757575758,
+    "right group, same questions of wording 0": 0.8809523809523809,
+    "random groups: mean, 95 %": [
+     0.1797348484848485,
+     0.19696969696969696
+    ],
+    "centre distance: mean, max": [
+     0.2382878214120865,
+     0.48701682686805725
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 4,
+    "order, names from matching": 4,
+    "group sizes": [
+     28,
+     23,
+     27,
+     26,
+     12,
+     18,
+     26,
+     25,
+     25,
+     15,
+     20,
+     19
+    ],
+    "ARI": {
+     "result": 0.6839082677133829,
+     "own": 0.6436486611085298,
+     "entity": -0.026005810614161972,
+     "number": -0.02134887740253462,
+     "template": -0.006351971658067648
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 264,
+    "right group": 0.7159090909090909,
+    "right group, same questions of wording 0": 0.7619047619047619,
+    "random groups: mean, 95 %": [
+     0.1795227272727273,
+     0.19696969696969696
+    ],
+    "centre distance: mean, max": [
+     0.3623828589916229,
+     0.7814170122146606
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     16,
+     25,
+     18,
+     23,
+     26,
+     24,
+     14,
+     22,
+     17,
+     26,
+     26,
+     27
+    ],
+    "ARI": {
+     "result": 0.584769856355014,
+     "own": 0.538357793838309,
+     "entity": 0.010220639986187137,
+     "number": 0.00982501947737466,
+     "template": -0.0063010335593653875
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 264,
+    "right group": 0.7234848484848485,
+    "right group, same questions of wording 0": 0.7619047619047619,
+    "random groups: mean, 95 %": [
+     0.17958333333333332,
+     0.19696969696969696
+    ],
+    "centre distance: mean, max": [
+     0.3753761053085327,
+     0.9324036240577698
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     26,
+     26,
+     27,
+     27,
+     26,
+     16,
+     22,
+     19,
+     26,
+     14,
+     16,
+     19
+    ],
+    "ARI": {
+     "result": 0.6114250960064525,
+     "own": 0.5735277143049033,
+     "entity": 0.003821297461754209,
+     "number": 0.008783334616218939,
+     "template": -0.00664337062721312
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 264,
+    "right group": 0.7272727272727273,
+    "right group, same questions of wording 0": 0.7738095238095238,
+    "random groups: mean, 95 %": [
+     0.17956818181818182,
+     0.19696969696969696
+    ],
+    "centre distance: mean, max": [
+     0.37312138080596924,
+     0.9209702014923096
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     20,
+     27,
+     26,
+     25,
+     22,
+     20,
+     14,
+     26,
+     25,
+     27,
+     16,
+     16
+    ],
+    "ARI": {
+     "result": 0.6195117674136532,
+     "own": 0.5981407739684745,
+     "entity": -0.005026998195249195,
+     "number": 0.0014427262900062112,
+     "template": -0.006761611975326818
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 264,
+    "right group": 0.7310606060606061,
+    "right group, same questions of wording 0": 0.7976190476190477,
+    "random groups: mean, 95 %": [
+     0.18060606060606063,
+     0.20075757575757575
+    ],
+    "centre distance: mean, max": [
+     0.3653908669948578,
+     0.9506904482841492
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 7,
+    "group sizes": [
+     20,
+     26,
+     20,
+     23,
+     25,
+     27,
+     25,
+     21,
+     25,
+     14,
+     22,
+     16
+    ],
+    "ARI": {
+     "result": 0.6153482252847794,
+     "own": 0.5988879805550982,
+     "entity": -0.008286093540299577,
+     "number": 0.00919041361793272,
+     "template": -0.006826706561272361
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 264,
+    "right group": 0.678030303030303,
+    "right group, same questions of wording 0": 0.6785714285714286,
+    "random groups: mean, 95 %": [
+     0.17942424242424243,
+     0.20075757575757575
+    ],
+    "centre distance: mean, max": [
+     0.41560232639312744,
+     1.1835421323776245
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     34,
+     28,
+     31,
+     25,
+     27,
+     18,
+     16,
+     18,
+     20,
+     14,
+     17,
+     16
+    ],
+    "ARI": {
+     "result": 0.5467251761085491,
+     "own": 0.5381576826513373,
+     "entity": -0.0071517907413535965,
+     "number": 0.009434598389678087,
+     "template": -0.006849763580757201
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.800113125764477,
+   "single starts, right group: mean, sd": [
+    0.6774621212121212,
+    0.046946459112466546
+   ],
+   "best number of groups (silhouette)": 15,
+   "silhouette": {
+    "2": 0.16927316784858704,
+    "3": 0.1848890483379364,
+    "4": 0.20484046638011932,
+    "5": 0.23257756233215332,
+    "6": 0.25649285316467285,
+    "7": 0.2785020172595978,
+    "8": 0.3012249171733856,
+    "9": 0.3187439441680908,
+    "10": 0.33788034319877625,
+    "11": 0.3460838794708252,
+    "12": 0.36064112186431885,
+    "13": 0.38150614500045776,
+    "14": 0.3926939070224762,
+    "15": 0.3950517773628235,
+    "16": 0.3946899473667145
+   },
+   "untrained models, right group": [
+    0.11363636363636363,
+    0.11742424242424243,
+    0.12121212121212122,
+    0.10227272727272728,
+    0.125
+   ]
+  },
+  "w0+w1+w2, wording subtracted": {
+   "model right": 0.8888888888888888,
+   "PCA 10 first": {
+    "n": 252,
+    "right group": 0.7777777777777778,
+    "right group, same questions of wording 0": 0.7857142857142857,
+    "random groups: mean, 95 %": [
+     0.18160317460317457,
+     0.1984126984126984
+    ],
+    "centre distance: mean, max": [
+     0.2868765890598297,
+     1.0708341598510742
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 7,
+    "group sizes": [
+     24,
+     21,
+     17,
+     29,
+     18,
+     12,
+     30,
+     21,
+     19,
+     11,
+     29,
+     21
+    ],
+    "ARI": {
+     "result": 0.694083152388717,
+     "own": 0.6632884075721083,
+     "entity": 0.04074106536000675,
+     "number": 0.010268678781643238,
+     "template": -0.012486403476230406
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 252,
+    "right group": 0.5753968253968254,
+    "right group, same questions of wording 0": 0.6190476190476191,
+    "random groups: mean, 95 %": [
+     0.18255555555555555,
+     0.20238095238095238
+    ],
+    "centre distance: mean, max": [
+     0.4914655387401581,
+     0.7270249128341675
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     16,
+     30,
+     26,
+     17,
+     14,
+     22,
+     32,
+     26,
+     12,
+     13,
+     19,
+     25
+    ],
+    "ARI": {
+     "result": 0.43981035182134837,
+     "own": 0.3676677515392413,
+     "entity": 0.0523355399832818,
+     "number": -0.009613400588189961,
+     "template": 0.023110738869694218
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 252,
+    "right group": 0.9484126984126984,
+    "right group, same questions of wording 0": 0.9761904761904762,
+    "random groups: mean, 95 %": [
+     0.18255555555555555,
+     0.1984126984126984
+    ],
+    "centre distance: mean, max": [
+     0.08421377092599869,
+     0.18770170211791992
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 7,
+    "order, names from matching": 7,
+    "group sizes": [
+     20,
+     21,
+     23,
+     24,
+     23,
+     23,
+     20,
+     21,
+     19,
+     22,
+     16,
+     20
+    ],
+    "ARI": {
+     "result": 0.8912274763512907,
+     "own": 0.7313374013998758,
+     "entity": 0.02705444823097312,
+     "number": -0.025664623828939925,
+     "template": -0.012585110505083139
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 252,
+    "right group": 0.7936507936507936,
+    "right group, same questions of wording 0": 0.8095238095238095,
+    "random groups: mean, 95 %": [
+     0.1838095238095238,
+     0.1984126984126984
+    ],
+    "centre distance: mean, max": [
+     0.26993483304977417,
+     0.6895073056221008
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 8,
+    "group sizes": [
+     23,
+     22,
+     32,
+     21,
+     23,
+     14,
+     16,
+     24,
+     16,
+     21,
+     18,
+     22
+    ],
+    "ARI": {
+     "result": 0.6866727598361565,
+     "own": 0.6065788182187988,
+     "entity": 0.0503190513472737,
+     "number": 0.015614257944311922,
+     "template": -0.012209714853995055
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 252,
+    "right group": 0.8492063492063492,
+    "right group, same questions of wording 0": 0.8571428571428571,
+    "random groups: mean, 95 %": [
+     0.18266666666666664,
+     0.1984126984126984
+    ],
+    "centre distance: mean, max": [
+     0.2078179121017456,
+     0.6994920969009399
+    ],
+    "different names (own answer)": 12,
+    "order, names from own answer": 10,
+    "order, names from matching": 10,
+    "group sizes": [
+     24,
+     21,
+     15,
+     21,
+     29,
+     22,
+     18,
+     21,
+     24,
+     18,
+     26,
+     13
+    ],
+    "ARI": {
+     "result": 0.7593695053291731,
+     "own": 0.7045786945663347,
+     "entity": 0.03346399199382535,
+     "number": -0.007339516748837847,
+     "template": -0.012101392779953967
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 252,
+    "right group": 0.8055555555555556,
+    "right group, same questions of wording 0": 0.8095238095238095,
+    "random groups: mean, 95 %": [
+     0.18305555555555555,
+     0.20238095238095238
+    ],
+    "centre distance: mean, max": [
+     0.24938331544399261,
+     0.8629937767982483
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     30,
+     16,
+     21,
+     21,
+     28,
+     24,
+     21,
+     21,
+     19,
+     17,
+     20,
+     14
+    ],
+    "ARI": {
+     "result": 0.7354732460445427,
+     "own": 0.699382075129798,
+     "entity": 0.04259470934716766,
+     "number": 0.0026271819276142577,
+     "template": -0.011452025426950167
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 252,
+    "right group": 0.7857142857142857,
+    "right group, same questions of wording 0": 0.7976190476190477,
+    "random groups: mean, 95 %": [
+     0.18246031746031746,
+     0.20238095238095238
+    ],
+    "centre distance: mean, max": [
+     0.2735697329044342,
+     0.8279493451118469
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 7,
+    "group sizes": [
+     24,
+     29,
+     17,
+     21,
+     21,
+     24,
+     16,
+     11,
+     30,
+     26,
+     21,
+     12
+    ],
+    "ARI": {
+     "result": 0.7008774363454922,
+     "own": 0.6850753337883846,
+     "entity": 0.023642333922707755,
+     "number": -0.0021898152343396027,
+     "template": -0.012318213753985093
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 252,
+    "right group": 0.7857142857142857,
+    "right group, same questions of wording 0": 0.7857142857142857,
+    "random groups: mean, 95 %": [
+     0.18241269841269842,
+     0.20238095238095238
+    ],
+    "centre distance: mean, max": [
+     0.28529122471809387,
+     0.8033388257026672
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     25,
+     32,
+     24,
+     27,
+     21,
+     21,
+     21,
+     18,
+     22,
+     18,
+     11,
+     12
+    ],
+    "ARI": {
+     "result": 0.7184811475906591,
+     "own": 0.659705956821395,
+     "entity": 0.03083332157228355,
+     "number": -0.0003229842745466484,
+     "template": -0.013267525696112585
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.8025204868225086,
+   "single starts, right group: mean, sd": [
+    0.7809523809523811,
+    0.041150782573597396
+   ],
+   "best number of groups (silhouette)": 16,
+   "silhouette": {
+    "2": 0.16825105249881744,
+    "3": 0.18426743149757385,
+    "4": 0.20079144835472107,
+    "5": 0.2271578311920166,
+    "6": 0.24994400143623352,
+    "7": 0.2929169237613678,
+    "8": 0.3054591119289398,
+    "9": 0.3319644331932068,
+    "10": 0.34066835045814514,
+    "11": 0.3445809781551361,
+    "12": 0.3506739139556885,
+    "13": 0.35816410183906555,
+    "14": 0.3561214506626129,
+    "15": 0.35468319058418274,
+    "16": 0.3698652982711792
+   },
+   "untrained models, right group": [
+    0.12301587301587301,
+    0.11507936507936507,
+    0.10714285714285714,
+    0.10317460317460317,
+    0.11507936507936507
+   ]
+  },
+  "all four, mixed": {
+   "model right": 0.7291666666666666,
+   "PCA 10 first": {
+    "n": 336,
+    "right group": 0.40773809523809523,
+    "right group, same questions of wording 0": 0.6904761904761905,
+    "random groups: mean, 95 %": [
+     0.16476785714285713,
+     0.17872023809523796
+    ],
+    "centre distance: mean, max": [
+     1.0817654132843018,
+     1.5559998750686646
+    ],
+    "different names (own answer)": 9,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     14,
+     84,
+     42,
+     23,
+     15,
+     42,
+     20,
+     20,
+     20,
+     28,
+     14,
+     14
+    ],
+    "ARI": {
+     "result": 0.16521459231851454,
+     "own": 0.18266944301408464,
+     "entity": -0.002544133478584542,
+     "number": -0.01098806375497071,
+     "template": 0.49268447536481375
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 336,
+    "right group": 0.18154761904761904,
+    "right group, same questions of wording 0": 0.27380952380952384,
+    "random groups: mean, 95 %": [
+     0.167125,
+     0.18154761904761904
+    ],
+    "centre distance: mean, max": [
+     1.2205997705459595,
+     1.6584645509719849
+    ],
+    "different names (own answer)": 8,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     47,
+     29,
+     16,
+     12,
+     32,
+     16,
+     31,
+     20,
+     36,
+     32,
+     37,
+     28
+    ],
+    "ARI": {
+     "result": 0.028287279213852157,
+     "own": 0.05069650690008382,
+     "entity": 0.0010938262067771226,
+     "number": 0.0638466652603108,
+     "template": 0.3585048954874225
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 336,
+    "right group": 0.26785714285714285,
+    "right group, same questions of wording 0": 0.38095238095238093,
+    "random groups: mean, 95 %": [
+     0.16726785714285713,
+     0.18154761904761904
+    ],
+    "centre distance: mean, max": [
+     1.1861883401870728,
+     1.5367618799209595
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     16,
+     56,
+     24,
+     23,
+     31,
+     38,
+     22,
+     21,
+     21,
+     31,
+     25,
+     28
+    ],
+    "ARI": {
+     "result": 0.09638923744628818,
+     "own": 0.11354494979906998,
+     "entity": 0.018256206372044944,
+     "number": 0.01401911360483884,
+     "template": 0.3585637700953795
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 336,
+    "right group": 0.3869047619047619,
+    "right group, same questions of wording 0": 0.5833333333333334,
+    "random groups: mean, 95 %": [
+     0.1679166666666667,
+     0.18452380952380953
+    ],
+    "centre distance: mean, max": [
+     1.0862441062927246,
+     1.435591459274292
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 1,
+    "group sizes": [
+     22,
+     39,
+     24,
+     30,
+     22,
+     20,
+     39,
+     21,
+     27,
+     26,
+     45,
+     21
+    ],
+    "ARI": {
+     "result": 0.22153119386087772,
+     "own": 0.2250832134136389,
+     "entity": 0.014200885249095492,
+     "number": -0.01290037826745108,
+     "template": 0.3264798270676104
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 336,
+    "right group": 0.3958333333333333,
+    "right group, same questions of wording 0": 0.6785714285714286,
+    "random groups: mean, 95 %": [
+     0.16542857142857145,
+     0.18154761904761904
+    ],
+    "centre distance: mean, max": [
+     1.0746904611587524,
+     1.5728448629379272
+    ],
+    "different names (own answer)": 9,
+    "order, names from own answer": null,
+    "order, names from matching": 3,
+    "group sizes": [
+     22,
+     84,
+     14,
+     38,
+     28,
+     15,
+     18,
+     14,
+     20,
+     15,
+     46,
+     22
+    ],
+    "ARI": {
+     "result": 0.1506041114504943,
+     "own": 0.16769766106737613,
+     "entity": 0.00430135865675397,
+     "number": -0.005144128267983964,
+     "template": 0.49343681763271846
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 336,
+    "right group": 0.39880952380952384,
+    "right group, same questions of wording 0": 0.6666666666666666,
+    "random groups: mean, 95 %": [
+     0.1637916666666667,
+     0.17857142857142858
+    ],
+    "centre distance: mean, max": [
+     1.066169261932373,
+     1.5257569551467896
+    ],
+    "different names (own answer)": 9,
+    "order, names from own answer": null,
+    "order, names from matching": 5,
+    "group sizes": [
+     84,
+     18,
+     23,
+     38,
+     14,
+     14,
+     14,
+     46,
+     16,
+     20,
+     20,
+     29
+    ],
+    "ARI": {
+     "result": 0.15461729173299807,
+     "own": 0.170857086527517,
+     "entity": 0.003555023188923382,
+     "number": -0.008174275669257738,
+     "template": 0.4934687813951347
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 336,
+    "right group": 0.3898809523809524,
+    "right group, same questions of wording 0": 0.6666666666666666,
+    "random groups: mean, 95 %": [
+     0.1643154761904762,
+     0.17857142857142858
+    ],
+    "centre distance: mean, max": [
+     1.0786607265472412,
+     1.5728448629379272
+    ],
+    "different names (own answer)": 9,
+    "order, names from own answer": null,
+    "order, names from matching": 2,
+    "group sizes": [
+     15,
+     84,
+     46,
+     24,
+     14,
+     16,
+     14,
+     20,
+     21,
+     38,
+     18,
+     26
+    ],
+    "ARI": {
+     "result": 0.1388732817787922,
+     "own": 0.15926523231435374,
+     "entity": 0.0019847379489192664,
+     "number": 0.0020465640036025135,
+     "template": 0.49323081074716757
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 336,
+    "right group": 0.40773809523809523,
+    "right group, same questions of wording 0": 0.6904761904761905,
+    "random groups: mean, 95 %": [
+     0.16489880952380953,
+     0.17857142857142858
+    ],
+    "centre distance: mean, max": [
+     1.0886553525924683,
+     1.5728448629379272
+    ],
+    "different names (own answer)": 9,
+    "order, names from own answer": null,
+    "order, names from matching": 4,
+    "group sizes": [
+     25,
+     19,
+     35,
+     26,
+     22,
+     84,
+     14,
+     14,
+     49,
+     14,
+     20,
+     14
+    ],
+    "ARI": {
+     "result": 0.15671666514580776,
+     "own": 0.169992982102493,
+     "entity": -0.0017762082255412465,
+     "number": -0.006767109592608449,
+     "template": 0.4959070594086491
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.8329360149977543,
+   "single starts, right group: mean, sd": [
+    0.3879464285714285,
+    0.02069356535048773
+   ],
+   "best number of groups (silhouette)": 10,
+   "silhouette": {
+    "2": 0.3305225372314453,
+    "3": 0.34887170791625977,
+    "4": 0.33707499504089355,
+    "5": 0.350649893283844,
+    "6": 0.36075061559677124,
+    "7": 0.3730253577232361,
+    "8": 0.38105425238609314,
+    "9": 0.3856014013290405,
+    "10": 0.39810967445373535,
+    "11": 0.3555113971233368,
+    "12": 0.3572562038898468,
+    "13": 0.3529549241065979,
+    "14": 0.35490790009498596,
+    "15": 0.3575642704963684,
+    "16": 0.2718551456928253
+   },
+   "untrained models, right group": [
+    0.10119047619047619,
+    0.08928571428571429,
+    0.09523809523809523,
+    0.08630952380952381,
+    0.08928571428571429
+   ]
+  },
+  "all four, wording subtracted": {
+   "model right": 0.7291666666666666,
+   "PCA 10 first": {
+    "n": 336,
+    "right group": 0.6101190476190477,
+    "right group, same questions of wording 0": 0.8095238095238095,
+    "random groups: mean, 95 %": [
+     0.16667857142857145,
+     0.18154761904761904
+    ],
+    "centre distance: mean, max": [
+     0.40939226746559143,
+     0.791556179523468
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 9,
+    "group sizes": [
+     35,
+     67,
+     28,
+     21,
+     38,
+     21,
+     19,
+     11,
+     29,
+     17,
+     30,
+     20
+    ],
+    "ARI": {
+     "result": 0.37470444628130944,
+     "own": 0.3807269291683674,
+     "entity": 0.03211203167951404,
+     "number": 0.022389433819540866,
+     "template": 0.14967858955655652
+    },
+    "good enough": false
+   },
+   "PCA 2 first": {
+    "n": 336,
+    "right group": 0.4375,
+    "right group, same questions of wording 0": 0.5357142857142857,
+    "random groups: mean, 95 %": [
+     0.16784523809523808,
+     0.18154761904761904
+    ],
+    "centre distance: mean, max": [
+     0.6288074254989624,
+     1.0057294368743896
+    ],
+    "different names (own answer)": 9,
+    "order, names from own answer": null,
+    "order, names from matching": 10,
+    "group sizes": [
+     35,
+     28,
+     31,
+     41,
+     24,
+     29,
+     25,
+     23,
+     14,
+     37,
+     12,
+     37
+    ],
+    "ARI": {
+     "result": 0.28352849218805126,
+     "own": 0.23854758961074018,
+     "entity": 0.0717081200834937,
+     "number": -0.003652795163166678,
+     "template": 0.07032179870920653
+    },
+    "good enough": false
+   },
+   "PCA 3 first": {
+    "n": 336,
+    "right group": 0.6458333333333334,
+    "right group, same questions of wording 0": 0.7976190476190477,
+    "random groups: mean, 95 %": [
+     0.16817857142857146,
+     0.18154761904761904
+    ],
+    "centre distance: mean, max": [
+     0.35120412707328796,
+     0.8122865557670593
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 9,
+    "group sizes": [
+     23,
+     18,
+     44,
+     22,
+     24,
+     26,
+     41,
+     23,
+     21,
+     29,
+     31,
+     34
+    ],
+    "ARI": {
+     "result": 0.47196806550976306,
+     "own": 0.4179686445111778,
+     "entity": 0.03288608887779381,
+     "number": -0.006711242743057107,
+     "template": 0.09639925726986849
+    },
+    "good enough": false
+   },
+   "PCA 5 first": {
+    "n": 336,
+    "right group": 0.6458333333333334,
+    "right group, same questions of wording 0": 0.7976190476190477,
+    "random groups: mean, 95 %": [
+     0.16684523809523813,
+     0.18154761904761904
+    ],
+    "centre distance: mean, max": [
+     0.37109145522117615,
+     0.6923220157623291
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 9,
+    "group sizes": [
+     33,
+     37,
+     22,
+     29,
+     62,
+     24,
+     28,
+     32,
+     14,
+     15,
+     20,
+     20
+    ],
+    "ARI": {
+     "result": 0.4278381404960845,
+     "own": 0.38291771683694614,
+     "entity": 0.0322667359023986,
+     "number": 0.012636781832219675,
+     "template": 0.15997669507892773
+    },
+    "good enough": false
+   },
+   "PCA 20 first": {
+    "n": 336,
+    "right group": 0.5892857142857143,
+    "right group, same questions of wording 0": 0.7619047619047619,
+    "random groups: mean, 95 %": [
+     0.16645833333333335,
+     0.18154761904761904
+    ],
+    "centre distance: mean, max": [
+     0.42969462275505066,
+     0.7493352293968201
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 9,
+    "group sizes": [
+     21,
+     75,
+     22,
+     28,
+     17,
+     18,
+     27,
+     21,
+     22,
+     20,
+     26,
+     39
+    ],
+    "ARI": {
+     "result": 0.3419169906448838,
+     "own": 0.3588298252799456,
+     "entity": 0.042472924397340885,
+     "number": 0.034513420072150636,
+     "template": 0.142126160576948
+    },
+    "good enough": false
+   },
+   "PCA 40 first": {
+    "n": 336,
+    "right group": 0.6160714285714286,
+    "right group, same questions of wording 0": 0.8095238095238095,
+    "random groups: mean, 95 %": [
+     0.16597619047619047,
+     0.18154761904761904
+    ],
+    "centre distance: mean, max": [
+     0.4114299714565277,
+     0.7857744097709656
+    ],
+    "different names (own answer)": 11,
+    "order, names from own answer": null,
+    "order, names from matching": 9,
+    "group sizes": [
+     21,
+     66,
+     17,
+     46,
+     30,
+     38,
+     22,
+     17,
+     20,
+     28,
+     17,
+     14
+    ],
+    "ARI": {
+     "result": 0.37768519064101175,
+     "own": 0.3770635503155345,
+     "entity": 0.03553939504527878,
+     "number": 0.02310219286352503,
+     "template": 0.12859535835033348
+    },
+    "good enough": false
+   },
+   "k-means first": {
+    "n": 336,
+    "right group": 0.5952380952380952,
+    "right group, same questions of wording 0": 0.75,
+    "random groups: mean, 95 %": [
+     0.16732738095238095,
+     0.18154761904761904
+    ],
+    "centre distance: mean, max": [
+     0.4200633466243744,
+     0.8119916319847107
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 7,
+    "group sizes": [
+     20,
+     65,
+     21,
+     24,
+     43,
+     19,
+     25,
+     21,
+     27,
+     17,
+     20,
+     34
+    ],
+    "ARI": {
+     "result": 0.36667511073937037,
+     "own": 0.3761747605464599,
+     "entity": 0.0469740957013623,
+     "number": 0.04810127089945551,
+     "template": 0.10741011364247668
+    },
+    "good enough": false
+   },
+   "Ward, PCA 10": {
+    "n": 336,
+    "right group": 0.6011904761904762,
+    "right group, same questions of wording 0": 0.7738095238095238,
+    "random groups: mean, 95 %": [
+     0.16507738095238098,
+     0.18154761904761904
+    ],
+    "centre distance: mean, max": [
+     0.41955283284187317,
+     0.7575790286064148
+    ],
+    "different names (own answer)": 10,
+    "order, names from own answer": null,
+    "order, names from matching": 9,
+    "group sizes": [
+     35,
+     36,
+     25,
+     30,
+     28,
+     21,
+     16,
+     22,
+     16,
+     79,
+     17,
+     11
+    ],
+    "ARI": {
+     "result": 0.3468820146191546,
+     "own": 0.35039625733942475,
+     "entity": 0.02139303891211442,
+     "number": 0.016323299668300054,
+     "template": 0.18955085074878553
+    },
+    "good enough": false
+   },
+   "same groups: PCA 10 first vs. k-means first (ARI)": 0.6647657555291847,
+   "single starts, right group: mean, sd": [
+    0.6089285714285714,
+    0.04608064805138812
+   ],
+   "best number of groups (silhouette)": 16,
+   "silhouette": {
+    "2": 0.15468356013298035,
+    "3": 0.1576649397611618,
+    "4": 0.1600351780653,
+    "5": 0.20372168719768524,
+    "6": 0.2026166468858719,
+    "7": 0.22869886457920074,
+    "8": 0.23881781101226807,
+    "9": 0.22097718715667725,
+    "10": 0.22821126878261566,
+    "11": 0.2485882192850113,
+    "12": 0.2702942192554474,
+    "13": 0.2761111557483673,
+    "14": 0.2846386730670929,
+    "15": 0.2966395318508148,
+    "16": 0.30346256494522095
+   },
+   "untrained models, right group": [
+    0.12797619047619047,
+    0.10119047619047619,
+    0.10714285714285714,
+    0.10416666666666667,
+    0.11904761904761904
+   ]
+  },
+  "outputs, w0": {
+   "n": 84,
+   "right group": 1.0,
+   "right group, same questions of wording 0": 1.0,
+   "random groups: mean, 95 %": [
+    0.2705238095238095,
+    0.30952380952380953
+   ],
+   "centre distance: mean, max": [
+    0.0,
+    0.0
+   ],
+   "different names (own answer)": 12,
+   "order, names from own answer": 12,
+   "order, names from matching": 12,
+   "group sizes": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "ARI": {
+    "result": 1.0,
+    "own": 0.972247228580982,
+    "entity": -0.07792207792207792,
+    "number": -0.10320562939796717,
+    "template": 0.0
+   },
+   "good enough": true,
+   "agrees with own answer": 0.9880952380952381
+  },
+  "outputs, w1": {
+   "n": 84,
+   "right group": 0.9285714285714286,
+   "right group, same questions of wording 0": 0.9285714285714286,
+   "random groups: mean, 95 %": [
+    0.26766666666666666,
+    0.30952380952380953
+   ],
+   "centre distance: mean, max": [
+    0.06742563098669052,
+    0.17749036848545074
+   ],
+   "different names (own answer)": 12,
+   "order, names from own answer": 12,
+   "order, names from matching": 12,
+   "group sizes": [
+    7,
+    8,
+    8,
+    6,
+    7,
+    7,
+    8,
+    7,
+    6,
+    8,
+    6,
+    6
+   ],
+   "ARI": {
+    "result": 0.8471298475391384,
+    "own": 0.9537918718232363,
+    "entity": -0.07433746034994372,
+    "number": -0.0920647863311219,
+    "template": 0.0
+   },
+   "good enough": true,
+   "agrees with own answer": 0.9761904761904762
+  }
+ }
+}

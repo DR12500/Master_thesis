@@ -1,0 +1,200 @@
+{
+  "samples": [
+    {
+      "raw_input": "Q: If today is Monday, what day is one days later?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Monday, what day is two days later?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Monday, what day is three days later?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Monday, what day is four days later?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Monday, what day is five days later?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Monday, what day is six days later?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: If today is Monday, what day is seven days later?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day is one days later?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day is two days later?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day is three days later?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day is four days later?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day is five days later?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day is six days later?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Tuesday, what day is seven days later?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day is one days later?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day is two days later?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day is three days later?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day is four days later?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day is five days later?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day is six days later?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Wednesday, what day is seven days later?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day is one days later?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day is two days later?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day is three days later?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day is four days later?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day is five days later?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day is six days later?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Thursday, what day is seven days later?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day is one days later?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day is two days later?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day is three days later?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day is four days later?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day is five days later?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day is six days later?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Friday, what day is seven days later?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day is one days later?\nA:",
+      "raw_output": " Sunday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day is two days later?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day is three days later?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day is four days later?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day is five days later?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day is six days later?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Saturday, what day is seven days later?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day is one days later?\nA:",
+      "raw_output": " Monday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day is two days later?\nA:",
+      "raw_output": " Tuesday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day is three days later?\nA:",
+      "raw_output": " Wednesday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day is four days later?\nA:",
+      "raw_output": " Thursday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day is five days later?\nA:",
+      "raw_output": " Friday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day is six days later?\nA:",
+      "raw_output": " Saturday"
+    },
+    {
+      "raw_input": "Q: If today is Sunday, what day is seven days later?\nA:",
+      "raw_output": " Sunday"
+    }
+  ]
+}

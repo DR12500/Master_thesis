@@ -1,0 +1,882 @@
+{
+ "weekdays w0": {
+  "questions": 49,
+  "share on names": 0.7436551451683044,
+  "one name has more than all other words together": 0.9387755393981934,
+  "the right name has more than all other words together": 0.8775510204081632,
+  "right among the names": 0.9387755102040817,
+  "ruler: closed, neighbours right, of": {
+   "8 | as before": [
+    true,
+    7,
+    7
+   ],
+   "8 | right order": [
+    true,
+    7,
+    7
+   ],
+   "names | as before": [
+    true,
+    7,
+    7
+   ],
+   "names | right order": [
+    true,
+    7,
+    7
+   ]
+  },
+  "energy": {
+   "8 | ruler as before": {
+    "curve": 0.32151520748933154,
+    "line": 0.9230536598534811,
+    "sd curve": 0.14567402199915996,
+    "sd line": 0.5210204945255581,
+    "n": 21,
+    "curve lower in": 14,
+    "p": 4.368002216560872e-05,
+    "curve wins": true
+   },
+   "8 | ruler right order": {
+    "curve": 0.36563234740779516,
+    "line": 0.9212929528383982,
+    "sd curve": 0.15410344031360712,
+    "sd line": 0.5194789328014475,
+    "n": 21,
+    "curve lower in": 15,
+    "p": 0.00010445942531417892,
+    "curve wins": true
+   },
+   "names | ruler as before": {
+    "curve": 0.3707371453444163,
+    "line": 1.1998930726022947,
+    "sd curve": 0.19922293672195324,
+    "sd line": 0.7091841853537596,
+    "n": 21,
+    "curve lower in": 14,
+    "p": 3.952428051025819e-05,
+    "curve wins": true
+   },
+   "names | ruler right order": {
+    "curve": 0.43845025982175556,
+    "line": 1.2022369149185361,
+    "sd curve": 0.232246240605213,
+    "sd line": 0.7087915382155372,
+    "n": 21,
+    "curve lower in": 14,
+    "p": 0.00010117999881817257,
+    "curve wins": true
+   }
+  },
+  "trips": {
+   "geometric": {
+    "names in between": 14,
+    "shows all of them": 14,
+    "shows a wrong name": 0,
+    "of": 21
+   },
+   "linear": {
+    "names in between": 14,
+    "shows all of them": 1,
+    "shows a wrong name": 0,
+    "of": 21
+   }
+  },
+  "check geometric": 2.390146255493164e-05,
+  "check linear": 0.00014090538024902344,
+  "check ok": true
+ },
+ "weekdays w1": {
+  "questions": 49,
+  "share on names": 0.7921186089515686,
+  "one name has more than all other words together": 0.9795918464660645,
+  "the right name has more than all other words together": 0.9183673469387755,
+  "right among the names": 0.9183673469387755,
+  "ruler: closed, neighbours right, of": {
+   "8 | as before": [
+    true,
+    7,
+    7
+   ],
+   "8 | right order": [
+    true,
+    7,
+    7
+   ],
+   "names | as before": [
+    true,
+    7,
+    7
+   ],
+   "names | right order": [
+    true,
+    7,
+    7
+   ]
+  },
+  "energy": {
+   "8 | ruler as before": {
+    "curve": 0.34769261521952494,
+    "line": 0.7624851050121444,
+    "sd curve": 0.114504771032566,
+    "sd line": 0.4723031365368982,
+    "n": 21,
+    "curve lower in": 14,
+    "p": 0.0007070406719218376,
+    "curve wins": true
+   },
+   "8 | ruler right order": {
+    "curve": 0.3458480898823057,
+    "line": 0.762204246152015,
+    "sd curve": 0.10451293105885094,
+    "sd line": 0.4734398869015443,
+    "n": 21,
+    "curve lower in": 14,
+    "p": 0.000690547273062176,
+    "curve wins": true
+   },
+   "names | ruler as before": {
+    "curve": 0.4011450381506057,
+    "line": 0.9358558782509395,
+    "sd curve": 0.14090837337416284,
+    "sd line": 0.6027539054511009,
+    "n": 21,
+    "curve lower in": 14,
+    "p": 0.0006522439546695567,
+    "curve wins": true
+   },
+   "names | ruler right order": {
+    "curve": 0.3982364372128532,
+    "line": 0.935086727142334,
+    "sd curve": 0.12644434894348214,
+    "sd line": 0.60358730107923,
+    "n": 21,
+    "curve lower in": 14,
+    "p": 0.0006271891165416432,
+    "curve wins": true
+   }
+  },
+  "trips": {
+   "geometric": {
+    "names in between": 14,
+    "shows all of them": 14,
+    "shows a wrong name": 0,
+    "of": 21
+   },
+   "linear": {
+    "names in between": 14,
+    "shows all of them": 2,
+    "shows a wrong name": 0,
+    "of": 21
+   }
+  },
+  "check geometric": 4.678964614868164e-05,
+  "check linear": 0.0002887845039367676,
+  "check ok": true
+ },
+ "weekdays w2": {
+  "questions": 49,
+  "share on names": 0.3676318824291229,
+  "one name has more than all other words together": 0.0,
+  "the right name has more than all other words together": 0.0,
+  "right among the names": 0.673469387755102,
+  "ruler: closed, neighbours right, of": {
+   "8 | as before": [
+    true,
+    7,
+    7
+   ],
+   "8 | right order": [
+    true,
+    7,
+    7
+   ],
+   "names | as before": [
+    true,
+    7,
+    7
+   ],
+   "names | right order": [
+    true,
+    7,
+    7
+   ]
+  },
+  "energy": {
+   "8 | ruler as before": {
+    "curve": 0.7551748335716271,
+    "line": 0.2157975115946361,
+    "sd curve": 0.5327865642003626,
+    "sd line": 0.1191615515824038,
+    "n": 21,
+    "curve lower in": 1,
+    "p": 7.649875934878369e-05,
+    "curve wins": false
+   },
+   "8 | ruler right order": {
+    "curve": 0.705868566320056,
+    "line": 0.21485537397009985,
+    "sd curve": 0.48280812305129966,
+    "sd line": 0.11860056418239111,
+    "n": 21,
+    "curve lower in": 1,
+    "p": 7.109929825132348e-05,
+    "curve wins": false
+   },
+   "names | ruler as before": {
+    "curve": 1.39777457572165,
+    "line": 0.5511166460457302,
+    "sd curve": 0.8617593312834404,
+    "sd line": 0.33543558354689823,
+    "n": 21,
+    "curve lower in": 1,
+    "p": 8.241055106706086e-05,
+    "curve wins": false
+   },
+   "names | ruler right order": {
+    "curve": 1.3476355508679436,
+    "line": 0.546316283089774,
+    "sd curve": 0.8137520694089169,
+    "sd line": 0.3307192069520622,
+    "n": 21,
+    "curve lower in": 1,
+    "p": 9.494291087290334e-05,
+    "curve wins": false
+   }
+  },
+  "trips": {
+   "geometric": {
+    "names in between": 14,
+    "shows all of them": 8,
+    "shows a wrong name": 15,
+    "of": 21
+   },
+   "linear": {
+    "names in between": 14,
+    "shows all of them": 1,
+    "shows a wrong name": 3,
+    "of": 21
+   }
+  },
+  "check geometric": 0.004713118076324463,
+  "check linear": 6.279349327087402e-05,
+  "check ok": true
+ },
+ "weekdays w2, right order (E45)": {
+  "questions": 49,
+  "share on names": 0.3673182427883148,
+  "one name has more than all other words together": 0.0,
+  "the right name has more than all other words together": 0.0,
+  "right among the names": 0.673469387755102,
+  "ruler: closed, neighbours right, of": {
+   "8 | as before": [
+    true,
+    7,
+    7
+   ],
+   "8 | right order": [
+    true,
+    7,
+    7
+   ],
+   "names | as before": [
+    true,
+    7,
+    7
+   ],
+   "names | right order": [
+    true,
+    7,
+    7
+   ]
+  },
+  "energy": {
+   "8 | ruler as before": {
+    "curve": 0.3417163079693204,
+    "line": 0.2100149050709747,
+    "sd curve": 0.2588400134835076,
+    "sd line": 0.11595390539353218,
+    "n": 21,
+    "curve lower in": 7,
+    "p": 0.031219502370560336,
+    "curve wins": false
+   },
+   "8 | ruler right order": {
+    "curve": 0.3418014381258261,
+    "line": 0.20897852824557395,
+    "sd curve": 0.2518046592104085,
+    "sd line": 0.11524271832782458,
+    "n": 21,
+    "curve lower in": 6,
+    "p": 0.024010735852032086,
+    "curve wins": false
+   },
+   "names | ruler as before": {
+    "curve": 0.7175715466340383,
+    "line": 0.5378988182970456,
+    "sd curve": 0.5751363857844004,
+    "sd line": 0.3302778542346968,
+    "n": 21,
+    "curve lower in": 9,
+    "p": 0.20118714537881022,
+    "curve wins": false
+   },
+   "names | ruler right order": {
+    "curve": 0.717707039699668,
+    "line": 0.5335639864206314,
+    "sd curve": 0.523451976853511,
+    "sd line": 0.3258894408455617,
+    "n": 21,
+    "curve lower in": 8,
+    "p": 0.146440926580897,
+    "curve wins": false
+   }
+  },
+  "trips": {
+   "geometric": {
+    "names in between": 14,
+    "shows all of them": 14,
+    "shows a wrong name": 0,
+    "of": 21
+   },
+   "linear": {
+    "names in between": 14,
+    "shows all of them": 1,
+    "shows a wrong name": 3,
+    "of": 21
+   }
+  },
+  "check geometric": 0.0005660057067871094,
+  "check linear": 3.477931022644043e-05,
+  "check ok": true
+ },
+ "weekdays w2 + It will be (E31)": {
+  "questions": 49,
+  "share on names": 0.7443620562553406,
+  "one name has more than all other words together": 0.795918345451355,
+  "the right name has more than all other words together": 0.7551020408163265,
+  "right among the names": 0.8775510204081632,
+  "ruler: closed, neighbours right, of": {
+   "8 | as before": [
+    true,
+    7,
+    7
+   ],
+   "8 | right order": [
+    true,
+    7,
+    7
+   ],
+   "names | as before": [
+    true,
+    7,
+    7
+   ],
+   "names | right order": [
+    true,
+    7,
+    7
+   ]
+  },
+  "energy": {
+   "8 | ruler as before": {
+    "curve": 1.288504699865977,
+    "line": 0.7533417404407546,
+    "sd curve": 0.5012733594485568,
+    "sd line": 0.4218110383130564,
+    "n": 21,
+    "curve lower in": 3,
+    "p": 8.368330658754694e-05,
+    "curve wins": false
+   },
+   "8 | ruler right order": {
+    "curve": 1.3361670545169286,
+    "line": 0.7466593498275393,
+    "sd curve": 0.5346921999246276,
+    "sd line": 0.4255495578757373,
+    "n": 21,
+    "curve lower in": 3,
+    "p": 5.1568143894401506e-05,
+    "curve wins": false
+   },
+   "names | ruler as before": {
+    "curve": 1.4650436384337289,
+    "line": 0.9431365394876117,
+    "sd curve": 0.5928197138772527,
+    "sd line": 0.5595010456150504,
+    "n": 21,
+    "curve lower in": 4,
+    "p": 0.0007467580305966329,
+    "curve wins": false
+   },
+   "names | ruler right order": {
+    "curve": 1.5092115849256516,
+    "line": 0.9303213336638042,
+    "sd curve": 0.6182393753039566,
+    "sd line": 0.5672052709706513,
+    "n": 21,
+    "curve lower in": 4,
+    "p": 0.00040457130177967666,
+    "curve wins": false
+   }
+  },
+  "trips": {
+   "geometric": {
+    "names in between": 14,
+    "shows all of them": 8,
+    "shows a wrong name": 15,
+    "of": 21
+   },
+   "linear": {
+    "names in between": 14,
+    "shows all of them": 0,
+    "shows a wrong name": 0,
+    "of": 21
+   }
+  },
+  "check geometric": 0.0017944574356079102,
+  "check linear": 0.00036156177520751953,
+  "check ok": true
+ },
+ "months w0": {
+  "questions": 84,
+  "share on names": 0.6893269419670105,
+  "one name has more than all other words together": 0.9047619104385376,
+  "the right name has more than all other words together": 0.9047619047619048,
+  "right among the names": 0.9880952380952381,
+  "ruler: closed, neighbours right, of": {
+   "8 | as before": [
+    true,
+    12,
+    12
+   ],
+   "8 | right order": [
+    true,
+    12,
+    12
+   ],
+   "names | as before": [
+    true,
+    12,
+    12
+   ],
+   "names | right order": [
+    true,
+    12,
+    12
+   ]
+  },
+  "energy": {
+   "8 | ruler as before": {
+    "curve": 0.37122452914714815,
+    "line": 1.083983863592148,
+    "sd curve": 0.08884608113513619,
+    "sd line": 0.38331050190906585,
+    "n": 50,
+    "curve lower in": 48,
+    "p": 4.630420218550416e-18,
+    "curve wins": true
+   },
+   "8 | ruler right order": {
+    "curve": 0.3804179918766022,
+    "line": 1.0840554344654083,
+    "sd curve": 0.09418500525822182,
+    "sd line": 0.3878513395212348,
+    "n": 50,
+    "curve lower in": 47,
+    "p": 8.251840438300631e-18,
+    "curve wins": true
+   },
+   "names | ruler as before": {
+    "curve": 0.43691319644451143,
+    "line": 1.528305766582489,
+    "sd curve": 0.11541242855719562,
+    "sd line": 0.6244655929043037,
+    "n": 50,
+    "curve lower in": 49,
+    "p": 3.408765018155918e-17,
+    "curve wins": true
+   },
+   "names | ruler right order": {
+    "curve": 0.44461741149425504,
+    "line": 1.5246596544981004,
+    "sd curve": 0.12146968188859539,
+    "sd line": 0.6323564695048309,
+    "n": 50,
+    "curve lower in": 47,
+    "p": 6.594457266763191e-17,
+    "curve wins": true
+   }
+  },
+  "trips": {
+   "geometric": {
+    "names in between": 39,
+    "shows all of them": 39,
+    "shows a wrong name": 0,
+    "of": 50
+   },
+   "linear": {
+    "names in between": 39,
+    "shows all of them": 0,
+    "shows a wrong name": 0,
+    "of": 50
+   }
+  },
+  "check geometric": 1.9371509552001953e-05,
+  "check linear": 0.0005056858062744141,
+  "check ok": true
+ },
+ "months w1": {
+  "questions": 84,
+  "share on names": 0.8049730658531189,
+  "one name has more than all other words together": 0.9642857313156128,
+  "the right name has more than all other words together": 0.8809523809523809,
+  "right among the names": 0.8928571428571429,
+  "ruler: closed, neighbours right, of": {
+   "8 | as before": [
+    true,
+    12,
+    12
+   ],
+   "8 | right order": [
+    true,
+    12,
+    12
+   ],
+   "names | as before": [
+    true,
+    12,
+    12
+   ],
+   "names | right order": [
+    true,
+    12,
+    12
+   ]
+  },
+  "energy": {
+   "8 | ruler as before": {
+    "curve": 0.6446013149619102,
+    "line": 1.3271378061175347,
+    "sd curve": 0.30977028312831456,
+    "sd line": 0.47297305183561655,
+    "n": 50,
+    "curve lower in": 46,
+    "p": 8.525850993841658e-15,
+    "curve wins": true
+   },
+   "8 | ruler right order": {
+    "curve": 0.6465262791514397,
+    "line": 1.3229681825637818,
+    "sd curve": 0.31995473640729266,
+    "sd line": 0.4781919151378969,
+    "n": 50,
+    "curve lower in": 45,
+    "p": 2.3642175357591482e-14,
+    "curve wins": true
+   },
+   "names | ruler as before": {
+    "curve": 0.763325369656086,
+    "line": 1.628374183177948,
+    "sd curve": 0.38565106497935886,
+    "sd line": 0.6228275290532373,
+    "n": 50,
+    "curve lower in": 45,
+    "p": 1.8461586290650063e-14,
+    "curve wins": true
+   },
+   "names | ruler right order": {
+    "curve": 0.7675056686997414,
+    "line": 1.6192455333471298,
+    "sd curve": 0.40071354899307393,
+    "sd line": 0.6241417781869001,
+    "n": 50,
+    "curve lower in": 45,
+    "p": 6.805073412918915e-14,
+    "curve wins": true
+   }
+  },
+  "trips": {
+   "geometric": {
+    "names in between": 39,
+    "shows all of them": 39,
+    "shows a wrong name": 0,
+    "of": 50
+   },
+   "linear": {
+    "names in between": 39,
+    "shows all of them": 0,
+    "shows a wrong name": 0,
+    "of": 50
+   }
+  },
+  "check geometric": 0.0026622414588928223,
+  "check linear": 0.0003091096878051758,
+  "check ok": true
+ },
+ "months w2": {
+  "questions": 84,
+  "share on names": 0.2239471822977066,
+  "one name has more than all other words together": 0.0,
+  "the right name has more than all other words together": 0.0,
+  "right among the names": 0.7738095238095238,
+  "ruler: closed, neighbours right, of": {
+   "8 | as before": [
+    true,
+    12,
+    12
+   ],
+   "8 | right order": [
+    true,
+    12,
+    12
+   ],
+   "names | as before": [
+    true,
+    12,
+    12
+   ],
+   "names | right order": [
+    true,
+    12,
+    12
+   ]
+  },
+  "energy": {
+   "8 | ruler as before": {
+    "curve": 6.381529465317726,
+    "line": 0.33767149299383165,
+    "sd curve": 8.354174967350389,
+    "sd line": 0.07916192834034326,
+    "n": 50,
+    "curve lower in": 2,
+    "p": 5.756915822611464e-06,
+    "curve wins": false
+   },
+   "8 | ruler right order": {
+    "curve": 6.290087347626686,
+    "line": 0.3287426128983498,
+    "sd curve": 8.10410429779509,
+    "sd line": 0.07617856631390499,
+    "n": 50,
+    "curve lower in": 2,
+    "p": 4.311425358085174e-06,
+    "curve wins": false
+   },
+   "names | ruler as before": {
+    "curve": 6.041391921043396,
+    "line": 1.4450230526924133,
+    "sd curve": 3.4901812614319083,
+    "sd line": 0.3072628848099474,
+    "n": 50,
+    "curve lower in": 2,
+    "p": 1.01176887118333e-11,
+    "curve wins": false
+   },
+   "names | ruler right order": {
+    "curve": 8.439422211647035,
+    "line": 1.4153704512119294,
+    "sd curve": 6.915159257239131,
+    "sd line": 0.3149690789098463,
+    "n": 50,
+    "curve lower in": 2,
+    "p": 7.4476023712315985e-09,
+    "curve wins": false
+   }
+  },
+  "trips": {
+   "geometric": {
+    "names in between": 39,
+    "shows all of them": 5,
+    "shows a wrong name": 39,
+    "of": 50
+   },
+   "linear": {
+    "names in between": 39,
+    "shows all of them": 0,
+    "shows a wrong name": 1,
+    "of": 50
+   }
+  },
+  "check geometric": 0.5703868865966797,
+  "check linear": 0.0003046989440917969,
+  "check ok": false
+ },
+ "months w2, order given (E30)": {
+  "questions": 84,
+  "share on names": 0.2256285399198532,
+  "one name has more than all other words together": 0.0,
+  "the right name has more than all other words together": 0.0,
+  "right among the names": 0.7738095238095238,
+  "ruler: closed, neighbours right, of": {
+   "8 | as before": [
+    true,
+    12,
+    12
+   ],
+   "8 | right order": [
+    true,
+    12,
+    12
+   ],
+   "names | as before": [
+    true,
+    12,
+    12
+   ],
+   "names | right order": [
+    true,
+    12,
+    12
+   ]
+  },
+  "energy": {
+   "8 | ruler as before": {
+    "curve": 0.3048851490020752,
+    "line": 0.33463129550218584,
+    "sd curve": 0.08024467099154013,
+    "sd line": 0.07851643616667466,
+    "n": 50,
+    "curve lower in": 33,
+    "p": 0.0010620945568106197,
+    "curve wins": true
+   },
+   "8 | ruler right order": {
+    "curve": 0.3048838108778,
+    "line": 0.334620304107666,
+    "sd curve": 0.08028763291073478,
+    "sd line": 0.07848420671686174,
+    "n": 50,
+    "curve lower in": 33,
+    "p": 0.001074674519045006,
+    "curve wins": true
+   },
+   "names | ruler as before": {
+    "curve": 1.1666935288906097,
+    "line": 1.4579797554016114,
+    "sd curve": 0.2884481518458949,
+    "sd line": 0.3109473181257692,
+    "n": 50,
+    "curve lower in": 43,
+    "p": 1.6600038158064478e-10,
+    "curve wins": true
+   },
+   "names | ruler right order": {
+    "curve": 1.1148806536197662,
+    "line": 1.4283190417289733,
+    "sd curve": 0.25404154573671095,
+    "sd line": 0.3183111141033571,
+    "n": 50,
+    "curve lower in": 41,
+    "p": 2.1475571359394527e-11,
+    "curve wins": true
+   }
+  },
+  "trips": {
+   "geometric": {
+    "names in between": 39,
+    "shows all of them": 39,
+    "shows a wrong name": 3,
+    "of": 50
+   },
+   "linear": {
+    "names in between": 39,
+    "shows all of them": 0,
+    "shows a wrong name": 1,
+    "of": 50
+   }
+  },
+  "check geometric": 0.0001347959041595459,
+  "check linear": 0.0005645006895065308,
+  "check ok": true
+ },
+ "months w2 + It will be (E24)": {
+  "questions": 84,
+  "share on names": 0.8605163097381592,
+  "one name has more than all other words together": 1.0,
+  "the right name has more than all other words together": 1.0,
+  "right among the names": 1.0,
+  "ruler: closed, neighbours right, of": {
+   "8 | as before": [
+    true,
+    12,
+    12
+   ],
+   "8 | right order": [
+    true,
+    12,
+    12
+   ],
+   "names | as before": [
+    true,
+    12,
+    12
+   ],
+   "names | right order": [
+    true,
+    12,
+    12
+   ]
+  },
+  "energy": {
+   "8 | ruler as before": {
+    "curve": 0.39109438508749006,
+    "line": 1.3915405410528183,
+    "sd curve": 0.08327455002632714,
+    "sd line": 0.5515442416549012,
+    "n": 50,
+    "curve lower in": 47,
+    "p": 7.664308071865972e-18,
+    "curve wins": true
+   },
+   "8 | ruler right order": {
+    "curve": 0.38532901138067244,
+    "line": 1.3830530554056168,
+    "sd curve": 0.08606908611698375,
+    "sd line": 0.551238377423009,
+    "n": 50,
+    "curve lower in": 49,
+    "p": 7.557569906095586e-18,
+    "curve wins": true
+   },
+   "names | ruler as before": {
+    "curve": 0.43627868592739105,
+    "line": 1.6068697333335877,
+    "sd curve": 0.0945537275084373,
+    "sd line": 0.6591354273525254,
+    "n": 50,
+    "curve lower in": 47,
+    "p": 1.881187356026674e-17,
+    "curve wins": true
+   },
+   "names | ruler right order": {
+    "curve": 0.42936341106891635,
+    "line": 1.597759135365486,
+    "sd curve": 0.09518009143985007,
+    "sd line": 0.6575319668746538,
+    "n": 50,
+    "curve lower in": 46,
+    "p": 1.618307243190988e-17,
+    "curve wins": true
+   }
+  },
+  "trips": {
+   "geometric": {
+    "names in between": 39,
+    "shows all of them": 39,
+    "shows a wrong name": 0,
+    "of": 50
+   },
+   "linear": {
+    "names in between": 39,
+    "shows all of them": 0,
+    "shows a wrong name": 0,
+    "of": 50
+   }
+  },
+  "check geometric": 1.341104507446289e-05,
+  "check linear": 0.0003848075866699219,
+  "check ok": true
+ }
+}
