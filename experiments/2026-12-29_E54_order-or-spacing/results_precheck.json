@@ -1,0 +1,71 @@
+{
+ "E52 D": {
+  "order": [
+   "Dec",
+   "Nov",
+   "Jan",
+   "Sep",
+   "Mar",
+   "Jul",
+   "May",
+   "Jun",
+   "Apr",
+   "Aug",
+   "Feb",
+   "Oct"
+  ],
+  "smallest and largest gap (1 = even)": [
+   0.01896151527762413,
+   2.4959349632263184
+  ],
+  "swing, mean": 16.74224090576172,
+  "swing, largest": 23.77410316467285,
+  "curve misses an average by at most": 0.0001797375298338011
+ },
+ "a": {
+  "order": [
+   "Dec",
+   "Nov",
+   "Jan",
+   "Sep",
+   "Mar",
+   "Jul",
+   "May",
+   "Jun",
+   "Apr",
+   "Aug",
+   "Feb",
+   "Oct"
+  ],
+  "smallest and largest gap (1 = even)": [
+   0.9999997615814209,
+   1.0000007152557373
+  ],
+  "swing, mean": 0.72586989402771,
+  "swing, largest": 0.7840129733085632,
+  "curve misses an average by at most": 4.300281034375075e-06
+ },
+ "b": {
+  "order": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ],
+  "smallest and largest gap (1 = even)": [
+   0.9999997615814209,
+   1.0000007152557373
+  ],
+  "swing, mean": 0.6848503351211548,
+  "swing, largest": 0.7849312424659729,
+  "curve misses an average by at most": 4.023280780529603e-06
+ }
+}

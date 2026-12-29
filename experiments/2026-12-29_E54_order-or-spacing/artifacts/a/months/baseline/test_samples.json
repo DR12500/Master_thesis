@@ -1,0 +1,340 @@
+{
+  "samples": [
+    {
+      "raw_input": "Q: It is January now. What month is it in one months?\nA: It is",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: It is January now. What month is it in two months?\nA: It is",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: It is January now. What month is it in three months?\nA: It is",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: It is January now. What month is it in four months?\nA: It is",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: It is January now. What month is it in five months?\nA: It is",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: It is January now. What month is it in six months?\nA: It is",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: It is January now. What month is it in seven months?\nA: It is",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: It is February now. What month is it in one months?\nA: It is",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: It is February now. What month is it in two months?\nA: It is",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: It is February now. What month is it in three months?\nA: It is",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: It is February now. What month is it in four months?\nA: It is",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: It is February now. What month is it in five months?\nA: It is",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: It is February now. What month is it in six months?\nA: It is",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: It is February now. What month is it in seven months?\nA: It is",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: It is March now. What month is it in one months?\nA: It is",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: It is March now. What month is it in two months?\nA: It is",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: It is March now. What month is it in three months?\nA: It is",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: It is March now. What month is it in four months?\nA: It is",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: It is March now. What month is it in five months?\nA: It is",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: It is March now. What month is it in six months?\nA: It is",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: It is March now. What month is it in seven months?\nA: It is",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: It is April now. What month is it in one months?\nA: It is",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: It is April now. What month is it in two months?\nA: It is",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: It is April now. What month is it in three months?\nA: It is",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: It is April now. What month is it in four months?\nA: It is",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: It is April now. What month is it in five months?\nA: It is",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: It is April now. What month is it in six months?\nA: It is",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: It is April now. What month is it in seven months?\nA: It is",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: It is May now. What month is it in one months?\nA: It is",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: It is May now. What month is it in two months?\nA: It is",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: It is May now. What month is it in three months?\nA: It is",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: It is May now. What month is it in four months?\nA: It is",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: It is May now. What month is it in five months?\nA: It is",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: It is May now. What month is it in six months?\nA: It is",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: It is May now. What month is it in seven months?\nA: It is",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: It is June now. What month is it in one months?\nA: It is",
+      "raw_output": " July"
+    },
+    {
+      "raw_input": "Q: It is June now. What month is it in two months?\nA: It is",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: It is June now. What month is it in three months?\nA: It is",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: It is June now. What month is it in four months?\nA: It is",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: It is June now. What month is it in five months?\nA: It is",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: It is June now. What month is it in six months?\nA: It is",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: It is June now. What month is it in seven months?\nA: It is",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: It is July now. What month is it in one months?\nA: It is",
+      "raw_output": " August"
+    },
+    {
+      "raw_input": "Q: It is July now. What month is it in two months?\nA: It is",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: It is July now. What month is it in three months?\nA: It is",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: It is July now. What month is it in four months?\nA: It is",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: It is July now. What month is it in five months?\nA: It is",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: It is July now. What month is it in six months?\nA: It is",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: It is July now. What month is it in seven months?\nA: It is",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: It is August now. What month is it in one months?\nA: It is",
+      "raw_output": " September"
+    },
+    {
+      "raw_input": "Q: It is August now. What month is it in two months?\nA: It is",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: It is August now. What month is it in three months?\nA: It is",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: It is August now. What month is it in four months?\nA: It is",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: It is August now. What month is it in five months?\nA: It is",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: It is August now. What month is it in six months?\nA: It is",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: It is August now. What month is it in seven months?\nA: It is",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: It is September now. What month is it in one months?\nA: It is",
+      "raw_output": " October"
+    },
+    {
+      "raw_input": "Q: It is September now. What month is it in two months?\nA: It is",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: It is September now. What month is it in three months?\nA: It is",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: It is September now. What month is it in four months?\nA: It is",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: It is September now. What month is it in five months?\nA: It is",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: It is September now. What month is it in six months?\nA: It is",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: It is September now. What month is it in seven months?\nA: It is",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: It is October now. What month is it in one months?\nA: It is",
+      "raw_output": " November"
+    },
+    {
+      "raw_input": "Q: It is October now. What month is it in two months?\nA: It is",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: It is October now. What month is it in three months?\nA: It is",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: It is October now. What month is it in four months?\nA: It is",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: It is October now. What month is it in five months?\nA: It is",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: It is October now. What month is it in six months?\nA: It is",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: It is October now. What month is it in seven months?\nA: It is",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: It is November now. What month is it in one months?\nA: It is",
+      "raw_output": " December"
+    },
+    {
+      "raw_input": "Q: It is November now. What month is it in two months?\nA: It is",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: It is November now. What month is it in three months?\nA: It is",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: It is November now. What month is it in four months?\nA: It is",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: It is November now. What month is it in five months?\nA: It is",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: It is November now. What month is it in six months?\nA: It is",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: It is November now. What month is it in seven months?\nA: It is",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: It is December now. What month is it in one months?\nA: It is",
+      "raw_output": " January"
+    },
+    {
+      "raw_input": "Q: It is December now. What month is it in two months?\nA: It is",
+      "raw_output": " February"
+    },
+    {
+      "raw_input": "Q: It is December now. What month is it in three months?\nA: It is",
+      "raw_output": " March"
+    },
+    {
+      "raw_input": "Q: It is December now. What month is it in four months?\nA: It is",
+      "raw_output": " April"
+    },
+    {
+      "raw_input": "Q: It is December now. What month is it in five months?\nA: It is",
+      "raw_output": " May"
+    },
+    {
+      "raw_input": "Q: It is December now. What month is it in six months?\nA: It is",
+      "raw_output": " June"
+    },
+    {
+      "raw_input": "Q: It is December now. What month is it in seven months?\nA: It is",
+      "raw_output": " July"
+    }
+  ]
+}

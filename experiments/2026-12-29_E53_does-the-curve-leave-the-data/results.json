@@ -1,0 +1,5274 @@
+{
+ "criteria": {
+  "1 months: swing > 2x": {
+   "months w2 (E23)": 23.714083636806052,
+   "months B (E48)": 15.68773825555882,
+   "months D (E52)": 20.31745987657402
+  },
+  "2 spearman >= 0.5, p < 0.01": {
+   "months w2 (E23)": {
+    "spearman": 0.9054981992797119,
+    "p": 1.702350951517758e-19
+   },
+   "months B (E48)": {
+    "spearman": 0.9090516206482593,
+    "p": 7.06912054129121e-20
+   },
+   "months D (E52)": {
+    "spearman": 0.6050900360144056,
+    "p": 3.245045072938881e-06
+   }
+  },
+  "3 weekdays: swing > 2x": {
+   "weekdays w2 (E23)": 1.634162670333755,
+   "weekdays B (E48)": 6.751020328134047,
+   "weekdays w2 + It will be (E31)": 1.7200836217830402
+  },
+  "4 trips without a wrong month above the line": [
+   22,
+   27
+  ]
+ },
+ "runs": {
+  "months w0 (E11)": {
+   "curve wins": true,
+   "trips": 50,
+   "closed": true,
+   "smallest gap / even gap": 0.2749413847923279,
+   "largest gap / even gap": 1.833672285079956,
+   "swing, mean over trips": 0.824032187461853,
+   "swing, largest": 1.31169855594635,
+   "swing of the line, mean": 0.7181800603866577,
+   "energy curve / line": [
+    0.3712213107943535,
+    1.083970627784729
+   ],
+   "swing against energy": {
+    "spearman": -0.7322448979591836,
+    "p": 1.5118365029412127e-09
+   },
+   "trips without a wrong name": {
+    "n": 50,
+    "cost more than the line": 2,
+    "energy curve / line": [
+     0.3712213107943535,
+     1.083970627784729
+    ],
+    "swing": 0.824032187461853
+   },
+   "per trip": [
+    {
+     "from": "January",
+     "to": "February",
+     "swing": 0.6,
+     "curve": 0.68,
+     "line": 0.69,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "March",
+     "swing": 0.63,
+     "curve": 0.43,
+     "line": 1.16,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "April",
+     "swing": 0.64,
+     "curve": 0.43,
+     "line": 1.44,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "May",
+     "swing": 0.62,
+     "curve": 0.48,
+     "line": 1.67,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "June",
+     "swing": 0.63,
+     "curve": 0.48,
+     "line": 1.21,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "July",
+     "swing": 0.63,
+     "curve": 0.45,
+     "line": 1.04,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "August",
+     "swing": 1.31,
+     "curve": 0.31,
+     "line": 1.12,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "October",
+     "swing": 0.85,
+     "curve": 0.32,
+     "line": 1.45,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "December",
+     "swing": 0.75,
+     "curve": 0.29,
+     "line": 0.43,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "March",
+     "swing": 0.63,
+     "curve": 0.29,
+     "line": 0.42,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "April",
+     "swing": 0.64,
+     "curve": 0.34,
+     "line": 1.64,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "May",
+     "swing": 0.62,
+     "curve": 0.43,
+     "line": 1.48,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "June",
+     "swing": 0.65,
+     "curve": 0.44,
+     "line": 1.46,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "July",
+     "swing": 0.61,
+     "curve": 0.41,
+     "line": 1.08,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "September",
+     "swing": 1.31,
+     "curve": 0.34,
+     "line": 1.14,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "November",
+     "swing": 0.74,
+     "curve": 0.4,
+     "line": 1.16,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "April",
+     "swing": 0.56,
+     "curve": 0.41,
+     "line": 0.38,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "May",
+     "swing": 0.54,
+     "curve": 0.54,
+     "line": 1.27,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "June",
+     "swing": 0.53,
+     "curve": 0.51,
+     "line": 1.27,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "July",
+     "swing": 0.56,
+     "curve": 0.45,
+     "line": 1.21,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "September",
+     "swing": 0.82,
+     "curve": 0.39,
+     "line": 1.25,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "October",
+     "swing": 0.83,
+     "curve": 0.36,
+     "line": 1.3,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "November",
+     "swing": 0.75,
+     "curve": 0.36,
+     "line": 1.31,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "July",
+     "swing": 0.61,
+     "curve": 0.47,
+     "line": 1.22,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "September",
+     "swing": 0.83,
+     "curve": 0.39,
+     "line": 1.24,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "October",
+     "swing": 0.77,
+     "curve": 0.37,
+     "line": 1.58,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "November",
+     "swing": 0.72,
+     "curve": 0.37,
+     "line": 1.32,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "December",
+     "swing": 0.72,
+     "curve": 0.38,
+     "line": 1.43,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "June",
+     "swing": 0.56,
+     "curve": 0.48,
+     "line": 0.49,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "July",
+     "swing": 0.59,
+     "curve": 0.38,
+     "line": 1.08,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "August",
+     "swing": 0.85,
+     "curve": 0.31,
+     "line": 1.15,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "September",
+     "swing": 0.87,
+     "curve": 0.32,
+     "line": 1.16,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "October",
+     "swing": 1.31,
+     "curve": 0.31,
+     "line": 1.24,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "November",
+     "swing": 0.74,
+     "curve": 0.42,
+     "line": 1.21,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "December",
+     "swing": 0.72,
+     "curve": 0.43,
+     "line": 1.24,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "July",
+     "swing": 0.6,
+     "curve": 0.25,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "September",
+     "swing": 0.86,
+     "curve": 0.25,
+     "line": 1.08,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "December",
+     "swing": 1.31,
+     "curve": 0.28,
+     "line": 1.23,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "August",
+     "swing": 0.87,
+     "curve": 0.21,
+     "line": 0.34,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "September",
+     "swing": 0.87,
+     "curve": 0.24,
+     "line": 1.21,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "November",
+     "swing": 1.31,
+     "curve": 0.28,
+     "line": 1.14,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "December",
+     "swing": 1.31,
+     "curve": 0.28,
+     "line": 0.93,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "September",
+     "swing": 0.68,
+     "curve": 0.39,
+     "line": 0.39,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "November",
+     "swing": 1.31,
+     "curve": 0.31,
+     "line": 1.21,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "December",
+     "swing": 1.31,
+     "curve": 0.31,
+     "line": 1.18,
+     "wrong name": false
+    },
+    {
+     "from": "September",
+     "to": "October",
+     "swing": 1.31,
+     "curve": 0.27,
+     "line": 0.46,
+     "wrong name": false
+    },
+    {
+     "from": "September",
+     "to": "November",
+     "swing": 1.31,
+     "curve": 0.3,
+     "line": 1.37,
+     "wrong name": false
+    },
+    {
+     "from": "October",
+     "to": "November",
+     "swing": 0.86,
+     "curve": 0.37,
+     "line": 0.54,
+     "wrong name": false
+    },
+    {
+     "from": "October",
+     "to": "December",
+     "swing": 0.86,
+     "curve": 0.34,
+     "line": 1.58,
+     "wrong name": false
+    },
+    {
+     "from": "November",
+     "to": "December",
+     "swing": 0.67,
+     "curve": 0.29,
+     "line": 0.3,
+     "wrong name": false
+    }
+   ]
+  },
+  "months w1 (E25)": {
+   "curve wins": true,
+   "trips": 50,
+   "closed": true,
+   "smallest gap / even gap": 0.5867708921432495,
+   "largest gap / even gap": 1.589509129524231,
+   "swing, mean over trips": 0.6727278232574463,
+   "swing, largest": 0.8956767320632935,
+   "swing of the line, mean": 0.7142443060874939,
+   "energy curve / line": [
+    0.6447800722718239,
+    1.3271360376477241
+   ],
+   "swing against energy": {
+    "spearman": -0.8529651860744298,
+    "p": 3.7310267343464074e-15
+   },
+   "trips without a wrong name": {
+    "n": 50,
+    "cost more than the line": 4,
+    "energy curve / line": [
+     0.6447800722718239,
+     1.3271360376477241
+    ],
+    "swing": 0.6727278232574463
+   },
+   "per trip": [
+    {
+     "from": "January",
+     "to": "February",
+     "swing": 0.58,
+     "curve": 1.15,
+     "line": 1.33,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "March",
+     "swing": 0.59,
+     "curve": 0.94,
+     "line": 1.38,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "April",
+     "swing": 0.56,
+     "curve": 0.95,
+     "line": 1.78,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "May",
+     "swing": 0.58,
+     "curve": 1.08,
+     "line": 1.95,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "June",
+     "swing": 0.54,
+     "curve": 1.07,
+     "line": 1.58,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "July",
+     "swing": 0.85,
+     "curve": 0.3,
+     "line": 1.37,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "August",
+     "swing": 0.88,
+     "curve": 0.31,
+     "line": 1.28,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "October",
+     "swing": 0.78,
+     "curve": 0.32,
+     "line": 1.59,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "December",
+     "swing": 0.61,
+     "curve": 0.42,
+     "line": 0.45,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "March",
+     "swing": 0.54,
+     "curve": 0.72,
+     "line": 0.7,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "April",
+     "swing": 0.53,
+     "curve": 0.8,
+     "line": 2.05,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "May",
+     "swing": 0.5,
+     "curve": 1.04,
+     "line": 1.79,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "June",
+     "swing": 0.51,
+     "curve": 1.04,
+     "line": 1.87,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "July",
+     "swing": 0.53,
+     "curve": 0.93,
+     "line": 1.43,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "September",
+     "swing": 0.84,
+     "curve": 0.48,
+     "line": 1.2,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "November",
+     "swing": 0.66,
+     "curve": 0.66,
+     "line": 1.41,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "April",
+     "swing": 0.5,
+     "curve": 0.88,
+     "line": 0.84,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "May",
+     "swing": 0.5,
+     "curve": 1.19,
+     "line": 1.88,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "June",
+     "swing": 0.5,
+     "curve": 1.13,
+     "line": 1.49,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "July",
+     "swing": 0.58,
+     "curve": 0.98,
+     "line": 1.52,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "September",
+     "swing": 0.68,
+     "curve": 0.78,
+     "line": 1.37,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "October",
+     "swing": 0.72,
+     "curve": 0.6,
+     "line": 1.39,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "November",
+     "swing": 0.61,
+     "curve": 0.67,
+     "line": 1.41,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "July",
+     "swing": 0.56,
+     "curve": 1.02,
+     "line": 1.4,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "September",
+     "swing": 0.67,
+     "curve": 0.78,
+     "line": 1.6,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "October",
+     "swing": 0.77,
+     "curve": 0.63,
+     "line": 1.86,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "November",
+     "swing": 0.64,
+     "curve": 0.72,
+     "line": 1.7,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "December",
+     "swing": 0.6,
+     "curve": 0.78,
+     "line": 1.91,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "June",
+     "swing": 0.52,
+     "curve": 1.06,
+     "line": 0.88,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "July",
+     "swing": 0.58,
+     "curve": 0.8,
+     "line": 1.08,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "August",
+     "swing": 0.68,
+     "curve": 0.63,
+     "line": 1.27,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "September",
+     "swing": 0.64,
+     "curve": 0.58,
+     "line": 1.51,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "October",
+     "swing": 0.88,
+     "curve": 0.49,
+     "line": 1.63,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "November",
+     "swing": 0.63,
+     "curve": 0.84,
+     "line": 1.57,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "December",
+     "swing": 0.59,
+     "curve": 0.93,
+     "line": 1.72,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "July",
+     "swing": 0.59,
+     "curve": 0.58,
+     "line": 0.51,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "September",
+     "swing": 0.69,
+     "curve": 0.41,
+     "line": 1.31,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "December",
+     "swing": 0.84,
+     "curve": 0.33,
+     "line": 1.73,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "August",
+     "swing": 0.68,
+     "curve": 0.27,
+     "line": 0.32,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "September",
+     "swing": 0.69,
+     "curve": 0.29,
+     "line": 1.27,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "November",
+     "swing": 0.88,
+     "curve": 0.28,
+     "line": 1.43,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "December",
+     "swing": 0.89,
+     "curve": 0.27,
+     "line": 1.23,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "September",
+     "swing": 0.67,
+     "curve": 0.32,
+     "line": 0.37,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "November",
+     "swing": 0.88,
+     "curve": 0.28,
+     "line": 1.38,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "December",
+     "swing": 0.89,
+     "curve": 0.27,
+     "line": 1.43,
+     "wrong name": false
+    },
+    {
+     "from": "September",
+     "to": "October",
+     "swing": 0.9,
+     "curve": 0.27,
+     "line": 0.36,
+     "wrong name": false
+    },
+    {
+     "from": "September",
+     "to": "November",
+     "swing": 0.88,
+     "curve": 0.27,
+     "line": 1.54,
+     "wrong name": false
+    },
+    {
+     "from": "October",
+     "to": "November",
+     "swing": 0.81,
+     "curve": 0.28,
+     "line": 0.39,
+     "wrong name": false
+    },
+    {
+     "from": "October",
+     "to": "December",
+     "swing": 0.78,
+     "curve": 0.25,
+     "line": 1.65,
+     "wrong name": false
+    },
+    {
+     "from": "November",
+     "to": "December",
+     "swing": 0.66,
+     "curve": 0.2,
+     "line": 0.23,
+     "wrong name": false
+    }
+   ]
+  },
+  "months w2 + It will be (E24)": {
+   "curve wins": true,
+   "trips": 50,
+   "closed": true,
+   "smallest gap / even gap": 0.5481881499290466,
+   "largest gap / even gap": 1.6944018602371216,
+   "swing, mean over trips": 0.7100183963775635,
+   "swing, largest": 0.9555236101150513,
+   "swing of the line, mean": 0.7190164923667908,
+   "energy curve / line": [
+    0.3910962164402008,
+    1.391565010547638
+   ],
+   "swing against energy": {
+    "spearman": -0.1427611044417767,
+    "p": 0.32265401137624716
+   },
+   "trips without a wrong name": {
+    "n": 50,
+    "cost more than the line": 3,
+    "energy curve / line": [
+     0.3910962164402008,
+     1.391565010547638
+    ],
+    "swing": 0.7100183963775635
+   },
+   "per trip": [
+    {
+     "from": "January",
+     "to": "February",
+     "swing": 0.66,
+     "curve": 0.36,
+     "line": 0.5,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "March",
+     "swing": 0.65,
+     "curve": 0.36,
+     "line": 1.81,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "April",
+     "swing": 0.66,
+     "curve": 0.39,
+     "line": 1.78,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "May",
+     "swing": 0.63,
+     "curve": 0.48,
+     "line": 1.9,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "June",
+     "swing": 0.61,
+     "curve": 0.46,
+     "line": 1.77,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "July",
+     "swing": 0.89,
+     "curve": 0.38,
+     "line": 1.6,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "August",
+     "swing": 0.94,
+     "curve": 0.41,
+     "line": 1.72,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "October",
+     "swing": 0.71,
+     "curve": 0.37,
+     "line": 1.79,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "December",
+     "swing": 0.61,
+     "curve": 0.34,
+     "line": 0.34,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "March",
+     "swing": 0.64,
+     "curve": 0.36,
+     "line": 0.42,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "April",
+     "swing": 0.62,
+     "curve": 0.4,
+     "line": 1.8,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "May",
+     "swing": 0.63,
+     "curve": 0.53,
+     "line": 1.88,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "June",
+     "swing": 0.61,
+     "curve": 0.49,
+     "line": 1.79,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "July",
+     "swing": 0.64,
+     "curve": 0.43,
+     "line": 1.62,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "September",
+     "swing": 0.95,
+     "curve": 0.41,
+     "line": 1.58,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "November",
+     "swing": 0.7,
+     "curve": 0.35,
+     "line": 1.74,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "April",
+     "swing": 0.58,
+     "curve": 0.46,
+     "line": 0.4,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "May",
+     "swing": 0.6,
+     "curve": 0.61,
+     "line": 1.71,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "June",
+     "swing": 0.61,
+     "curve": 0.55,
+     "line": 1.31,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "July",
+     "swing": 0.6,
+     "curve": 0.46,
+     "line": 1.64,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "September",
+     "swing": 0.66,
+     "curve": 0.4,
+     "line": 1.58,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "October",
+     "swing": 0.7,
+     "curve": 0.36,
+     "line": 1.56,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "November",
+     "swing": 0.65,
+     "curve": 0.35,
+     "line": 1.78,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "July",
+     "swing": 0.63,
+     "curve": 0.46,
+     "line": 1.63,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "September",
+     "swing": 0.61,
+     "curve": 0.4,
+     "line": 1.65,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "October",
+     "swing": 0.74,
+     "curve": 0.38,
+     "line": 1.74,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "November",
+     "swing": 0.64,
+     "curve": 0.37,
+     "line": 1.75,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "December",
+     "swing": 0.64,
+     "curve": 0.38,
+     "line": 1.96,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "June",
+     "swing": 0.55,
+     "curve": 0.33,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "July",
+     "swing": 0.63,
+     "curve": 0.26,
+     "line": 1.17,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "August",
+     "swing": 0.67,
+     "curve": 0.26,
+     "line": 1.43,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "September",
+     "swing": 0.66,
+     "curve": 0.27,
+     "line": 1.61,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "October",
+     "swing": 0.96,
+     "curve": 0.36,
+     "line": 1.51,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "November",
+     "swing": 0.91,
+     "curve": 0.37,
+     "line": 1.63,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "December",
+     "swing": 0.66,
+     "curve": 0.46,
+     "line": 1.71,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "July",
+     "swing": 0.63,
+     "curve": 0.23,
+     "line": 0.33,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "September",
+     "swing": 0.67,
+     "curve": 0.25,
+     "line": 1.58,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "December",
+     "swing": 0.61,
+     "curve": 0.44,
+     "line": 1.58,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "August",
+     "swing": 0.67,
+     "curve": 0.23,
+     "line": 0.37,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "September",
+     "swing": 0.66,
+     "curve": 0.26,
+     "line": 1.6,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "November",
+     "swing": 0.93,
+     "curve": 0.4,
+     "line": 1.67,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "December",
+     "swing": 0.93,
+     "curve": 0.39,
+     "line": 1.62,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "September",
+     "swing": 0.66,
+     "curve": 0.3,
+     "line": 0.35,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "November",
+     "swing": 0.94,
+     "curve": 0.46,
+     "line": 1.63,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "December",
+     "swing": 0.92,
+     "curve": 0.43,
+     "line": 1.73,
+     "wrong name": false
+    },
+    {
+     "from": "September",
+     "to": "October",
+     "swing": 0.95,
+     "curve": 0.51,
+     "line": 0.39,
+     "wrong name": false
+    },
+    {
+     "from": "September",
+     "to": "November",
+     "swing": 0.95,
+     "curve": 0.49,
+     "line": 1.7,
+     "wrong name": false
+    },
+    {
+     "from": "October",
+     "to": "November",
+     "swing": 0.74,
+     "curve": 0.44,
+     "line": 0.53,
+     "wrong name": false
+    },
+    {
+     "from": "October",
+     "to": "December",
+     "swing": 0.71,
+     "curve": 0.38,
+     "line": 1.94,
+     "wrong name": false
+    },
+    {
+     "from": "November",
+     "to": "December",
+     "swing": 0.7,
+     "curve": 0.34,
+     "line": 0.43,
+     "wrong name": false
+    }
+   ]
+  },
+  "months G (E48)": {
+   "curve wins": true,
+   "trips": 50,
+   "closed": true,
+   "smallest gap / even gap": 0.5685838460922241,
+   "largest gap / even gap": 1.2817901372909546,
+   "swing, mean over trips": 0.6121075749397278,
+   "swing, largest": 0.7234957814216614,
+   "swing of the line, mean": 0.712775468826294,
+   "energy curve / line": [
+    0.1620591813325882,
+    1.2198294344544411
+   ],
+   "swing against energy": {
+    "spearman": 0.16312124849939974,
+    "p": 0.2576896501128772
+   },
+   "trips without a wrong name": {
+    "n": 50,
+    "cost more than the line": 1,
+    "energy curve / line": [
+     0.1620591813325882,
+     1.2198294344544411
+    ],
+    "swing": 0.6121075749397278
+   },
+   "per trip": [
+    {
+     "from": "January",
+     "to": "February",
+     "swing": 0.59,
+     "curve": 0.17,
+     "line": 0.29,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "March",
+     "swing": 0.59,
+     "curve": 0.15,
+     "line": 0.91,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "April",
+     "swing": 0.58,
+     "curve": 0.14,
+     "line": 1.01,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "May",
+     "swing": 0.58,
+     "curve": 0.16,
+     "line": 1.48,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "June",
+     "swing": 0.57,
+     "curve": 0.15,
+     "line": 1.66,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "July",
+     "swing": 0.69,
+     "curve": 0.17,
+     "line": 1.59,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "August",
+     "swing": 0.68,
+     "curve": 0.17,
+     "line": 1.72,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "October",
+     "swing": 0.69,
+     "curve": 0.15,
+     "line": 1.7,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "December",
+     "swing": 0.55,
+     "curve": 0.18,
+     "line": 0.33,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "March",
+     "swing": 0.57,
+     "curve": 0.13,
+     "line": 0.2,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "April",
+     "swing": 0.56,
+     "curve": 0.13,
+     "line": 1.02,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "May",
+     "swing": 0.54,
+     "curve": 0.16,
+     "line": 1.38,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "June",
+     "swing": 0.56,
+     "curve": 0.15,
+     "line": 1.74,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "July",
+     "swing": 0.55,
+     "curve": 0.15,
+     "line": 1.78,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "September",
+     "swing": 0.72,
+     "curve": 0.15,
+     "line": 1.8,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "November",
+     "swing": 0.6,
+     "curve": 0.17,
+     "line": 1.46,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "April",
+     "swing": 0.53,
+     "curve": 0.14,
+     "line": 0.18,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "May",
+     "swing": 0.52,
+     "curve": 0.17,
+     "line": 1.33,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "June",
+     "swing": 0.52,
+     "curve": 0.16,
+     "line": 1.23,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "July",
+     "swing": 0.54,
+     "curve": 0.15,
+     "line": 1.57,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "September",
+     "swing": 0.59,
+     "curve": 0.18,
+     "line": 1.71,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "October",
+     "swing": 0.67,
+     "curve": 0.15,
+     "line": 1.64,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "November",
+     "swing": 0.58,
+     "curve": 0.16,
+     "line": 1.57,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "July",
+     "swing": 0.52,
+     "curve": 0.16,
+     "line": 1.3,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "September",
+     "swing": 0.6,
+     "curve": 0.18,
+     "line": 1.58,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "October",
+     "swing": 0.66,
+     "curve": 0.17,
+     "line": 1.63,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "November",
+     "swing": 0.57,
+     "curve": 0.15,
+     "line": 1.49,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "December",
+     "swing": 0.6,
+     "curve": 0.15,
+     "line": 1.42,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "June",
+     "swing": 0.49,
+     "curve": 0.15,
+     "line": 0.15,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "July",
+     "swing": 0.55,
+     "curve": 0.14,
+     "line": 1.09,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "August",
+     "swing": 0.61,
+     "curve": 0.16,
+     "line": 1.43,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "September",
+     "swing": 0.62,
+     "curve": 0.18,
+     "line": 1.62,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "October",
+     "swing": 0.68,
+     "curve": 0.17,
+     "line": 1.59,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "November",
+     "swing": 0.69,
+     "curve": 0.16,
+     "line": 1.55,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "December",
+     "swing": 0.54,
+     "curve": 0.16,
+     "line": 1.53,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "July",
+     "swing": 0.55,
+     "curve": 0.14,
+     "line": 0.14,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "September",
+     "swing": 0.63,
+     "curve": 0.19,
+     "line": 1.59,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "December",
+     "swing": 0.67,
+     "curve": 0.16,
+     "line": 1.57,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "August",
+     "swing": 0.62,
+     "curve": 0.2,
+     "line": 0.37,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "September",
+     "swing": 0.63,
+     "curve": 0.23,
+     "line": 1.52,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "November",
+     "swing": 0.7,
+     "curve": 0.18,
+     "line": 1.57,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "December",
+     "swing": 0.7,
+     "curve": 0.17,
+     "line": 1.62,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "September",
+     "swing": 0.61,
+     "curve": 0.3,
+     "line": 0.47,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "November",
+     "swing": 0.72,
+     "curve": 0.17,
+     "line": 1.54,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "December",
+     "swing": 0.7,
+     "curve": 0.16,
+     "line": 1.61,
+     "wrong name": false
+    },
+    {
+     "from": "September",
+     "to": "October",
+     "swing": 0.72,
+     "curve": 0.13,
+     "line": 0.09,
+     "wrong name": false
+    },
+    {
+     "from": "September",
+     "to": "November",
+     "swing": 0.71,
+     "curve": 0.13,
+     "line": 1.18,
+     "wrong name": false
+    },
+    {
+     "from": "October",
+     "to": "November",
+     "swing": 0.7,
+     "curve": 0.13,
+     "line": 0.32,
+     "wrong name": false
+    },
+    {
+     "from": "October",
+     "to": "December",
+     "swing": 0.69,
+     "curve": 0.14,
+     "line": 1.47,
+     "wrong name": false
+    },
+    {
+     "from": "November",
+     "to": "December",
+     "swing": 0.57,
+     "curve": 0.15,
+     "line": 0.24,
+     "wrong name": false
+    }
+   ]
+  },
+  "months C (E52)": {
+   "curve wins": true,
+   "trips": 50,
+   "closed": true,
+   "smallest gap / even gap": 0.5824066996574402,
+   "largest gap / even gap": 1.51029372215271,
+   "swing, mean over trips": 0.6571203470230103,
+   "swing, largest": 0.8293495774269104,
+   "swing of the line, mean": 0.7168206572532654,
+   "energy curve / line": [
+    0.3023295098543167,
+    1.4391951829195022
+   ],
+   "swing against energy": {
+    "spearman": -0.699111644657863,
+    "p": 1.6326607185125868e-08
+   },
+   "trips without a wrong name": {
+    "n": 50,
+    "cost more than the line": 5,
+    "energy curve / line": [
+     0.3023295098543167,
+     1.4391951829195022
+    ],
+    "swing": 0.6571203470230103
+   },
+   "per trip": [
+    {
+     "from": "January",
+     "to": "February",
+     "swing": 0.61,
+     "curve": 0.22,
+     "line": 0.28,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "March",
+     "swing": 0.62,
+     "curve": 0.27,
+     "line": 1.87,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "April",
+     "swing": 0.58,
+     "curve": 0.31,
+     "line": 1.73,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "May",
+     "swing": 0.59,
+     "curve": 0.37,
+     "line": 1.96,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "June",
+     "swing": 0.58,
+     "curve": 0.38,
+     "line": 1.87,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "July",
+     "swing": 0.58,
+     "curve": 0.36,
+     "line": 1.78,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "August",
+     "swing": 0.81,
+     "curve": 0.25,
+     "line": 1.79,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "October",
+     "swing": 0.73,
+     "curve": 0.23,
+     "line": 1.86,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "December",
+     "swing": 0.58,
+     "curve": 0.25,
+     "line": 0.23,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "March",
+     "swing": 0.59,
+     "curve": 0.31,
+     "line": 0.35,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "April",
+     "swing": 0.58,
+     "curve": 0.35,
+     "line": 1.85,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "May",
+     "swing": 0.56,
+     "curve": 0.42,
+     "line": 1.79,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "June",
+     "swing": 0.58,
+     "curve": 0.42,
+     "line": 1.98,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "July",
+     "swing": 0.56,
+     "curve": 0.39,
+     "line": 1.74,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "September",
+     "swing": 0.78,
+     "curve": 0.25,
+     "line": 1.74,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "November",
+     "swing": 0.66,
+     "curve": 0.23,
+     "line": 1.72,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "April",
+     "swing": 0.54,
+     "curve": 0.41,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "May",
+     "swing": 0.53,
+     "curve": 0.48,
+     "line": 1.89,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "June",
+     "swing": 0.54,
+     "curve": 0.47,
+     "line": 1.48,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "July",
+     "swing": 0.59,
+     "curve": 0.41,
+     "line": 1.73,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "September",
+     "swing": 0.61,
+     "curve": 0.35,
+     "line": 1.79,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "October",
+     "swing": 0.67,
+     "curve": 0.25,
+     "line": 1.79,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "November",
+     "swing": 0.63,
+     "curve": 0.25,
+     "line": 1.81,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "July",
+     "swing": 0.6,
+     "curve": 0.42,
+     "line": 1.68,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "September",
+     "swing": 0.66,
+     "curve": 0.34,
+     "line": 1.84,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "October",
+     "swing": 0.73,
+     "curve": 0.27,
+     "line": 2.07,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "November",
+     "swing": 0.62,
+     "curve": 0.28,
+     "line": 1.86,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "December",
+     "swing": 0.58,
+     "curve": 0.3,
+     "line": 1.91,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "June",
+     "swing": 0.53,
+     "curve": 0.45,
+     "line": 0.36,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "July",
+     "swing": 0.59,
+     "curve": 0.35,
+     "line": 1.39,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "August",
+     "swing": 0.69,
+     "curve": 0.28,
+     "line": 1.53,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "September",
+     "swing": 0.67,
+     "curve": 0.28,
+     "line": 1.74,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "October",
+     "swing": 0.81,
+     "curve": 0.29,
+     "line": 1.72,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "November",
+     "swing": 0.81,
+     "curve": 0.27,
+     "line": 1.78,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "December",
+     "swing": 0.59,
+     "curve": 0.35,
+     "line": 1.68,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "July",
+     "swing": 0.59,
+     "curve": 0.26,
+     "line": 0.24,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "September",
+     "swing": 0.67,
+     "curve": 0.22,
+     "line": 1.62,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "December",
+     "swing": 0.58,
+     "curve": 0.36,
+     "line": 1.7,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "August",
+     "swing": 0.7,
+     "curve": 0.16,
+     "line": 0.24,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "September",
+     "swing": 0.7,
+     "curve": 0.19,
+     "line": 1.69,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "November",
+     "swing": 0.82,
+     "curve": 0.23,
+     "line": 1.72,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "December",
+     "swing": 0.78,
+     "curve": 0.23,
+     "line": 1.62,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "September",
+     "swing": 0.66,
+     "curve": 0.24,
+     "line": 0.26,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "November",
+     "swing": 0.82,
+     "curve": 0.26,
+     "line": 1.68,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "December",
+     "swing": 0.83,
+     "curve": 0.25,
+     "line": 1.75,
+     "wrong name": false
+    },
+    {
+     "from": "September",
+     "to": "October",
+     "swing": 0.82,
+     "curve": 0.3,
+     "line": 0.19,
+     "wrong name": false
+    },
+    {
+     "from": "September",
+     "to": "November",
+     "swing": 0.82,
+     "curve": 0.26,
+     "line": 1.7,
+     "wrong name": false
+    },
+    {
+     "from": "October",
+     "to": "November",
+     "swing": 0.73,
+     "curve": 0.21,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "October",
+     "to": "December",
+     "swing": 0.72,
+     "curve": 0.22,
+     "line": 2.02,
+     "wrong name": false
+    },
+    {
+     "from": "November",
+     "to": "December",
+     "swing": 0.65,
+     "curve": 0.22,
+     "line": 0.3,
+     "wrong name": false
+    }
+   ]
+  },
+  "months w2 (E23)": {
+   "curve wins": false,
+   "trips": 50,
+   "closed": true,
+   "smallest gap / even gap": 0.008533182553946972,
+   "largest gap / even gap": 2.5775694847106934,
+   "swing, mean over trips": 19.541168212890625,
+   "swing, largest": 48.273597717285156,
+   "swing of the line, mean": 0.7095285058021545,
+   "energy curve / line": [
+    6.400760632157326,
+    0.3376863086223602
+   ],
+   "swing against energy": {
+    "spearman": 0.9054981992797119,
+    "p": 1.702350951517758e-19
+   },
+   "trips without a wrong name": {
+    "n": 11,
+    "cost more than the line": 10,
+    "energy curve / line": [
+     6.835216375914487,
+     0.3290251683105122
+    ],
+    "swing": 15.534534454345703
+   },
+   "per trip": [
+    {
+     "from": "January",
+     "to": "February",
+     "swing": 5.47,
+     "curve": 0.81,
+     "line": 0.4,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "March",
+     "swing": 3.17,
+     "curve": 1.69,
+     "line": 0.45,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "April",
+     "swing": 6.57,
+     "curve": 1.14,
+     "line": 0.31,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "May",
+     "swing": 3.17,
+     "curve": 1.08,
+     "line": 0.3,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "June",
+     "swing": 48.19,
+     "curve": 11.96,
+     "line": 0.31,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "July",
+     "swing": 3.16,
+     "curve": 1.0,
+     "line": 0.31,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "August",
+     "swing": 48.22,
+     "curve": 11.94,
+     "line": 0.36,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "October",
+     "swing": 5.47,
+     "curve": 0.76,
+     "line": 0.5,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "December",
+     "swing": 5.47,
+     "curve": 0.86,
+     "line": 0.39,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "March",
+     "swing": 5.47,
+     "curve": 1.08,
+     "line": 0.49,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "April",
+     "swing": 6.58,
+     "curve": 1.69,
+     "line": 0.38,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "May",
+     "swing": 48.27,
+     "curve": 12.6,
+     "line": 0.32,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "June",
+     "swing": 21.12,
+     "curve": 2.01,
+     "line": 0.35,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "July",
+     "swing": 48.27,
+     "curve": 13.66,
+     "line": 0.33,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "September",
+     "swing": 5.47,
+     "curve": 0.98,
+     "line": 0.39,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "November",
+     "swing": 5.47,
+     "curve": 0.82,
+     "line": 0.35,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "April",
+     "swing": 48.12,
+     "curve": 12.65,
+     "line": 0.32,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "May",
+     "swing": 1.0,
+     "curve": 0.63,
+     "line": 0.3,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "June",
+     "swing": 48.2,
+     "curve": 14.7,
+     "line": 0.29,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "July",
+     "swing": 1.0,
+     "curve": 0.58,
+     "line": 0.37,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "September",
+     "swing": 1.0,
+     "curve": 0.7,
+     "line": 0.37,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "October",
+     "swing": 5.47,
+     "curve": 1.0,
+     "line": 0.41,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "November",
+     "swing": 3.17,
+     "curve": 1.61,
+     "line": 0.4,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "July",
+     "swing": 48.27,
+     "curve": 19.77,
+     "line": 0.24,
+     "wrong name": true
+    },
+    {
+     "from": "April",
+     "to": "September",
+     "swing": 48.25,
+     "curve": 16.81,
+     "line": 0.3,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "October",
+     "swing": 6.58,
+     "curve": 2.28,
+     "line": 0.37,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "November",
+     "swing": 6.57,
+     "curve": 1.15,
+     "line": 0.29,
+     "wrong name": true
+    },
+    {
+     "from": "April",
+     "to": "December",
+     "swing": 6.57,
+     "curve": 1.43,
+     "line": 0.32,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "June",
+     "swing": 48.27,
+     "curve": 23.07,
+     "line": 0.17,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "July",
+     "swing": 0.59,
+     "curve": 0.26,
+     "line": 0.21,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "August",
+     "swing": 48.27,
+     "curve": 23.51,
+     "line": 0.28,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "September",
+     "swing": 0.64,
+     "curve": 0.26,
+     "line": 0.28,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "October",
+     "swing": 48.27,
+     "curve": 14.18,
+     "line": 0.32,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "November",
+     "swing": 3.17,
+     "curve": 1.07,
+     "line": 0.31,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "December",
+     "swing": 5.47,
+     "curve": 0.98,
+     "line": 0.32,
+     "wrong name": true
+    },
+    {
+     "from": "June",
+     "to": "July",
+     "swing": 48.27,
+     "curve": 26.35,
+     "line": 0.15,
+     "wrong name": true
+    },
+    {
+     "from": "June",
+     "to": "September",
+     "swing": 48.26,
+     "curve": 21.17,
+     "line": 0.23,
+     "wrong name": true
+    },
+    {
+     "from": "June",
+     "to": "December",
+     "swing": 21.07,
+     "curve": 1.8,
+     "line": 0.36,
+     "wrong name": true
+    },
+    {
+     "from": "July",
+     "to": "August",
+     "swing": 48.27,
+     "curve": 26.35,
+     "line": 0.26,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "September",
+     "swing": 0.62,
+     "curve": 0.26,
+     "line": 0.27,
+     "wrong name": true
+    },
+    {
+     "from": "July",
+     "to": "November",
+     "swing": 3.16,
+     "curve": 0.99,
+     "line": 0.34,
+     "wrong name": true
+    },
+    {
+     "from": "July",
+     "to": "December",
+     "swing": 5.47,
+     "curve": 0.95,
+     "line": 0.33,
+     "wrong name": true
+    },
+    {
+     "from": "August",
+     "to": "September",
+     "swing": 48.26,
+     "curve": 21.7,
+     "line": 0.22,
+     "wrong name": true
+    },
+    {
+     "from": "August",
+     "to": "November",
+     "swing": 21.04,
+     "curve": 1.42,
+     "line": 0.38,
+     "wrong name": true
+    },
+    {
+     "from": "August",
+     "to": "December",
+     "swing": 21.08,
+     "curve": 1.78,
+     "line": 0.43,
+     "wrong name": true
+    },
+    {
+     "from": "September",
+     "to": "October",
+     "swing": 48.13,
+     "curve": 13.16,
+     "line": 0.33,
+     "wrong name": true
+    },
+    {
+     "from": "September",
+     "to": "November",
+     "swing": 3.17,
+     "curve": 1.15,
+     "line": 0.41,
+     "wrong name": true
+    },
+    {
+     "from": "October",
+     "to": "November",
+     "swing": 5.47,
+     "curve": 0.77,
+     "line": 0.47,
+     "wrong name": true
+    },
+    {
+     "from": "October",
+     "to": "December",
+     "swing": 0.88,
+     "curve": 0.56,
+     "line": 0.55,
+     "wrong name": true
+    },
+    {
+     "from": "November",
+     "to": "December",
+     "swing": 5.47,
+     "curve": 0.88,
+     "line": 0.35,
+     "wrong name": false
+    }
+   ]
+  },
+  "months B (E48)": {
+   "curve wins": false,
+   "trips": 50,
+   "closed": true,
+   "smallest gap / even gap": 0.020019283518195152,
+   "largest gap / even gap": 2.648296594619751,
+   "swing, mean over trips": 12.927201271057129,
+   "swing, largest": 23.878202438354492,
+   "swing of the line, mean": 0.7141706347465515,
+   "energy curve / line": [
+    2.5786478197574616,
+    0.6737921798229217
+   ],
+   "swing against energy": {
+    "spearman": 0.9090516206482593,
+    "p": 7.06912054129121e-20
+   },
+   "trips without a wrong name": {
+    "n": 10,
+    "cost more than the line": 9,
+    "energy curve / line": [
+     2.699444603919983,
+     0.6848001480102539
+    ],
+    "swing": 12.14552116394043
+   },
+   "per trip": [
+    {
+     "from": "January",
+     "to": "February",
+     "swing": 23.87,
+     "curve": 4.7,
+     "line": 0.69,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "March",
+     "swing": 15.8,
+     "curve": 2.73,
+     "line": 0.83,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "April",
+     "swing": 23.87,
+     "curve": 3.39,
+     "line": 0.65,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "May",
+     "swing": 15.8,
+     "curve": 2.69,
+     "line": 0.65,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "June",
+     "swing": 23.77,
+     "curve": 2.97,
+     "line": 0.65,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "July",
+     "swing": 15.75,
+     "curve": 2.49,
+     "line": 0.54,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "August",
+     "swing": 23.79,
+     "curve": 2.95,
+     "line": 0.73,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "October",
+     "swing": 23.87,
+     "curve": 4.22,
+     "line": 0.92,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "December",
+     "swing": 23.88,
+     "curve": 6.12,
+     "line": 0.56,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "March",
+     "swing": 23.86,
+     "curve": 4.09,
+     "line": 1.0,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "April",
+     "swing": 1.73,
+     "curve": 1.11,
+     "line": 0.77,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "May",
+     "swing": 9.28,
+     "curve": 1.71,
+     "line": 0.69,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "June",
+     "swing": 3.83,
+     "curve": 1.04,
+     "line": 0.78,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "July",
+     "swing": 9.31,
+     "curve": 1.72,
+     "line": 0.61,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "September",
+     "swing": 9.31,
+     "curve": 1.67,
+     "line": 0.75,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "November",
+     "swing": 23.88,
+     "curve": 4.7,
+     "line": 0.67,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "April",
+     "swing": 9.29,
+     "curve": 2.13,
+     "line": 0.55,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "May",
+     "swing": 5.94,
+     "curve": 2.67,
+     "line": 0.61,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "June",
+     "swing": 9.31,
+     "curve": 2.41,
+     "line": 0.69,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "July",
+     "swing": 5.94,
+     "curve": 2.4,
+     "line": 0.74,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "September",
+     "swing": 5.94,
+     "curve": 2.76,
+     "line": 0.79,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "October",
+     "swing": 23.86,
+     "curve": 3.81,
+     "line": 0.85,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "November",
+     "swing": 15.8,
+     "curve": 2.7,
+     "line": 0.81,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "July",
+     "swing": 9.3,
+     "curve": 2.03,
+     "line": 0.52,
+     "wrong name": true
+    },
+    {
+     "from": "April",
+     "to": "September",
+     "swing": 9.3,
+     "curve": 1.92,
+     "line": 0.62,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "October",
+     "swing": 1.73,
+     "curve": 1.19,
+     "line": 0.8,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "November",
+     "swing": 23.85,
+     "curve": 3.4,
+     "line": 0.64,
+     "wrong name": true
+    },
+    {
+     "from": "April",
+     "to": "December",
+     "swing": 1.98,
+     "curve": 1.27,
+     "line": 0.77,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "June",
+     "swing": 9.3,
+     "curve": 2.29,
+     "line": 0.29,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "July",
+     "swing": 0.59,
+     "curve": 0.47,
+     "line": 0.43,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "August",
+     "swing": 9.31,
+     "curve": 2.27,
+     "line": 0.62,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "September",
+     "swing": 0.68,
+     "curve": 0.56,
+     "line": 0.57,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "October",
+     "swing": 9.31,
+     "curve": 1.77,
+     "line": 0.63,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "November",
+     "swing": 15.77,
+     "curve": 2.65,
+     "line": 0.55,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "December",
+     "swing": 23.86,
+     "curve": 4.13,
+     "line": 0.68,
+     "wrong name": true
+    },
+    {
+     "from": "June",
+     "to": "July",
+     "swing": 9.3,
+     "curve": 2.47,
+     "line": 0.29,
+     "wrong name": true
+    },
+    {
+     "from": "June",
+     "to": "September",
+     "swing": 9.31,
+     "curve": 2.24,
+     "line": 0.57,
+     "wrong name": true
+    },
+    {
+     "from": "June",
+     "to": "December",
+     "swing": 3.82,
+     "curve": 1.17,
+     "line": 0.65,
+     "wrong name": true
+    },
+    {
+     "from": "July",
+     "to": "August",
+     "swing": 9.3,
+     "curve": 2.44,
+     "line": 0.56,
+     "wrong name": true
+    },
+    {
+     "from": "July",
+     "to": "September",
+     "swing": 0.65,
+     "curve": 0.49,
+     "line": 0.66,
+     "wrong name": true
+    },
+    {
+     "from": "July",
+     "to": "November",
+     "swing": 15.79,
+     "curve": 2.46,
+     "line": 0.69,
+     "wrong name": true
+    },
+    {
+     "from": "July",
+     "to": "December",
+     "swing": 23.87,
+     "curve": 3.95,
+     "line": 0.59,
+     "wrong name": true
+    },
+    {
+     "from": "August",
+     "to": "September",
+     "swing": 9.3,
+     "curve": 2.23,
+     "line": 0.44,
+     "wrong name": true
+    },
+    {
+     "from": "August",
+     "to": "November",
+     "swing": 23.81,
+     "curve": 2.96,
+     "line": 0.85,
+     "wrong name": true
+    },
+    {
+     "from": "August",
+     "to": "December",
+     "swing": 3.81,
+     "curve": 1.19,
+     "line": 0.86,
+     "wrong name": true
+    },
+    {
+     "from": "September",
+     "to": "October",
+     "swing": 9.29,
+     "curve": 1.73,
+     "line": 0.55,
+     "wrong name": true
+    },
+    {
+     "from": "September",
+     "to": "November",
+     "swing": 15.77,
+     "curve": 2.72,
+     "line": 0.87,
+     "wrong name": true
+    },
+    {
+     "from": "October",
+     "to": "November",
+     "swing": 23.85,
+     "curve": 4.24,
+     "line": 0.91,
+     "wrong name": true
+    },
+    {
+     "from": "October",
+     "to": "December",
+     "swing": 1.97,
+     "curve": 1.35,
+     "line": 1.09,
+     "wrong name": true
+    },
+    {
+     "from": "November",
+     "to": "December",
+     "swing": 23.87,
+     "curve": 6.17,
+     "line": 0.47,
+     "wrong name": false
+    }
+   ]
+  },
+  "months D (E52)": {
+   "curve wins": false,
+   "trips": 50,
+   "closed": true,
+   "smallest gap / even gap": 0.01896151527762413,
+   "largest gap / even gap": 2.4959349632263184,
+   "swing, mean over trips": 16.74224090576172,
+   "swing, largest": 23.77410316467285,
+   "swing of the line, mean": 0.7192165851593018,
+   "energy curve / line": [
+    4.850900340080261,
+    1.4723536962270736
+   ],
+   "swing against energy": {
+    "spearman": 0.6050900360144056,
+    "p": 3.245045072938881e-06
+   },
+   "trips without a wrong name": {
+    "n": 6,
+    "cost more than the line": 3,
+    "energy curve / line": [
+     3.2184399366378784,
+     1.4444526334603627
+    ],
+    "swing": 4.1074371337890625
+   },
+   "per trip": [
+    {
+     "from": "January",
+     "to": "February",
+     "swing": 4.8,
+     "curve": 4.76,
+     "line": 0.47,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "March",
+     "swing": 23.76,
+     "curve": 11.83,
+     "line": 1.43,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "April",
+     "swing": 23.59,
+     "curve": 4.1,
+     "line": 1.73,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "May",
+     "swing": 23.77,
+     "curve": 8.71,
+     "line": 2.17,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "June",
+     "swing": 23.69,
+     "curve": 6.2,
+     "line": 1.88,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "July",
+     "swing": 23.77,
+     "curve": 9.01,
+     "line": 1.71,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "August",
+     "swing": 23.62,
+     "curve": 4.05,
+     "line": 1.7,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "October",
+     "swing": 4.8,
+     "curve": 5.16,
+     "line": 1.79,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "December",
+     "swing": 4.8,
+     "curve": 6.01,
+     "line": 0.46,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "March",
+     "swing": 23.77,
+     "curve": 7.37,
+     "line": 0.5,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "April",
+     "swing": 23.63,
+     "curve": 2.86,
+     "line": 1.93,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "May",
+     "swing": 23.55,
+     "curve": 2.86,
+     "line": 2.15,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "June",
+     "swing": 23.63,
+     "curve": 2.72,
+     "line": 1.95,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "July",
+     "swing": 23.63,
+     "curve": 2.73,
+     "line": 1.59,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "September",
+     "swing": 23.77,
+     "curve": 7.35,
+     "line": 1.67,
+     "wrong name": true
+    },
+    {
+     "from": "February",
+     "to": "November",
+     "swing": 4.79,
+     "curve": 4.88,
+     "line": 1.52,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "April",
+     "swing": 13.02,
+     "curve": 2.86,
+     "line": 0.38,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "May",
+     "swing": 13.07,
+     "curve": 3.28,
+     "line": 1.76,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "June",
+     "swing": 13.07,
+     "curve": 3.05,
+     "line": 1.51,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "July",
+     "swing": 13.07,
+     "curve": 3.55,
+     "line": 1.81,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "September",
+     "swing": 0.73,
+     "curve": 1.66,
+     "line": 1.68,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "October",
+     "swing": 23.77,
+     "curve": 7.99,
+     "line": 1.69,
+     "wrong name": true
+    },
+    {
+     "from": "March",
+     "to": "November",
+     "swing": 23.77,
+     "curve": 11.44,
+     "line": 1.79,
+     "wrong name": true
+    },
+    {
+     "from": "April",
+     "to": "July",
+     "swing": 9.9,
+     "curve": 2.62,
+     "line": 1.7,
+     "wrong name": true
+    },
+    {
+     "from": "April",
+     "to": "September",
+     "swing": 12.95,
+     "curve": 2.83,
+     "line": 1.8,
+     "wrong name": true
+    },
+    {
+     "from": "April",
+     "to": "October",
+     "swing": 23.63,
+     "curve": 3.02,
+     "line": 2.17,
+     "wrong name": true
+    },
+    {
+     "from": "April",
+     "to": "November",
+     "swing": 23.55,
+     "curve": 4.23,
+     "line": 1.92,
+     "wrong name": true
+    },
+    {
+     "from": "April",
+     "to": "December",
+     "swing": 23.62,
+     "curve": 2.74,
+     "line": 2.13,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "June",
+     "swing": 9.9,
+     "curve": 2.8,
+     "line": 0.51,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "July",
+     "swing": 0.51,
+     "curve": 1.05,
+     "line": 1.11,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "August",
+     "swing": 9.9,
+     "curve": 2.66,
+     "line": 1.45,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "September",
+     "swing": 13.08,
+     "curve": 3.24,
+     "line": 1.6,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "October",
+     "swing": 23.62,
+     "curve": 2.99,
+     "line": 1.68,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "November",
+     "swing": 23.77,
+     "curve": 8.5,
+     "line": 1.82,
+     "wrong name": true
+    },
+    {
+     "from": "May",
+     "to": "December",
+     "swing": 23.75,
+     "curve": 7.5,
+     "line": 2.17,
+     "wrong name": true
+    },
+    {
+     "from": "June",
+     "to": "July",
+     "swing": 9.91,
+     "curve": 2.67,
+     "line": 0.37,
+     "wrong name": true
+    },
+    {
+     "from": "June",
+     "to": "September",
+     "swing": 13.07,
+     "curve": 2.96,
+     "line": 1.41,
+     "wrong name": true
+    },
+    {
+     "from": "June",
+     "to": "December",
+     "swing": 23.63,
+     "curve": 2.82,
+     "line": 1.9,
+     "wrong name": true
+    },
+    {
+     "from": "July",
+     "to": "August",
+     "swing": 9.9,
+     "curve": 2.71,
+     "line": 1.03,
+     "wrong name": true
+    },
+    {
+     "from": "July",
+     "to": "September",
+     "swing": 13.07,
+     "curve": 3.5,
+     "line": 1.68,
+     "wrong name": true
+    },
+    {
+     "from": "July",
+     "to": "November",
+     "swing": 23.77,
+     "curve": 8.82,
+     "line": 1.81,
+     "wrong name": true
+    },
+    {
+     "from": "July",
+     "to": "December",
+     "swing": 23.7,
+     "curve": 7.75,
+     "line": 1.78,
+     "wrong name": true
+    },
+    {
+     "from": "August",
+     "to": "September",
+     "swing": 12.94,
+     "curve": 2.92,
+     "line": 0.39,
+     "wrong name": true
+    },
+    {
+     "from": "August",
+     "to": "November",
+     "swing": 23.6,
+     "curve": 4.21,
+     "line": 1.42,
+     "wrong name": true
+    },
+    {
+     "from": "August",
+     "to": "December",
+     "swing": 23.6,
+     "curve": 2.76,
+     "line": 1.68,
+     "wrong name": true
+    },
+    {
+     "from": "September",
+     "to": "October",
+     "swing": 23.76,
+     "curve": 8.11,
+     "line": 0.46,
+     "wrong name": true
+    },
+    {
+     "from": "September",
+     "to": "November",
+     "swing": 23.76,
+     "curve": 11.54,
+     "line": 1.54,
+     "wrong name": true
+    },
+    {
+     "from": "October",
+     "to": "November",
+     "swing": 4.8,
+     "curve": 5.31,
+     "line": 0.55,
+     "wrong name": true
+    },
+    {
+     "from": "October",
+     "to": "December",
+     "swing": 0.74,
+     "curve": 1.69,
+     "line": 1.76,
+     "wrong name": false
+    },
+    {
+     "from": "November",
+     "to": "December",
+     "swing": 4.8,
+     "curve": 6.2,
+     "line": 0.51,
+     "wrong name": false
+    }
+   ]
+  },
+  "weekdays w0 (E26)": {
+   "curve wins": true,
+   "trips": 21,
+   "closed": true,
+   "smallest gap / even gap": 0.7283255457878113,
+   "largest gap / even gap": 1.3097648620605469,
+   "swing, mean over trips": 0.6505478024482727,
+   "swing, largest": 0.7542340159416199,
+   "swing of the line, mean": 0.736707866191864,
+   "energy curve / line": [
+    0.3215153621775763,
+    0.9230469376558349
+   ],
+   "swing against energy": {
+    "spearman": -0.18311688311688312,
+    "p": 0.426895096294335
+   },
+   "trips without a wrong name": {
+    "n": 21,
+    "cost more than the line": 7,
+    "energy curve / line": [
+     0.3215153621775763,
+     0.9230469376558349
+    ],
+    "swing": 0.6505478024482727
+   },
+   "per trip": [
+    {
+     "from": "Monday",
+     "to": "Tuesday",
+     "swing": 0.6,
+     "curve": 0.46,
+     "line": 0.33,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Wednesday",
+     "swing": 0.59,
+     "curve": 0.57,
+     "line": 1.1,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Thursday",
+     "swing": 0.63,
+     "curve": 0.47,
+     "line": 1.49,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Friday",
+     "swing": 0.74,
+     "curve": 0.2,
+     "line": 1.51,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Saturday",
+     "swing": 0.74,
+     "curve": 0.2,
+     "line": 1.02,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Sunday",
+     "swing": 0.61,
+     "curve": 0.17,
+     "line": 0.12,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Wednesday",
+     "swing": 0.6,
+     "curve": 0.68,
+     "line": 0.4,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Thursday",
+     "swing": 0.65,
+     "curve": 0.48,
+     "line": 1.19,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Friday",
+     "swing": 0.64,
+     "curve": 0.41,
+     "line": 1.44,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Saturday",
+     "swing": 0.75,
+     "curve": 0.28,
+     "line": 1.45,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Sunday",
+     "swing": 0.6,
+     "curve": 0.32,
+     "line": 1.15,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Thursday",
+     "swing": 0.66,
+     "curve": 0.33,
+     "line": 0.26,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Friday",
+     "swing": 0.66,
+     "curve": 0.29,
+     "line": 1.17,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Saturday",
+     "swing": 0.64,
+     "curve": 0.25,
+     "line": 1.32,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Sunday",
+     "swing": 0.6,
+     "curve": 0.44,
+     "line": 1.24,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Friday",
+     "swing": 0.53,
+     "curve": 0.21,
+     "line": 0.17,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Saturday",
+     "swing": 0.59,
+     "curve": 0.19,
+     "line": 1.12,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Sunday",
+     "swing": 0.75,
+     "curve": 0.2,
+     "line": 1.39,
+     "wrong name": false
+    },
+    {
+     "from": "Friday",
+     "to": "Saturday",
+     "swing": 0.6,
+     "curve": 0.18,
+     "line": 0.15,
+     "wrong name": false
+    },
+    {
+     "from": "Friday",
+     "to": "Sunday",
+     "swing": 0.74,
+     "curve": 0.21,
+     "line": 1.19,
+     "wrong name": false
+    },
+    {
+     "from": "Saturday",
+     "to": "Sunday",
+     "swing": 0.74,
+     "curve": 0.22,
+     "line": 0.19,
+     "wrong name": false
+    }
+   ]
+  },
+  "weekdays w1 (E25)": {
+   "curve wins": true,
+   "trips": 21,
+   "closed": true,
+   "smallest gap / even gap": 0.8826867938041687,
+   "largest gap / even gap": 1.1250914335250854,
+   "swing, mean over trips": 0.5875508785247803,
+   "swing, largest": 0.64650559425354,
+   "swing of the line, mean": 0.7192333936691284,
+   "energy curve / line": [
+    0.34769936686470393,
+    0.7624867856502533
+   ],
+   "swing against energy": {
+    "spearman": -0.006493506493506493,
+    "p": 0.9777139815073874
+   },
+   "trips without a wrong name": {
+    "n": 21,
+    "cost more than the line": 7,
+    "energy curve / line": [
+     0.34769936686470393,
+     0.7624867856502533
+    ],
+    "swing": 0.5875508785247803
+   },
+   "per trip": [
+    {
+     "from": "Monday",
+     "to": "Tuesday",
+     "swing": 0.54,
+     "curve": 0.44,
+     "line": 0.24,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Wednesday",
+     "swing": 0.6,
+     "curve": 0.54,
+     "line": 0.77,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Thursday",
+     "swing": 0.6,
+     "curve": 0.47,
+     "line": 1.28,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Friday",
+     "swing": 0.61,
+     "curve": 0.24,
+     "line": 1.28,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Saturday",
+     "swing": 0.64,
+     "curve": 0.25,
+     "line": 0.73,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Sunday",
+     "swing": 0.56,
+     "curve": 0.2,
+     "line": 0.12,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Wednesday",
+     "swing": 0.61,
+     "curve": 0.62,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Thursday",
+     "swing": 0.6,
+     "curve": 0.48,
+     "line": 0.98,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Friday",
+     "swing": 0.59,
+     "curve": 0.44,
+     "line": 1.4,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Saturday",
+     "swing": 0.64,
+     "curve": 0.31,
+     "line": 1.43,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Sunday",
+     "swing": 0.56,
+     "curve": 0.32,
+     "line": 0.79,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Thursday",
+     "swing": 0.57,
+     "curve": 0.33,
+     "line": 0.21,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Friday",
+     "swing": 0.57,
+     "curve": 0.33,
+     "line": 0.77,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Saturday",
+     "swing": 0.55,
+     "curve": 0.29,
+     "line": 1.24,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Sunday",
+     "swing": 0.59,
+     "curve": 0.42,
+     "line": 1.19,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Friday",
+     "swing": 0.54,
+     "curve": 0.33,
+     "line": 0.17,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Saturday",
+     "swing": 0.53,
+     "curve": 0.27,
+     "line": 0.77,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Sunday",
+     "swing": 0.65,
+     "curve": 0.28,
+     "line": 1.32,
+     "wrong name": false
+    },
+    {
+     "from": "Friday",
+     "to": "Saturday",
+     "swing": 0.54,
+     "curve": 0.2,
+     "line": 0.13,
+     "wrong name": false
+    },
+    {
+     "from": "Friday",
+     "to": "Sunday",
+     "swing": 0.62,
+     "curve": 0.25,
+     "line": 0.73,
+     "wrong name": false
+    },
+    {
+     "from": "Saturday",
+     "to": "Sunday",
+     "swing": 0.65,
+     "curve": 0.29,
+     "line": 0.16,
+     "wrong name": false
+    }
+   ]
+  },
+  "weekdays w2 (E23)": {
+   "curve wins": false,
+   "trips": 21,
+   "closed": false,
+   "smallest gap / even gap": 0.3177664279937744,
+   "largest gap / even gap": 1.9257047176361084,
+   "swing, mean over trips": 1.0631009340286255,
+   "swing, largest": 1.2373453378677368,
+   "swing of the line, mean": 0.7365917563438416,
+   "energy curve / line": [
+    0.7538769513013817,
+    0.21579620295337268
+   ],
+   "swing against energy": {
+    "spearman": 0.9090909090909091,
+    "p": 1.1711620946369748e-08
+   },
+   "trips without a wrong name": {
+    "n": 6,
+    "cost more than the line": 5,
+    "energy curve / line": [
+     0.4838637455056111,
+     0.19251784992714724
+    ],
+    "swing": 0.8323073983192444
+   },
+   "per trip": [
+    {
+     "from": "Monday",
+     "to": "Tuesday",
+     "swing": 0.58,
+     "curve": 0.06,
+     "line": 0.05,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Wednesday",
+     "swing": 1.11,
+     "curve": 0.25,
+     "line": 0.2,
+     "wrong name": true
+    },
+    {
+     "from": "Monday",
+     "to": "Thursday",
+     "swing": 1.22,
+     "curve": 0.83,
+     "line": 0.36,
+     "wrong name": true
+    },
+    {
+     "from": "Monday",
+     "to": "Friday",
+     "swing": 1.19,
+     "curve": 0.73,
+     "line": 0.4,
+     "wrong name": true
+    },
+    {
+     "from": "Monday",
+     "to": "Saturday",
+     "swing": 1.22,
+     "curve": 0.89,
+     "line": 0.25,
+     "wrong name": true
+    },
+    {
+     "from": "Monday",
+     "to": "Sunday",
+     "swing": 1.11,
+     "curve": 0.24,
+     "line": 0.05,
+     "wrong name": true
+    },
+    {
+     "from": "Tuesday",
+     "to": "Wednesday",
+     "swing": 1.11,
+     "curve": 0.3,
+     "line": 0.03,
+     "wrong name": true
+    },
+    {
+     "from": "Tuesday",
+     "to": "Thursday",
+     "swing": 1.2,
+     "curve": 0.94,
+     "line": 0.22,
+     "wrong name": true
+    },
+    {
+     "from": "Tuesday",
+     "to": "Friday",
+     "swing": 1.19,
+     "curve": 0.82,
+     "line": 0.35,
+     "wrong name": true
+    },
+    {
+     "from": "Tuesday",
+     "to": "Saturday",
+     "swing": 1.2,
+     "curve": 1.02,
+     "line": 0.34,
+     "wrong name": true
+    },
+    {
+     "from": "Tuesday",
+     "to": "Sunday",
+     "swing": 1.11,
+     "curve": 0.3,
+     "line": 0.2,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Thursday",
+     "swing": 1.21,
+     "curve": 1.5,
+     "line": 0.07,
+     "wrong name": true
+    },
+    {
+     "from": "Wednesday",
+     "to": "Friday",
+     "swing": 1.22,
+     "curve": 1.15,
+     "line": 0.28,
+     "wrong name": true
+    },
+    {
+     "from": "Wednesday",
+     "to": "Saturday",
+     "swing": 1.23,
+     "curve": 1.81,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Sunday",
+     "swing": 0.86,
+     "curve": 0.3,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Friday",
+     "swing": 0.52,
+     "curve": 0.18,
+     "line": 0.05,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Saturday",
+     "swing": 0.69,
+     "curve": 0.24,
+     "line": 0.23,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Sunday",
+     "swing": 1.21,
+     "curve": 1.36,
+     "line": 0.32,
+     "wrong name": true
+    },
+    {
+     "from": "Friday",
+     "to": "Saturday",
+     "swing": 0.67,
+     "curve": 0.2,
+     "line": 0.11,
+     "wrong name": true
+    },
+    {
+     "from": "Friday",
+     "to": "Sunday",
+     "swing": 1.23,
+     "curve": 1.08,
+     "line": 0.27,
+     "wrong name": true
+    },
+    {
+     "from": "Saturday",
+     "to": "Sunday",
+     "swing": 1.24,
+     "curve": 1.59,
+     "line": 0.13,
+     "wrong name": true
+    }
+   ]
+  },
+  "weekdays B (E48)": {
+   "curve wins": false,
+   "trips": 21,
+   "closed": false,
+   "smallest gap / even gap": 0.06325948238372803,
+   "largest gap / even gap": 2.0465784072875977,
+   "swing, mean over trips": 4.391861438751221,
+   "swing, largest": 6.7331767082214355,
+   "swing of the line, mean": 0.7420926094055176,
+   "energy curve / line": [
+    1.706002679609117,
+    0.4752019253515062
+   ],
+   "swing against energy": {
+    "spearman": 0.5883116883116883,
+    "p": 0.0050276351052955205
+   },
+   "trips without a wrong name": {
+    "n": 6,
+    "cost more than the line": 4,
+    "energy curve / line": [
+     1.4692945530017216,
+     0.4590608800450961
+    ],
+    "swing": 2.106640100479126
+   },
+   "per trip": [
+    {
+     "from": "Monday",
+     "to": "Tuesday",
+     "swing": 0.66,
+     "curve": 0.2,
+     "line": 0.14,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Wednesday",
+     "swing": 0.93,
+     "curve": 0.54,
+     "line": 0.56,
+     "wrong name": true
+    },
+    {
+     "from": "Monday",
+     "to": "Thursday",
+     "swing": 6.73,
+     "curve": 1.29,
+     "line": 0.63,
+     "wrong name": true
+    },
+    {
+     "from": "Monday",
+     "to": "Friday",
+     "swing": 6.73,
+     "curve": 1.67,
+     "line": 0.73,
+     "wrong name": true
+    },
+    {
+     "from": "Monday",
+     "to": "Saturday",
+     "swing": 6.71,
+     "curve": 1.31,
+     "line": 0.65,
+     "wrong name": true
+    },
+    {
+     "from": "Monday",
+     "to": "Sunday",
+     "swing": 0.96,
+     "curve": 0.53,
+     "line": 0.12,
+     "wrong name": true
+    },
+    {
+     "from": "Tuesday",
+     "to": "Wednesday",
+     "swing": 0.96,
+     "curve": 0.66,
+     "line": 0.15,
+     "wrong name": true
+    },
+    {
+     "from": "Tuesday",
+     "to": "Thursday",
+     "swing": 6.73,
+     "curve": 1.49,
+     "line": 0.54,
+     "wrong name": true
+    },
+    {
+     "from": "Tuesday",
+     "to": "Friday",
+     "swing": 6.73,
+     "curve": 1.9,
+     "line": 0.69,
+     "wrong name": true
+    },
+    {
+     "from": "Tuesday",
+     "to": "Saturday",
+     "swing": 6.72,
+     "curve": 1.52,
+     "line": 0.78,
+     "wrong name": true
+    },
+    {
+     "from": "Tuesday",
+     "to": "Sunday",
+     "swing": 0.97,
+     "curve": 0.68,
+     "line": 0.63,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Thursday",
+     "swing": 6.73,
+     "curve": 2.44,
+     "line": 0.14,
+     "wrong name": true
+    },
+    {
+     "from": "Wednesday",
+     "to": "Friday",
+     "swing": 6.73,
+     "curve": 2.92,
+     "line": 0.53,
+     "wrong name": true
+    },
+    {
+     "from": "Wednesday",
+     "to": "Saturday",
+     "swing": 6.73,
+     "curve": 2.5,
+     "line": 0.66,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Sunday",
+     "swing": 0.85,
+     "curve": 0.59,
+     "line": 0.6,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Friday",
+     "swing": 2.73,
+     "curve": 4.25,
+     "line": 0.13,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Saturday",
+     "swing": 0.7,
+     "curve": 0.59,
+     "line": 0.6,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Sunday",
+     "swing": 6.73,
+     "curve": 2.07,
+     "line": 0.64,
+     "wrong name": true
+    },
+    {
+     "from": "Friday",
+     "to": "Saturday",
+     "swing": 2.73,
+     "curve": 3.97,
+     "line": 0.16,
+     "wrong name": true
+    },
+    {
+     "from": "Friday",
+     "to": "Sunday",
+     "swing": 6.72,
+     "curve": 2.57,
+     "line": 0.64,
+     "wrong name": true
+    },
+    {
+     "from": "Saturday",
+     "to": "Sunday",
+     "swing": 6.73,
+     "curve": 2.12,
+     "line": 0.27,
+     "wrong name": true
+    }
+   ]
+  },
+  "weekdays w2 + It will be (E31)": {
+   "curve wins": false,
+   "trips": 21,
+   "closed": false,
+   "smallest gap / even gap": 0.3694681227207184,
+   "largest gap / even gap": 1.9801799058914185,
+   "swing, mean over trips": 1.1189966201782227,
+   "swing, largest": 1.3875666856765747,
+   "swing of the line, mean": 0.742234468460083,
+   "energy curve / line": [
+    1.2889108948764347,
+    0.7533581856460798
+   ],
+   "swing against energy": {
+    "spearman": 0.8207792207792207,
+    "p": 5.160782548523581e-06
+   },
+   "trips without a wrong name": {
+    "n": 6,
+    "cost more than the line": 3,
+    "energy curve / line": [
+     0.9918635909756025,
+     0.7590376188357671
+    ],
+    "swing": 0.855715274810791
+   },
+   "per trip": [
+    {
+     "from": "Monday",
+     "to": "Tuesday",
+     "swing": 1.37,
+     "curve": 1.92,
+     "line": 0.19,
+     "wrong name": true
+    },
+    {
+     "from": "Monday",
+     "to": "Wednesday",
+     "swing": 1.38,
+     "curve": 1.4,
+     "line": 0.92,
+     "wrong name": true
+    },
+    {
+     "from": "Monday",
+     "to": "Thursday",
+     "swing": 1.33,
+     "curve": 1.67,
+     "line": 1.0,
+     "wrong name": true
+    },
+    {
+     "from": "Monday",
+     "to": "Friday",
+     "swing": 1.38,
+     "curve": 2.08,
+     "line": 1.16,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Saturday",
+     "swing": 0.82,
+     "curve": 0.92,
+     "line": 0.96,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Sunday",
+     "swing": 0.79,
+     "curve": 0.55,
+     "line": 0.16,
+     "wrong name": true
+    },
+    {
+     "from": "Tuesday",
+     "to": "Wednesday",
+     "swing": 0.84,
+     "curve": 0.94,
+     "line": 0.21,
+     "wrong name": true
+    },
+    {
+     "from": "Tuesday",
+     "to": "Thursday",
+     "swing": 0.85,
+     "curve": 1.36,
+     "line": 0.92,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Friday",
+     "swing": 0.79,
+     "curve": 1.03,
+     "line": 1.09,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Saturday",
+     "swing": 1.37,
+     "curve": 1.77,
+     "line": 1.18,
+     "wrong name": true
+    },
+    {
+     "from": "Tuesday",
+     "to": "Sunday",
+     "swing": 1.36,
+     "curve": 1.48,
+     "line": 1.08,
+     "wrong name": true
+    },
+    {
+     "from": "Wednesday",
+     "to": "Thursday",
+     "swing": 0.65,
+     "curve": 0.24,
+     "line": 0.28,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Friday",
+     "swing": 0.86,
+     "curve": 0.95,
+     "line": 0.83,
+     "wrong name": true
+    },
+    {
+     "from": "Wednesday",
+     "to": "Saturday",
+     "swing": 1.37,
+     "curve": 1.36,
+     "line": 1.1,
+     "wrong name": true
+    },
+    {
+     "from": "Wednesday",
+     "to": "Sunday",
+     "swing": 1.33,
+     "curve": 1.29,
+     "line": 1.0,
+     "wrong name": true
+    },
+    {
+     "from": "Thursday",
+     "to": "Friday",
+     "swing": 0.86,
+     "curve": 1.29,
+     "line": 0.12,
+     "wrong name": true
+    },
+    {
+     "from": "Thursday",
+     "to": "Saturday",
+     "swing": 1.37,
+     "curve": 1.59,
+     "line": 0.94,
+     "wrong name": true
+    },
+    {
+     "from": "Thursday",
+     "to": "Sunday",
+     "swing": 1.39,
+     "curve": 1.45,
+     "line": 1.13,
+     "wrong name": true
+    },
+    {
+     "from": "Friday",
+     "to": "Saturday",
+     "swing": 1.38,
+     "curve": 1.88,
+     "line": 0.18,
+     "wrong name": true
+    },
+    {
+     "from": "Friday",
+     "to": "Sunday",
+     "swing": 1.36,
+     "curve": 1.57,
+     "line": 1.19,
+     "wrong name": true
+    },
+    {
+     "from": "Saturday",
+     "to": "Sunday",
+     "swing": 0.65,
+     "curve": 0.33,
+     "line": 0.16,
+     "wrong name": false
+    }
+   ]
+  },
+  "extra: weekdays w2, looser check (E45)": {
+   "curve wins": null,
+   "trips": 21,
+   "closed": true,
+   "smallest gap / even gap": 0.29899635910987854,
+   "largest gap / even gap": 2.2506113052368164,
+   "swing, mean over trips": 0.9859927892684937,
+   "swing, largest": 1.2503125667572021,
+   "swing of the line, mean": 0.7360770106315613,
+   "energy curve / line": [
+    0.34167228550428436,
+    0.21001709802519708
+   ],
+   "swing against energy": {
+    "spearman": 0.9415584415584415,
+    "p": 2.00299085397149e-10
+   },
+   "trips without a wrong name": {
+    "n": 21,
+    "cost more than the line": 14,
+    "energy curve / line": [
+     0.34167228550428436,
+     0.21001709802519708
+    ],
+    "swing": 0.9859927892684937
+   },
+   "per trip": [
+    {
+     "from": "Monday",
+     "to": "Tuesday",
+     "swing": 0.58,
+     "curve": 0.06,
+     "line": 0.05,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Wednesday",
+     "swing": 1.25,
+     "curve": 0.78,
+     "line": 0.19,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Thursday",
+     "swing": 1.25,
+     "curve": 0.57,
+     "line": 0.34,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Friday",
+     "swing": 1.21,
+     "curve": 0.33,
+     "line": 0.38,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Saturday",
+     "swing": 1.21,
+     "curve": 0.36,
+     "line": 0.24,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Sunday",
+     "swing": 0.69,
+     "curve": 0.07,
+     "line": 0.05,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Wednesday",
+     "swing": 1.25,
+     "curve": 0.91,
+     "line": 0.03,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Thursday",
+     "swing": 1.25,
+     "curve": 0.62,
+     "line": 0.22,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Friday",
+     "swing": 1.25,
+     "curve": 0.57,
+     "line": 0.34,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Saturday",
+     "swing": 1.21,
+     "curve": 0.33,
+     "line": 0.33,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Sunday",
+     "swing": 0.66,
+     "curve": 0.06,
+     "line": 0.19,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Thursday",
+     "swing": 0.78,
+     "curve": 0.13,
+     "line": 0.07,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Friday",
+     "swing": 0.78,
+     "curve": 0.11,
+     "line": 0.28,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Saturday",
+     "swing": 0.79,
+     "curve": 0.13,
+     "line": 0.32,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Sunday",
+     "swing": 1.25,
+     "curve": 0.64,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Friday",
+     "swing": 0.49,
+     "curve": 0.05,
+     "line": 0.05,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Saturday",
+     "swing": 0.59,
+     "curve": 0.13,
+     "line": 0.22,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Sunday",
+     "swing": 1.22,
+     "curve": 0.35,
+     "line": 0.32,
+     "wrong name": false
+    },
+    {
+     "from": "Friday",
+     "to": "Saturday",
+     "swing": 0.59,
+     "curve": 0.17,
+     "line": 0.1,
+     "wrong name": false
+    },
+    {
+     "from": "Friday",
+     "to": "Sunday",
+     "swing": 1.22,
+     "curve": 0.38,
+     "line": 0.26,
+     "wrong name": false
+    },
+    {
+     "from": "Saturday",
+     "to": "Sunday",
+     "swing": 1.21,
+     "curve": 0.43,
+     "line": 0.12,
+     "wrong name": false
+    }
+   ]
+  },
+  "extra: weekdays w2, even spacing (E30)": {
+   "curve wins": null,
+   "trips": 21,
+   "closed": true,
+   "smallest gap / even gap": 1.0,
+   "largest gap / even gap": 1.0,
+   "swing, mean over trips": 0.6137325763702393,
+   "swing, largest": 0.6729602217674255,
+   "swing of the line, mean": 0.7360767126083374,
+   "energy curve / line": [
+    0.08518123786364283,
+    0.20897512936166354
+   ],
+   "swing against energy": {
+    "spearman": 0.31496859401693217,
+    "p": 0.16432167001750456
+   },
+   "trips without a wrong name": {
+    "n": 21,
+    "cost more than the line": 6,
+    "energy curve / line": [
+     0.08518123786364283,
+     0.20897512936166354
+    ],
+    "swing": 0.6137325763702393
+   },
+   "per trip": [
+    {
+     "from": "Monday",
+     "to": "Tuesday",
+     "swing": 0.6,
+     "curve": 0.09,
+     "line": 0.05,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Wednesday",
+     "swing": 0.6,
+     "curve": 0.06,
+     "line": 0.2,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Thursday",
+     "swing": 0.59,
+     "curve": 0.05,
+     "line": 0.34,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Friday",
+     "swing": 0.66,
+     "curve": 0.13,
+     "line": 0.38,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Saturday",
+     "swing": 0.66,
+     "curve": 0.12,
+     "line": 0.24,
+     "wrong name": false
+    },
+    {
+     "from": "Monday",
+     "to": "Sunday",
+     "swing": 0.67,
+     "curve": 0.08,
+     "line": 0.05,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Wednesday",
+     "swing": 0.6,
+     "curve": 0.04,
+     "line": 0.04,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Thursday",
+     "swing": 0.6,
+     "curve": 0.04,
+     "line": 0.22,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Friday",
+     "swing": 0.6,
+     "curve": 0.04,
+     "line": 0.34,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Saturday",
+     "swing": 0.64,
+     "curve": 0.11,
+     "line": 0.33,
+     "wrong name": false
+    },
+    {
+     "from": "Tuesday",
+     "to": "Sunday",
+     "swing": 0.67,
+     "curve": 0.08,
+     "line": 0.18,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Thursday",
+     "swing": 0.59,
+     "curve": 0.03,
+     "line": 0.06,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Friday",
+     "swing": 0.58,
+     "curve": 0.05,
+     "line": 0.27,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Saturday",
+     "swing": 0.58,
+     "curve": 0.08,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "Wednesday",
+     "to": "Sunday",
+     "swing": 0.67,
+     "curve": 0.07,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Friday",
+     "swing": 0.52,
+     "curve": 0.06,
+     "line": 0.05,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Saturday",
+     "swing": 0.56,
+     "curve": 0.1,
+     "line": 0.23,
+     "wrong name": false
+    },
+    {
+     "from": "Thursday",
+     "to": "Sunday",
+     "swing": 0.63,
+     "curve": 0.12,
+     "line": 0.32,
+     "wrong name": false
+    },
+    {
+     "from": "Friday",
+     "to": "Saturday",
+     "swing": 0.58,
+     "curve": 0.13,
+     "line": 0.1,
+     "wrong name": false
+    },
+    {
+     "from": "Friday",
+     "to": "Sunday",
+     "swing": 0.63,
+     "curve": 0.15,
+     "line": 0.25,
+     "wrong name": false
+    },
+    {
+     "from": "Saturday",
+     "to": "Sunday",
+     "swing": 0.64,
+     "curve": 0.17,
+     "line": 0.13,
+     "wrong name": false
+    }
+   ]
+  },
+  "extra: months w2, even spacing (E30)": {
+   "curve wins": null,
+   "trips": 50,
+   "closed": true,
+   "smallest gap / even gap": 1.0,
+   "largest gap / even gap": 1.0,
+   "swing, mean over trips": 0.6902335286140442,
+   "swing, largest": 0.7894107699394226,
+   "swing of the line, mean": 0.7099770903587341,
+   "energy curve / line": [
+    0.3048658803105354,
+    0.3346356996893883
+   ],
+   "swing against energy": {
+    "spearman": 0.23864615009303675,
+    "p": 0.09511468958280347
+   },
+   "trips without a wrong name": {
+    "n": 47,
+    "cost more than the line": 16,
+    "energy curve / line": [
+     0.29864833297881677,
+     0.33014395484264863
+    ],
+    "swing": 0.692291259765625
+   },
+   "per trip": [
+    {
+     "from": "January",
+     "to": "February",
+     "swing": 0.66,
+     "curve": 0.42,
+     "line": 0.43,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "March",
+     "swing": 0.66,
+     "curve": 0.43,
+     "line": 0.48,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "April",
+     "swing": 0.66,
+     "curve": 0.41,
+     "line": 0.33,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "May",
+     "swing": 0.66,
+     "curve": 0.36,
+     "line": 0.31,
+     "wrong name": true
+    },
+    {
+     "from": "January",
+     "to": "June",
+     "swing": 0.65,
+     "curve": 0.32,
+     "line": 0.32,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "July",
+     "swing": 0.69,
+     "curve": 0.3,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "August",
+     "swing": 0.72,
+     "curve": 0.32,
+     "line": 0.37,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "October",
+     "swing": 0.79,
+     "curve": 0.34,
+     "line": 0.5,
+     "wrong name": false
+    },
+    {
+     "from": "January",
+     "to": "December",
+     "swing": 0.67,
+     "curve": 0.36,
+     "line": 0.36,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "March",
+     "swing": 0.63,
+     "curve": 0.45,
+     "line": 0.44,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "April",
+     "swing": 0.63,
+     "curve": 0.4,
+     "line": 0.38,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "May",
+     "swing": 0.63,
+     "curve": 0.34,
+     "line": 0.3,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "June",
+     "swing": 0.63,
+     "curve": 0.29,
+     "line": 0.35,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "July",
+     "swing": 0.63,
+     "curve": 0.27,
+     "line": 0.33,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "September",
+     "swing": 0.76,
+     "curve": 0.36,
+     "line": 0.38,
+     "wrong name": false
+    },
+    {
+     "from": "February",
+     "to": "November",
+     "swing": 0.7,
+     "curve": 0.36,
+     "line": 0.36,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "April",
+     "swing": 0.61,
+     "curve": 0.36,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "May",
+     "swing": 0.6,
+     "curve": 0.28,
+     "line": 0.3,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "June",
+     "swing": 0.6,
+     "curve": 0.25,
+     "line": 0.29,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "July",
+     "swing": 0.64,
+     "curve": 0.22,
+     "line": 0.38,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "September",
+     "swing": 0.77,
+     "curve": 0.37,
+     "line": 0.38,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "October",
+     "swing": 0.77,
+     "curve": 0.38,
+     "line": 0.41,
+     "wrong name": false
+    },
+    {
+     "from": "March",
+     "to": "November",
+     "swing": 0.7,
+     "curve": 0.38,
+     "line": 0.41,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "July",
+     "swing": 0.64,
+     "curve": 0.18,
+     "line": 0.25,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "September",
+     "swing": 0.68,
+     "curve": 0.19,
+     "line": 0.32,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "October",
+     "swing": 0.79,
+     "curve": 0.37,
+     "line": 0.38,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "November",
+     "swing": 0.73,
+     "curve": 0.37,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "April",
+     "to": "December",
+     "swing": 0.67,
+     "curve": 0.39,
+     "line": 0.33,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "June",
+     "swing": 0.6,
+     "curve": 0.16,
+     "line": 0.18,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "July",
+     "swing": 0.64,
+     "curve": 0.16,
+     "line": 0.21,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "August",
+     "swing": 0.65,
+     "curve": 0.17,
+     "line": 0.24,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "September",
+     "swing": 0.68,
+     "curve": 0.19,
+     "line": 0.29,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "October",
+     "swing": 0.77,
+     "curve": 0.22,
+     "line": 0.32,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "November",
+     "swing": 0.7,
+     "curve": 0.35,
+     "line": 0.32,
+     "wrong name": false
+    },
+    {
+     "from": "May",
+     "to": "December",
+     "swing": 0.66,
+     "curve": 0.36,
+     "line": 0.31,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "July",
+     "swing": 0.64,
+     "curve": 0.16,
+     "line": 0.15,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "September",
+     "swing": 0.68,
+     "curve": 0.19,
+     "line": 0.25,
+     "wrong name": false
+    },
+    {
+     "from": "June",
+     "to": "December",
+     "swing": 0.67,
+     "curve": 0.32,
+     "line": 0.35,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "August",
+     "swing": 0.65,
+     "curve": 0.19,
+     "line": 0.18,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "September",
+     "swing": 0.68,
+     "curve": 0.21,
+     "line": 0.28,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "November",
+     "swing": 0.77,
+     "curve": 0.28,
+     "line": 0.34,
+     "wrong name": false
+    },
+    {
+     "from": "July",
+     "to": "December",
+     "swing": 0.75,
+     "curve": 0.28,
+     "line": 0.32,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "September",
+     "swing": 0.68,
+     "curve": 0.23,
+     "line": 0.22,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "November",
+     "swing": 0.77,
+     "curve": 0.31,
+     "line": 0.36,
+     "wrong name": false
+    },
+    {
+     "from": "August",
+     "to": "December",
+     "swing": 0.73,
+     "curve": 0.31,
+     "line": 0.42,
+     "wrong name": false
+    },
+    {
+     "from": "September",
+     "to": "October",
+     "swing": 0.77,
+     "curve": 0.35,
+     "line": 0.33,
+     "wrong name": false
+    },
+    {
+     "from": "September",
+     "to": "November",
+     "swing": 0.77,
+     "curve": 0.35,
+     "line": 0.42,
+     "wrong name": false
+    },
+    {
+     "from": "October",
+     "to": "November",
+     "swing": 0.79,
+     "curve": 0.36,
+     "line": 0.36,
+     "wrong name": false
+    },
+    {
+     "from": "October",
+     "to": "December",
+     "swing": 0.79,
+     "curve": 0.33,
+     "line": 0.55,
+     "wrong name": false
+    },
+    {
+     "from": "November",
+     "to": "December",
+     "swing": 0.73,
+     "curve": 0.3,
+     "line": 0.31,
+     "wrong name": false
+    }
+   ]
+  }
+ }
+}
