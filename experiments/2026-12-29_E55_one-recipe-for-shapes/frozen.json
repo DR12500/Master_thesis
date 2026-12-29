@@ -1,0 +1,678 @@
+{
+ "cases A": 2288,
+ "cases B": 2288,
+ "recipe": {
+  "pca": 10,
+  "groups": 20,
+  "neighbours": 5,
+  "limit line": 0.55,
+  "limit loop": 0.2,
+  "average share right, A": 0.8017094017094016,
+  "B, noise up to 0.5": {
+   "loop": 0.9572649572649573,
+   "line": 0.8867521367521367,
+   "neither": 0.9038461538461539
+  },
+  "B, all": {
+   "loop": 0.7900641025641025,
+   "line": 0.6698717948717948,
+   "neither": 0.9211538461538461
+  },
+  "B by shape": {
+   "circle": {
+    "loop": 0.86,
+    "line": 0.0,
+    "neither": 0.14
+   },
+   "ellipse": {
+    "loop": 0.72,
+    "line": 0.0,
+    "neither": 0.28
+   },
+   "wavy circle": {
+    "loop": 0.8,
+    "line": 0.0,
+    "neither": 0.2
+   },
+   "straight": {
+    "loop": 0.0,
+    "line": 0.68,
+    "neither": 0.32
+   },
+   "bent": {
+    "loop": 0.0,
+    "line": 0.73,
+    "neither": 0.27
+   },
+   "S-shape": {
+    "loop": 0.0,
+    "line": 0.6,
+    "neither": 0.4
+   },
+   "cloud": {
+    "loop": 0.0,
+    "line": 0.0,
+    "neither": 1.0
+   },
+   "disk": {
+    "loop": 0.04,
+    "line": 0.0,
+    "neither": 0.96
+   },
+   "sheet": {
+    "loop": 0.0,
+    "line": 0.03,
+    "neither": 0.97
+   },
+   "ball surface": {
+    "loop": 0.02,
+    "line": 0.0,
+    "neither": 0.98
+   },
+   "clumps": {
+    "loop": 0.01,
+    "line": 0.27,
+    "neither": 0.71
+   }
+  },
+  "B by noise": {
+   "0.1": {
+    "loop": 0.9935897435897436,
+    "line": 0.9935897435897436,
+    "neither": 0.8576923076923076
+   },
+   "0.25": {
+    "loop": 0.9871794871794872,
+    "line": 0.9871794871794872,
+    "neither": 0.9115384615384615
+   },
+   "0.5": {
+    "loop": 0.8910256410256411,
+    "line": 0.6794871794871795,
+    "neither": 0.9423076923076923
+   },
+   "1.0": {
+    "loop": 0.28846153846153844,
+    "line": 0.019230769230769232,
+    "neither": 0.9730769230769231
+   }
+  },
+  "B by size": {
+   "49": {
+    "loop": 0.9305555555555556,
+    "line": 0.8333333333333334,
+    "neither": 0.8791666666666667
+   },
+   "84": {
+    "loop": 0.9652777777777778,
+    "line": 0.8888888888888888,
+    "neither": 0.9208333333333333
+   },
+   "150": {
+    "loop": 0.9652777777777778,
+    "line": 0.9097222222222222,
+    "neither": 0.9166666666666666
+   },
+   "900": {
+    "loop": 1.0,
+    "line": 1.0,
+    "neither": 0.8833333333333333
+   }
+  },
+  "passes": true
+ },
+ "without groups": {
+  "pca": 10,
+  "groups": 0,
+  "neighbours": 10,
+  "limit line": 0.4,
+  "limit loop": 0.2,
+  "average share right, A": 0.8342948717948717,
+  "B, noise up to 0.5": {
+   "loop": 0.9615384615384616,
+   "line": 0.9508547008547008,
+   "neither": 0.8961538461538462
+  },
+  "B, all": {
+   "loop": 0.8782051282051282,
+   "line": 0.7227564102564102,
+   "neither": 0.9134615384615384
+  },
+  "B by shape": {
+   "circle": {
+    "loop": 0.95,
+    "line": 0.0,
+    "neither": 0.05
+   },
+   "ellipse": {
+    "loop": 0.79,
+    "line": 0.0,
+    "neither": 0.21
+   },
+   "wavy circle": {
+    "loop": 0.89,
+    "line": 0.01,
+    "neither": 0.1
+   },
+   "straight": {
+    "loop": 0.0,
+    "line": 0.74,
+    "neither": 0.26
+   },
+   "bent": {
+    "loop": 0.0,
+    "line": 0.76,
+    "neither": 0.24
+   },
+   "S-shape": {
+    "loop": 0.0,
+    "line": 0.66,
+    "neither": 0.34
+   },
+   "cloud": {
+    "loop": 0.0,
+    "line": 0.0,
+    "neither": 1.0
+   },
+   "disk": {
+    "loop": 0.01,
+    "line": 0.0,
+    "neither": 0.99
+   },
+   "sheet": {
+    "loop": 0.0,
+    "line": 0.01,
+    "neither": 0.99
+   },
+   "ball surface": {
+    "loop": 0.01,
+    "line": 0.0,
+    "neither": 0.99
+   },
+   "clumps": {
+    "loop": 0.0,
+    "line": 0.39,
+    "neither": 0.61
+   }
+  },
+  "B by noise": {
+   "0.1": {
+    "loop": 0.9807692307692307,
+    "line": 1.0,
+    "neither": 0.8538461538461538
+   },
+   "0.25": {
+    "loop": 0.9551282051282052,
+    "line": 0.9935897435897436,
+    "neither": 0.9076923076923077
+   },
+   "0.5": {
+    "loop": 0.9487179487179487,
+    "line": 0.8589743589743589,
+    "neither": 0.926923076923077
+   },
+   "1.0": {
+    "loop": 0.6282051282051282,
+    "line": 0.038461538461538464,
+    "neither": 0.9653846153846154
+   }
+  },
+  "B by size": {
+   "49": {
+    "loop": 0.9583333333333334,
+    "line": 0.9027777777777778,
+    "neither": 0.9458333333333333
+   },
+   "84": {
+    "loop": 0.9722222222222222,
+    "line": 0.9583333333333334,
+    "neither": 0.9041666666666667
+   },
+   "150": {
+    "loop": 0.9513888888888888,
+    "line": 0.9791666666666666,
+    "neither": 0.8625
+   },
+   "900": {
+    "loop": 0.9722222222222222,
+    "line": 1.0,
+    "neither": 0.8
+   }
+  },
+  "passes": true
+ },
+ "all settings, A": [
+  {
+   "pca, groups, neighbours": [
+    10,
+    0,
+    10
+   ],
+   "share": 0.834,
+   "limits": [
+    0.4,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    5,
+    0,
+    10
+   ],
+   "share": 0.823,
+   "limits": [
+    0.45,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    10,
+    0,
+    5
+   ],
+   "share": 0.813,
+   "limits": [
+    0.5,
+    0.25
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    3,
+    0,
+    10
+   ],
+   "share": 0.811,
+   "limits": [
+    0.5,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    10,
+    20,
+    5
+   ],
+   "share": 0.802,
+   "limits": [
+    0.55,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    10,
+    30,
+    5
+   ],
+   "share": 0.801,
+   "limits": [
+    0.45,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    5,
+    30,
+    5
+   ],
+   "share": 0.801,
+   "limits": [
+    0.5,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    10,
+    15,
+    3
+   ],
+   "share": 0.8,
+   "limits": [
+    0.75,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    3,
+    15,
+    3
+   ],
+   "share": 0.799,
+   "limits": [
+    0.7,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    10,
+    0,
+    3
+   ],
+   "share": 0.798,
+   "limits": [
+    0.45,
+    0.25
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    10,
+    30,
+    10
+   ],
+   "share": 0.797,
+   "limits": [
+    0.55,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    10,
+    15,
+    5
+   ],
+   "share": 0.794,
+   "limits": [
+    0.7,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    5,
+    20,
+    5
+   ],
+   "share": 0.794,
+   "limits": [
+    0.55,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    5,
+    0,
+    5
+   ],
+   "share": 0.794,
+   "limits": [
+    0.45,
+    0.25
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    3,
+    30,
+    5
+   ],
+   "share": 0.793,
+   "limits": [
+    0.45,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    10,
+    20,
+    3
+   ],
+   "share": 0.79,
+   "limits": [
+    0.55,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    5,
+    20,
+    3
+   ],
+   "share": 0.789,
+   "limits": [
+    0.55,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    5,
+    30,
+    10
+   ],
+   "share": 0.788,
+   "limits": [
+    0.6,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    5,
+    15,
+    5
+   ],
+   "share": 0.788,
+   "limits": [
+    0.7,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    5,
+    15,
+    3
+   ],
+   "share": 0.787,
+   "limits": [
+    0.75,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    3,
+    20,
+    5
+   ],
+   "share": 0.784,
+   "limits": [
+    0.65,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    3,
+    15,
+    5
+   ],
+   "share": 0.783,
+   "limits": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    3,
+    20,
+    3
+   ],
+   "share": 0.78,
+   "limits": [
+    0.55,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    3,
+    30,
+    10
+   ],
+   "share": 0.778,
+   "limits": [
+    0.6,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    10,
+    30,
+    3
+   ],
+   "share": 0.775,
+   "limits": [
+    0.5,
+    0.25
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    10,
+    20,
+    10
+   ],
+   "share": 0.768,
+   "limits": [
+    0.65,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    5,
+    30,
+    3
+   ],
+   "share": 0.767,
+   "limits": [
+    0.5,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    3,
+    30,
+    3
+   ],
+   "share": 0.764,
+   "limits": [
+    0.6,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    10,
+    15,
+    10
+   ],
+   "share": 0.762,
+   "limits": [
+    0.8,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    5,
+    20,
+    10
+   ],
+   "share": 0.76,
+   "limits": [
+    0.75,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    5,
+    0,
+    3
+   ],
+   "share": 0.758,
+   "limits": [
+    0.55,
+    0.25
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    5,
+    15,
+    10
+   ],
+   "share": 0.757,
+   "limits": [
+    0.7,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    3,
+    15,
+    10
+   ],
+   "share": 0.74,
+   "limits": [
+    0.7,
+    0.15
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    3,
+    0,
+    5
+   ],
+   "share": 0.739,
+   "limits": [
+    0.45,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    3,
+    20,
+    10
+   ],
+   "share": 0.738,
+   "limits": [
+    0.7,
+    0.2
+   ]
+  },
+  {
+   "pca, groups, neighbours": [
+    3,
+    0,
+    3
+   ],
+   "share": 0.673,
+   "limits": [
+    0.45,
+    0.25
+   ]
+  }
+ ]
+}

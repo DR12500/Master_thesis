@@ -83,7 +83,7 @@ All experiments of the thesis, one sentence each. Details, numbers and caveats a
 | [E44](2026-12-19_E44_own-answer-ruler/) | The choice of ruler can favour one method, so the energy alone cannot always rank own and correct groups. | 🟡 | ✅ |
 | [E46](2026-12-21_E46_own-groups-both-rulers/) | On average, own groups beat the line in the three cases steered on wordings 0 and 1, also with the correct ruler; on weekdays not between neighbouring days. | 🔴 | ✅ |
 
-## 4. After the meeting of 2026-12-23: better reading, other wordings, clustering (E47–E54)
+## 4. After the meeting of 2026-12-23: better reading, other wordings, clustering (E47–E55)
 | Exp. | In one sentence | Importance | Status |
 |---|---|---|---|
 | [E47](2026-12-23_E47_only-the-names/) | Counting only the day or month names (scaled to 100 %) does not help the curve on wording 2; on wordings 0 and 1 the curve still wins. | 🟡 | ✅ |
@@ -94,5 +94,6 @@ All experiments of the thesis, one sentence each. Details, numbers and caveats a
 | [E52](2026-12-28_E52_read-before-the-month/) | Months, read and steered right before the name, on two wordings where the model is right in 98 to 100 %: the curve wins on one (0.30 / 1.44) and loses on the other (4.85 / 1.47), where the order is wrong and some months sit almost on the same spot of the curve. | 🟡 | ✅ |
 | [E53](2026-12-29_E53_does-the-curve-leave-the-data/) | In the three months runs where the line wins, the curve swings 13 to 20 circle sizes away from the averages (winning runs: 0.6 to 0.8); for weekdays only on one wording. Likely part of the reason, not shown as the cause. | 🟡 | ✅ |
 | [E54](2026-12-29_E54_order-or-spacing/) | Months, wording D: with evenly spaced months the curve is about level with the line on average (4.85 → 1.39, line 1.47); with the right order, too, it clearly wins (0.49). | 🟡 | ✅ |
+| [E55](2026-12-29_E55_one-recipe-for-shapes/) | One recipe without correct answers for "loop, line or neither", settings chosen on artificial shapes: right there in about 9 of 10 cases, but it says "neither" for weekdays, months and ages. Reasons found: scattered points (weekdays, partly months) and shapes that bend through many directions (months, ages). | 🟡 | ✅ |
 
 **Before E01:** the paper's weekdays result was reproduced on 2026-11-19 with causalab's own runner (job 127948). It has no folder here; E26 repeats it.

@@ -1,0 +1,183 @@
+{
+ "A2": {
+  "weekdays": {
+   "right shape": "loop",
+   "scatter / averages in their main plane (variance)": 1.63,
+   "recipe": {
+    "neither": 100,
+    "median error of the repetition": 1.28,
+    "median spread of the radius": 0.39
+   },
+   "without groups": {
+    "neither": 100,
+    "median error of the repetition": 1.07,
+    "median spread of the radius": 0.34
+   }
+  },
+  "months": {
+   "right shape": "loop",
+   "scatter / averages in their main plane (variance)": 0.71,
+   "recipe": {
+    "neither": 76,
+    "loop": 24,
+    "median error of the repetition": 1.25,
+    "median spread of the radius": 0.23
+   },
+   "without groups": {
+    "loop": 75,
+    "neither": 25,
+    "median error of the repetition": 1.03,
+    "median spread of the radius": 0.18
+   }
+  },
+  "ages": {
+   "right shape": "line",
+   "scatter / averages in their main plane (variance)": 0.4,
+   "recipe": {
+    "neither": 100,
+    "median error of the repetition": 1.3,
+    "median spread of the radius": 0.27
+   },
+   "without groups": {
+    "neither": 100,
+    "median error of the repetition": 0.99,
+    "median spread of the radius": 0.39
+   }
+  }
+ },
+ "D": {
+  "bent loop, 84 points, noise 0.1": {
+   "recipe": {
+    "loop": 39,
+    "neither": 58,
+    "line": 3,
+    "median error of the repetition": 1.1,
+    "median spread of the radius": 0.23
+   },
+   "variance in the two strongest directions (median)": 0.42,
+   "without groups": {
+    "neither": 49,
+    "loop": 38,
+    "line": 13,
+    "median error of the repetition": 0.76,
+    "median spread of the radius": 0.37
+   }
+  },
+  "bent loop, 84 points, noise 0.3": {
+   "recipe": {
+    "loop": 21,
+    "neither": 77,
+    "line": 2,
+    "median error of the repetition": 1.13,
+    "median spread of the radius": 0.27
+   },
+   "variance in the two strongest directions (median)": 0.42,
+   "without groups": {
+    "neither": 59,
+    "loop": 35,
+    "line": 6,
+    "median error of the repetition": 0.85,
+    "median spread of the radius": 0.35
+   }
+  },
+  "bent loop, 900 points, noise 0.1": {
+   "recipe": {
+    "loop": 72,
+    "neither": 22,
+    "line": 6,
+    "median error of the repetition": 1.23,
+    "median spread of the radius": 0.1
+   },
+   "variance in the two strongest directions (median)": 0.39,
+   "without groups": {
+    "loop": 47,
+    "line": 41,
+    "neither": 12,
+    "median error of the repetition": 0.77,
+    "median spread of the radius": 0.3
+   }
+  },
+  "bent loop, 900 points, noise 0.3": {
+   "recipe": {
+    "loop": 53,
+    "neither": 45,
+    "line": 2,
+    "median error of the repetition": 1.1,
+    "median spread of the radius": 0.19
+   },
+   "variance in the two strongest directions (median)": 0.39,
+   "without groups": {
+    "loop": 57,
+    "line": 22,
+    "neither": 21,
+    "median error of the repetition": 0.84,
+    "median spread of the radius": 0.09
+   }
+  },
+  "bent line, 84 points, noise 0.1": {
+   "recipe": {
+    "neither": 58,
+    "line": 37,
+    "loop": 5,
+    "median error of the repetition": 0.71,
+    "median spread of the radius": 0.34
+   },
+   "variance in the two strongest directions (median)": 0.44,
+   "without groups": {
+    "neither": 44,
+    "line": 55,
+    "loop": 1,
+    "median error of the repetition": 0.31,
+    "median spread of the radius": 0.58
+   }
+  },
+  "bent line, 84 points, noise 0.3": {
+   "recipe": {
+    "neither": 76,
+    "loop": 4,
+    "line": 20,
+    "median error of the repetition": 0.93,
+    "median spread of the radius": 0.39
+   },
+   "variance in the two strongest directions (median)": 0.44,
+   "without groups": {
+    "neither": 54,
+    "line": 46,
+    "median error of the repetition": 0.44,
+    "median spread of the radius": 0.57
+   }
+  },
+  "bent line, 900 points, noise 0.1": {
+   "recipe": {
+    "loop": 9,
+    "line": 60,
+    "neither": 31,
+    "median error of the repetition": 0.43,
+    "median spread of the radius": 0.34
+   },
+   "variance in the two strongest directions (median)": 0.43,
+   "without groups": {
+    "line": 94,
+    "neither": 6,
+    "median error of the repetition": 0.06,
+    "median spread of the radius": 0.59
+   }
+  },
+  "bent line, 900 points, noise 0.3": {
+   "recipe": {
+    "neither": 32,
+    "loop": 21,
+    "line": 47,
+    "median error of the repetition": 0.59,
+    "median spread of the radius": 0.35
+   },
+   "variance in the two strongest directions (median)": 0.43,
+   "without groups": {
+    "line": 97,
+    "neither": 3,
+    "median error of the repetition": 0.07,
+    "median spread of the radius": 0.42
+   }
+  }
+ }
+}

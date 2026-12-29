@@ -1,0 +1,638 @@
+{
+ "recipe": {
+  "settings": {
+   "pca": 10,
+   "groups": 20,
+   "neighbours": 5,
+   "limit line": 0.55,
+   "limit loop": 0.2
+  },
+  "main": {
+   "weekdays": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.12,
+    "spread of the radius": 0.271,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.777,
+    "neighbours right (averages)": "7 of 7",
+    "shape right": false,
+    "stable": false,
+    "order right": false,
+    "160 untrained models": {
+     "neither": 160
+    },
+    "learned": true
+   },
+   "months": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.38,
+    "spread of the radius": 0.318,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.982,
+    "neighbours right (averages)": "12 of 12",
+    "shape right": false,
+    "stable": false,
+    "order right": true,
+    "160 untrained models": {
+     "neither": 154,
+     "line": 6
+    },
+    "learned": true
+   },
+   "ages": {
+    "n": 909,
+    "verdict": "neither",
+    "error of the repetition": 1.196,
+    "spread of the radius": 0.496,
+    "subsets": {
+     "neither": 87,
+     "line": 12,
+     "loop": 1
+    },
+    "|rho|": 0.71,
+    "shape right": false,
+    "stable": false,
+    "order right": false
+   }
+  },
+  "description": {
+   "weekdays w0": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.055,
+    "spread of the radius": 0.293,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.663,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "weekdays w2": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.21,
+    "spread of the radius": 0.306,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.41,
+    "neighbours right (averages)": "5 of 7"
+   },
+   "weekdays A": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.17,
+    "spread of the radius": 0.333,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.513,
+    "neighbours right (averages)": "3 of 7"
+   },
+   "weekdays B": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.236,
+    "spread of the radius": 0.296,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.634,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "weekdays C": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 0.978,
+    "spread of the radius": 0.337,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.173,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "weekdays D": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.244,
+    "spread of the radius": 0.34,
+    "subsets": {
+     "neither": 99,
+     "line": 1
+    },
+    "R": 0.425,
+    "neighbours right (averages)": "3 of 7"
+   },
+   "weekdays E": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.437,
+    "spread of the radius": 0.341,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.706,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "weekdays F": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.102,
+    "spread of the radius": 0.514,
+    "subsets": {
+     "neither": 94,
+     "line": 6
+    },
+    "R": 0.31,
+    "neighbours right (averages)": "4 of 7"
+   },
+   "weekdays G": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.266,
+    "spread of the radius": 0.525,
+    "subsets": {
+     "neither": 99,
+     "line": 1
+    },
+    "R": 0.328,
+    "neighbours right (averages)": "4 of 7"
+   },
+   "weekdays w1": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.116,
+    "spread of the radius": 0.297,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.675,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "weekdays four good wordings": {
+    "n": 196,
+    "verdict": "neither",
+    "error of the repetition": 1.788,
+    "spread of the radius": 0.323,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.894,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "months w0": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.35,
+    "spread of the radius": 0.24,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.969,
+    "neighbours right (averages)": "12 of 12"
+   },
+   "months w2": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.08,
+    "spread of the radius": 0.396,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.349,
+    "neighbours right (averages)": "1 of 12"
+   },
+   "months A": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.308,
+    "spread of the radius": 0.224,
+    "subsets": {
+     "neither": 94,
+     "loop": 6
+    },
+    "R": 0.465,
+    "neighbours right (averages)": "2 of 12"
+   },
+   "months B": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.399,
+    "spread of the radius": 0.298,
+    "subsets": {
+     "neither": 95,
+     "loop": 5
+    },
+    "R": 0.545,
+    "neighbours right (averages)": "1 of 12"
+   },
+   "months C": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 0.614,
+    "spread of the radius": 0.21,
+    "subsets": {
+     "line": 59,
+     "neither": 41
+    },
+    "R": 0.087,
+    "neighbours right (averages)": "4 of 12"
+   },
+   "months D": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.498,
+    "spread of the radius": 0.371,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.516,
+    "neighbours right (averages)": "0 of 12"
+   },
+   "months E": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.111,
+    "spread of the radius": 0.393,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.499,
+    "neighbours right (averages)": "1 of 12"
+   },
+   "months F": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.065,
+    "spread of the radius": 0.465,
+    "subsets": {
+     "neither": 96,
+     "line": 4
+    },
+    "R": 0.444,
+    "neighbours right (averages)": "6 of 12"
+   },
+   "months G": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.362,
+    "spread of the radius": 0.222,
+    "subsets": {
+     "loop": 27,
+     "neither": 73
+    },
+    "R": 0.983,
+    "neighbours right (averages)": "12 of 12"
+   },
+   "months w1": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.114,
+    "spread of the radius": 0.276,
+    "subsets": {
+     "neither": 87,
+     "loop": 13
+    },
+    "R": 0.957,
+    "neighbours right (averages)": "12 of 12"
+   },
+   "months four good wordings": {
+    "n": 336,
+    "verdict": "neither",
+    "error of the repetition": 1.308,
+    "spread of the radius": 0.251,
+    "subsets": {
+     "neither": 72,
+     "loop": 28
+    },
+    "R": 0.967,
+    "neighbours right (averages)": "12 of 12"
+   }
+  },
+  "THE RECIPE WORKS (shape right and stable in all three)": false,
+  "WITH ORDER": false
+ },
+ "without groups": {
+  "settings": {
+   "pca": 10,
+   "groups": 0,
+   "neighbours": 10,
+   "limit line": 0.4,
+   "limit loop": 0.2
+  },
+  "main": {
+   "weekdays": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.025,
+    "spread of the radius": 0.267,
+    "subsets": {
+     "neither": 99,
+     "loop": 1
+    },
+    "R": 0.758,
+    "neighbours right (averages)": "7 of 7",
+    "shape right": false,
+    "stable": false,
+    "order right": false,
+    "160 untrained models": {
+     "neither": 143,
+     "line": 17
+    },
+    "learned": true
+   },
+   "months": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 0.993,
+    "spread of the radius": 0.212,
+    "subsets": {
+     "neither": 98,
+     "loop": 2
+    },
+    "R": 0.983,
+    "neighbours right (averages)": "12 of 12",
+    "shape right": false,
+    "stable": false,
+    "order right": true,
+    "160 untrained models": {
+     "neither": 107,
+     "line": 53
+    },
+    "learned": true
+   },
+   "ages": {
+    "n": 909,
+    "verdict": "line",
+    "error of the repetition": 0.333,
+    "spread of the radius": 0.404,
+    "subsets": {
+     "neither": 35,
+     "line": 65
+    },
+    "|rho|": 0.976,
+    "shape right": true,
+    "stable": false,
+    "order right": true
+   }
+  },
+  "description": {
+   "weekdays w0": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 0.993,
+    "spread of the radius": 0.265,
+    "subsets": {
+     "neither": 99,
+     "loop": 1
+    },
+    "R": 0.756,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "weekdays w2": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.026,
+    "spread of the radius": 0.324,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.454,
+    "neighbours right (averages)": "5 of 7"
+   },
+   "weekdays A": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.038,
+    "spread of the radius": 0.287,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.644,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "weekdays B": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.017,
+    "spread of the radius": 0.243,
+    "subsets": {
+     "neither": 99,
+     "loop": 1
+    },
+    "R": 0.688,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "weekdays C": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 0.63,
+    "spread of the radius": 0.278,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.195,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "weekdays D": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 0.886,
+    "spread of the radius": 0.377,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.41,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "weekdays E": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 0.97,
+    "spread of the radius": 0.274,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.655,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "weekdays F": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 0.583,
+    "spread of the radius": 0.537,
+    "subsets": {
+     "neither": 96,
+     "line": 4
+    },
+    "R": 0.241,
+    "neighbours right (averages)": "2 of 7"
+   },
+   "weekdays G": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 1.133,
+    "spread of the radius": 0.351,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.321,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "weekdays w1": {
+    "n": 49,
+    "verdict": "neither",
+    "error of the repetition": 0.88,
+    "spread of the radius": 0.278,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.767,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "weekdays four good wordings": {
+    "n": 196,
+    "verdict": "neither",
+    "error of the repetition": 0.825,
+    "spread of the radius": 0.271,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.742,
+    "neighbours right (averages)": "7 of 7"
+   },
+   "months w0": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 0.998,
+    "spread of the radius": 0.207,
+    "subsets": {
+     "neither": 98,
+     "loop": 2
+    },
+    "R": 0.981,
+    "neighbours right (averages)": "12 of 12"
+   },
+   "months w2": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.068,
+    "spread of the radius": 0.295,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.342,
+    "neighbours right (averages)": "2 of 12"
+   },
+   "months A": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.038,
+    "spread of the radius": 0.281,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.471,
+    "neighbours right (averages)": "2 of 12"
+   },
+   "months B": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 0.988,
+    "spread of the radius": 0.337,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.487,
+    "neighbours right (averages)": "2 of 12"
+   },
+   "months C": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 0.414,
+    "spread of the radius": 0.382,
+    "subsets": {
+     "neither": 89,
+     "line": 11
+    },
+    "R": 0.162,
+    "neighbours right (averages)": "6 of 12"
+   },
+   "months D": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 0.547,
+    "spread of the radius": 0.528,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.455,
+    "neighbours right (averages)": "6 of 12"
+   },
+   "months E": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.069,
+    "spread of the radius": 0.436,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.597,
+    "neighbours right (averages)": "3 of 12"
+   },
+   "months F": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.068,
+    "spread of the radius": 0.426,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.548,
+    "neighbours right (averages)": "12 of 12"
+   },
+   "months G": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 1.029,
+    "spread of the radius": 0.232,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.982,
+    "neighbours right (averages)": "12 of 12"
+   },
+   "months w1": {
+    "n": 84,
+    "verdict": "neither",
+    "error of the repetition": 0.973,
+    "spread of the radius": 0.319,
+    "subsets": {
+     "neither": 100
+    },
+    "R": 0.972,
+    "neighbours right (averages)": "12 of 12"
+   },
+   "months four good wordings": {
+    "n": 336,
+    "verdict": "neither",
+    "error of the repetition": 0.689,
+    "spread of the radius": 0.937,
+    "subsets": {
+     "neither": 54,
+     "line": 46
+    },
+    "R": 0.931,
+    "neighbours right (averages)": "10 of 12"
+   }
+  },
+  "THE RECIPE WORKS (shape right and stable in all three)": false,
+  "WITH ORDER": false
+ }
+}
